@@ -191,8 +191,9 @@ function R_memory(s, el) {
     grid.innerHTML = ""; res.innerHTML = ""; act.tally = [0, 0]; act.bar(); let found = 0, open = [], lock = false, moves = 0;
     const cards = shuffle(s.pairs.flatMap((p, i) => [{ id: i, f: face(p[0], s.svg), k: "a" }, { id: i, f: p[1], k: "b" }]));
     const upd = (extra = "") => info.innerHTML = `<b>${found}</b> de ${s.pairs.length} pares · ${moves} jogadas${extra}`; upd();
-    cards.forEach(c => {
-      const b = h("button", "mcard", `<div class="in"><div class="f">?</div><div class="b">${c.f}</div></div>`);
+    cards.forEach((c, n) => {
+      const b = h("button", "mcard", `<div class="in"><div class="f"><span class="mn">${n + 1}</span></div><div class="b">${c.f}<span class="mnum">${n + 1}</span></div></div>`);
+      b.title = "Quadro " + (n + 1);
       b.onclick = () => {
         if (lock || b.classList.contains("up") || b.classList.contains("found")) return;
         Sound.tock(); b.classList.add("up"); open.push([b, c]);

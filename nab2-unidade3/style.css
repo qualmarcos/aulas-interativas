@@ -477,3 +477,7 @@ h1{margin:.15em 0 .15em}
 .sala-st.on{background:var(--okbg);color:var(--ink)}
 .sala-empty{color:var(--muted);font-size:16px}
 @media (max-width:760px){#sala .box{grid-template-columns:1fr}}
+
+.mcard .f .mn{font-size:clamp(34px,4.4vw,58px);line-height:1;text-shadow:0 2px 6px rgba(0,0,0,.35)}
+.mcard .b .mnum{position:absolute;left:6px;top:6px;min-width:26px;height:26px;padding:0 6px;border-radius:999px;background:var(--navy);color:#fff;font-size:14px;font-weight:900;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,.3);z-index:1}
+.mcard.found .b .mnum{background:var(--ok)}
