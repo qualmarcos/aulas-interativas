@@ -46,5 +46,17 @@ window.CREDITS={
   "author": "Samory Santos (Sitenl)",
   "license": "CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:P%C3%A3o_de_queijo.jpg"
+ },
+ "pizza-amigos": {
+  "title": "#Sharing: Friday night pizza",
+  "author": "Dai Lygad",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/126337928@N05/17405004226"
+ },
+ "dois-cafes": {
+  "title": "where is the friends coffee shop (Credit to https://coffee-rank.com)",
+  "author": "coffee-rank",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/189612330@N06/50613097927"
  }
 };

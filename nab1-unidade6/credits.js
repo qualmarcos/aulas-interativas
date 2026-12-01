@@ -70,5 +70,47 @@ window.CREDITS={
   "author": "Vitaly Gariev",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/two-women-shopping-in-a-mall-with-colorful-bags-36712929/"
+ },
+ "feira-redencao": {
+  "title": "File:Brique da Redenção - Parque Farroupilha 1.jpg",
+  "author": "Hedestad",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Brique_da_Reden%C3%A7%C3%A3o_-_Parque_Farroupilha_1.jpg"
+ },
+ "conversa-rua": {
+  "title": "Canterbury Cafe Culture - Aug 2008 - Stop Me If You've Heard It Before",
+  "author": "Gareth1953 All Right Now",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/40837632@N05/5244570078"
+ },
+ "orla-guaiba": {
+  "title": "File:Orla do Guaíba 2.jpg",
+  "author": "Otávio Astor Vaz Costa",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Orla_do_Gua%C3%ADba_2.jpg"
+ },
+ "mensagem-celular": {
+  "title": "Messaging",
+  "author": "Håkan Dahlström",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/93755244@N00/8041061787"
+ },
+ "despertador": {
+  "title": "sleepless night A - introducing Clocky",
+  "author": "dabboj",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/49763823@N00/2320036725"
+ },
+ "parque-redencao": {
+  "title": "File:Cachorródromo no Parque Farroupilha (Redenção), Porto Alegre, março de 2023 (2).jpg",
+  "author": "Fronteira",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cachorr%C3%B3dromo_no_Parque_Farroupilha_(Reden%C3%A7%C3%A3o),_Porto_Alegre,_mar%C3%A7o_de_2023_(2).jpg"
+ },
+ "rodoviaria-poa": {
+  "title": "File:Rodoviaria de Porto Alegre dentro.jpg",
+  "author": "Nate Cull from Christchurch, New Zealand",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rodoviaria_de_Porto_Alegre_dentro.jpg"
  }
 };

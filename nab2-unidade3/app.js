@@ -270,7 +270,7 @@ function R_sort(s, el) {
 /* ---------- ordenar ---------- */
 function R_order(s, el) {
   header(s, el); const act = newAct(BOARD_RULE); turnBar(el, act);
-  if (s.img) { const im = h("div", "kb", `<img class="photo" src="${s.img}" alt="" style="max-height:min(22vh,220px);object-fit:cover">`); im.style.marginBottom = "10px"; el.appendChild(im); }
+  if (s.img) { const im = h("div", "kb", `<img class="photo" src="${s.img}" alt="" style="max-height:min(30vh,300px);object-fit:contain">`); im.style.marginBottom = "10px"; el.appendChild(im); }
   const pool = h("div", "pool"), seq = h("div", "seq"), fb = h("div", "fb"), res = h("div"); el.appendChild(pool); el.appendChild(seq); el.appendChild(fb); el.appendChild(res);
   let order = [], mix = shuffle(s.items.map((_, i) => i)); const st = { checks: 0 };
   function draw() {
@@ -317,7 +317,7 @@ function R_match(s, el) {
 function R_role(s, el) {
   header(s, el, "Produção");
   const act = newAct("O professor dá de 1 a 3 pontos para cada apresentação"); turnBar(el, act);
-  if (s.img) { const im = h("div", "kb", `<img class="photo" src="${s.img}" alt="" style="max-height:min(20vh,200px);object-fit:cover">`); im.style.marginBottom = "12px"; el.appendChild(im); }
+  if (s.img) { const im = h("div", "kb", `<img class="photo" src="${s.img}" alt="" style="max-height:min(28vh,280px);object-fit:contain">`); im.style.marginBottom = "12px"; el.appendChild(im); }
   const g = h("div", "role"); s.cards.forEach(c => g.appendChild(h("div", "rcard", c))); el.appendChild(g);
   const ta = h("textarea"); ta.placeholder = "Rascunho opcional — você também pode fazer a atividade oralmente. Anote palavras-chave ou escreva sua produção…"; el.appendChild(ta);
   const cl = h("div", "checklist", "<b>Revise sua produção:</b>" + s.check.map(c => `<label style="display:block;margin:4px 0"><input type="checkbox"> ${c}</label>`).join("")); el.appendChild(cl);
@@ -679,6 +679,45 @@ function R_livro(s, el) {
   el.appendChild(h("p", "tip", "💡 Antes da próxima aula: leia a explicação no livro-texto e faça pelo menos um exercício de cada parte. Traga suas dúvidas!"));
 }
 R.livro = R_livro;
+/* ============ PPP (Apresentação → Prática → Produção) + imagens sem corte + slide "explica" ============ */
+const PPP_ETAPA = { html: 0, explica: 0, gallery: 0, photos: 0, mc: 1, fill: 1, photoquiz: 1, memory: 1, sort: 1, order: 1, match: 1, race: 1, where: 1, hangman: 1, tally: 1, role: 2, reveal: 2 };
+const PPP_NOMES = ["Apresentação", "Prática", "Produção"];
+function pppMarca(s, sl) {
+  if (s.ppp === false) return; let e = s.ppp != null ? s.ppp : PPP_ETAPA[s.type]; if (e == null) return;
+  if (s.type === "html" && /passaporte|o que (voc[eê] )?j[aá] consegue|sa[ií]da/i.test((s.menu || "") + (s.title || ""))) e = 2;
+  const m = h("div", "ppp", PPP_NOMES.map((n, k) => `<span class="${k === e ? "on" : k < e ? "ok" : ""}">${k + 1} · ${n}</span>`).join(""));
+  m.title = "Método PPP: apresentação, prática e produção"; sl.appendChild(m);
+}
+/* imagens: mostra a imagem inteira (sem cortar) sobre um fundo desfocado da própria foto */
+const IMG_FIT = "img.photo, .pcard img, .flip .f img, .mcard .b img, .qimg img, .match img, .slot img, .card img";
+function fitImgs(root) {
+  root.querySelectorAll(IMG_FIT).forEach(im => {
+    if (im.closest(".imgfit") || im.closest(".credits-tab")) return;
+    const hh = parseInt(im.style.height) || 0; if (hh && hh < 140) { im.style.objectFit = "contain"; im.style.background = "#eef3f8"; return; }
+    const w = document.createElement("span"); w.className = "imgfit" + (im.classList.contains("photo") ? " photo-fit" : "");
+    w.style.setProperty("--bg", `url("${im.getAttribute("src")}")`);
+    if (im.style.maxHeight) { w.style.height = im.style.maxHeight; w.classList.add("fixed"); im.style.maxHeight = "none"; }
+    im.parentNode.insertBefore(w, im); w.appendChild(im);
+  });
+}
+new MutationObserver(ms => ms.forEach(m => m.addedNodes.forEach(n => { if (n.nodeType === 1) fitImgs(n.matches && n.matches("img") ? n.parentNode || n : n); }))).observe(document.getElementById("stage"), { childList: true, subtree: true });
+/* slide de explicação: contexto → regra → espanhol × português → atenção */
+function R_explica(s, el) {
+  el.appendChild(h("div", "kicker", `<span>Intercultura · Português do Brasil</span><span>${LESSON.short} · Explicação${livroPill(s)}</span>`));
+  el.appendChild(h("h1", null, s.title));
+  if (s.lead) el.appendChild(h("p", "lead", s.lead));
+  const cols = h("div", "cols ex-cols");
+  const a = h("div", "card ex-a"), b = h("div", "card ex-b");
+  if (s.ctx) a.innerHTML += `<div class="ex-ctx">${s.ctx}</div>`;
+  if (s.regra) a.innerHTML += `<div class="ex-regra">${s.regra}</div>`;
+  if (s.tabela) b.innerHTML += `<div class="ex-tab">${s.tabela}</div>`;
+  if (s.es) b.innerHTML += `<div class="ex-es"><b>🇪🇸 Em espanhol…</b> ${s.es}</div>`;
+  if (s.atencao) b.innerHTML += `<div class="ex-at"><b>⚠️ Atenção</b> ${s.atencao}</div>`;
+  cols.append(a); if (b.innerHTML) cols.append(b); el.appendChild(cols);
+  if (s.img) { const im = h("div", "kb ex-img", `<img class="photo" src="${s.img}" alt="">`); el.appendChild(im); }
+}
+R.explica = R_explica;
+
 if (LIVRO) { const k = S.findIndex(x => x.type === "credits"); S.splice(k < 0 ? S.length : k, 0, { type: "livro", menu: "📘 No livro", title: "📘 No livro: onde estudar" }); }
 const els = S.map(() => { const sl = h("section", "slide"); stage.appendChild(sl); return sl; });
 const built = [];
@@ -686,6 +725,7 @@ function build(i) {
   if (built[i]) return; built[i] = true; const s = S[i], sl = els[i];
   if (s.type === "cover" || s.type === "img") R[s.type](s, sl);
   else { const w = h("div", "wrap"); R[s.type](s, w); sl.appendChild(w); }
+  pppMarca(s, sl);
 }
 function go(i, quiet) {
   i = Math.max(0, Math.min(S.length - 1, i)); if (i === cur && els[cur].classList.contains("on")) return;

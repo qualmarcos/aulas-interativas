@@ -1,0 +1,1064 @@
+{
+ "_sobre": "Conteúdo PPP do NAB1 baseado no Novo Avenida Brasil 1 — gerado por nab1.py",
+ "nab1-unidade1": {
+  "inserir": [
+   {
+    "secao": "O verbo ser",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "O verbo ser: quem você é",
+      "ctx": "— Você <b>é</b> americano? — Não, <b>sou</b> holandês. <b>Sou</b> jornalista.",
+      "regra": "<p>Usamos <b>ser</b> para dizer nome, nacionalidade, profissão e características.</p><p>No Brasil, <b>você</b> conjuga como <b>ele/ela</b>: você é, ele é.</p><p><b>Tu</b> aparece em algumas regiões (Sul, Norte), e <b>vós</b> não se usa mais.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>ser</th></tr><tr><td>eu</td><td><b>sou</b></td></tr><tr><td>você / ele / ela</td><td><b>é</b></td></tr><tr><td>nós</td><td><b>somos</b></td></tr><tr><td>vocês / eles / elas</td><td><b>são</b></td></tr></table>",
+      "es": "soy, es, somos, son → sou, é, somos, são. <b>Você é</b> funciona como <i>usted es</i>, mas é informal.",
+      "atencao": "Eu <s>soy</s> → eu <b>sou</b>. Ela <s>es</s> → ela <b>é</b> (com acento!)."
+     }
+    ]
+   },
+   {
+    "secao": "O verbo ser",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Apresentações cruzadas",
+      "lead": "Em grupos de três: A apresenta B para C. Depois troquem.",
+      "cards": [
+       "Diga o nome, a nacionalidade e a profissão do colega: Este é o Luis. Ele é costarriquenho…",
+       "C pergunta: Vocês são colegas? Você é professor também?",
+       "Respondam usando nós somos / eles são."
+      ],
+      "check": [
+       "Usei sou, é, somos, são.",
+       "Apresentei uma pessoa (ele/ela é…).",
+       "Fiz uma pergunta com você é…?"
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Profissões",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Adivinhe a profissão",
+      "lead": "Pense numa profissão. A turma faz perguntas de sim ou não até descobrir.",
+      "cards": [
+       "Você trabalha num hospital? Você trabalha com pessoas?",
+       "Responda: Sim, trabalho. / Não, não trabalho.",
+       "Quem acertar diz: Você é cozinheira!"
+      ],
+      "check": [
+       "Usei trabalhar em / com.",
+       "Concordei a profissão: o médico / a médica.",
+       "Respondi sem repetir sim sim: Sim, trabalho."
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Origem e moradia",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "De onde você é? Onde você mora?",
+      "ctx": "Sou <b>da</b> Costa Rica, <b>de</b> Heredia. Moro <b>no</b> Brasil, <b>em</b> São Paulo.",
+      "regra": "<p><b>ser de</b> + lugar = origem · <b>morar em</b> + lugar = residência.</p><p>Países com artigo pedem a contração: <b>o</b> Brasil → do Brasil / no Brasil; <b>a</b> Costa Rica → da Costa Rica / na Costa Rica. Cidades em geral não têm artigo: de Heredia, em Heredia.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>o</th><th>a</th><th>os</th><th>as</th></tr><tr><td>de +</td><td>do</td><td>da</td><td>dos</td><td>das</td></tr><tr><td>em +</td><td>no</td><td>na</td><td>nos</td><td>nas</td></tr></table>",
+      "es": "<i>vivo en Brasil</i> → <b>moro no Brasil</b>. Em português a contração é obrigatória (como <i>del, al</i>, mas com mais combinações).",
+      "atencao": "Moro <s>em o</s> Brasil → moro <b>no</b> Brasil. Portugal não tem artigo: sou <b>de</b> Portugal."
+     }
+    ]
+   },
+   {
+    "secao": "Origem e moradia",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Entrevista de chegada",
+      "lead": "Uma pessoa trabalha na recepção de um curso; a outra chega para se matricular.",
+      "cards": [
+       "Pergunte: De onde você é? Onde você mora? Qual é o seu endereço?",
+       "Responda com cidade e país: Sou de… Moro em…, na rua…",
+       "Confirme: Então você é da Costa Rica e mora no Brasil?"
+      ],
+      "check": [
+       "Usei ser de e morar em.",
+       "Fiz as contrações do, da, no, na.",
+       "Confirmei a informação."
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Verbos em -ar no presente",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Verbos regulares em -ar",
+      "ctx": "— Onde você <b>mora</b>? — <b>Moro</b> em Paris. <b>Trabalho</b> no Jornal do Brasil.",
+      "regra": "<p>Tire o <b>-ar</b> do infinitivo e acrescente a terminação: falar → <b>fal-</b> + o / a / amos / am.</p><p>Outros verbos: chamar-se, estudar, morar, trabalhar, andar, começar, perguntar.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>falar</th><th>trabalhar</th></tr><tr><td>eu</td><td>fal<b>o</b></td><td>trabalh<b>o</b></td></tr><tr><td>você / ele / ela</td><td>fal<b>a</b></td><td>trabalh<b>a</b></td></tr><tr><td>nós</td><td>fal<b>amos</b></td><td>trabalh<b>amos</b></td></tr><tr><td>vocês / eles / elas</td><td>fal<b>am</b></td><td>trabalh<b>am</b></td></tr></table>",
+      "es": "Igual a <i>hablo, habla, hablamos, hablan</i>. A diferença: o <b>-am</b> final soa nasal, quase “ão”: <i>falam</i> [fálãw].",
+      "atencao": "Não existe a forma de <i>tú</i> no uso diário: <s>hablas</s> → <b>você fala</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Ser e estar",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Ser ou estar?",
+      "ctx": "Ana <b>é</b> simpática. Hoje ela <b>está</b> cansada.",
+      "regra": "<p><b>ser</b>: o que a pessoa ou a coisa é (origem, profissão, característica).</p><p><b>estar</b>: como está agora (estado, situação passageira).</p><p>A Lição 3 do livro aprofunda essa diferença.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>estar</th></tr><tr><td>eu</td><td><b>estou</b></td></tr><tr><td>você / ele / ela</td><td><b>está</b></td></tr><tr><td>nós</td><td><b>estamos</b></td></tr><tr><td>vocês / eles / elas</td><td><b>estão</b></td></tr></table>",
+      "es": "A divisão é quase igual ao espanhol (<i>es simpática / está cansada</i>). Mas lugares fixos usam <b>ser</b> ou <b>ficar</b>: <i>Onde <b>é</b> o banheiro?</i> (<i>¿Dónde está el baño?</i>).",
+      "atencao": "<s>Estoy</s> → <b>estou</b>; <s>están</s> → <b>estão</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Ser e estar",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "reveal",
+      "title": "Como você está hoje?",
+      "lead": "Responda em voz alta; depois revele um exemplo.",
+      "items": [
+       {
+        "q": "Como você está hoje? Por quê?",
+        "a": "Estou um pouco cansado, porque trabalhei muito. / Estou animada: hoje é sexta!"
+       },
+       {
+        "q": "Descreva um colega com ser e estar.",
+        "a": "O Pedro é alto e simpático. Hoje ele está feliz."
+       },
+       {
+        "q": "Como é sua cidade? Como ela está hoje?",
+        "a": "Heredia é tranquila. Hoje está chovendo."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Artigos e plural",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Artigos e plural",
+      "ctx": "Este é <b>o</b> celular da Ana. Ela tem <b>uns</b> livros e <b>uma</b> caneta.",
+      "regra": "<p><b>Definidos</b> (algo conhecido): o, a, os, as. <b>Indefinidos</b> (algo novo): um, uma, uns, umas.</p><p><b>Plural</b>: vogal + <b>s</b> (livro → livros); -r, -z → <b>-es</b> (professor → professores); -m → <b>-ns</b> (homem → homens).</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>masc.</th><th>fem.</th></tr><tr><td>definido</td><td>o / os</td><td>a / as</td></tr><tr><td>indefinido</td><td>um / uns</td><td>uma / umas</td></tr></table>",
+      "es": "Quase igual: <i>el/la/los/las → o/a/os/as</i>. Atenção ao gênero diferente: <b>o</b> leite (<i>la leche</i>), <b>a</b> viagem (<i>el viaje</i>), <b>a</b> árvore (<i>el árbol</i>), <b>o</b> sangue.",
+      "atencao": "Palavras em <b>-agem</b> são femininas: a viagem, a garagem, a mensagem."
+     }
+    ]
+   },
+   {
+    "secao": "Artigos e plural",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "O que tem na sua mochila?",
+      "lead": "Mostre ou imagine sua mochila. O colega pergunta e você responde.",
+      "cards": [
+       "O que você tem na mochila? Tenho um caderno, uns lápis e uma garrafa.",
+       "O colega aponta: De quem é o caderno? É meu.",
+       "Trocar: agora você pergunta."
+      ],
+      "check": [
+       "Usei um/uma/uns/umas para algo novo.",
+       "Usei o/a/os/as para algo já conhecido.",
+       "Fiz o plural corretamente."
+      ]
+     }
+    ]
+   }
+  ],
+  "trocar_img": [
+   {
+    "slide": "Gente que se encontra",
+    "de": "workteam",
+    "para": "rio-jovens"
+   },
+   {
+    "slide": "Um primeiro encontro",
+    "de": "workteam",
+    "para": "amigos-cumprimento"
+   },
+   {
+    "slide": "Troca de parceiros",
+    "de": "workteam",
+    "para": "sala-conversa"
+   },
+   {
+    "slide": "Na recepção do curso",
+    "de": "phone",
+    "para": "recepcao-curso"
+   },
+   {
+    "slide": "Crie um novo colega",
+    "de": "teacher",
+    "para": "crachas"
+   },
+   {
+    "slide": "Um objeto, vários objetos",
+    "de": "phone",
+    "para": "cadernos"
+   }
+  ]
+ },
+ "nab1-unidade2": {
+  "inserir": [
+   {
+    "secao": "Perguntas pessoais",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Para perguntar",
+      "ctx": "— <b>Qual</b> é o seu telefone? — <b>Onde</b> você estuda? — <b>Quantos</b> anos você tem?",
+      "regra": "<p><b>Qual?</b> (informação: nome, telefone) · <b>O que?</b> (coisa, ação) · <b>Quem?</b> · <b>Onde?</b> · <b>Quando?</b> · <b>Como?</b> · <b>Quanto(s)?</b> · <b>Por que?</b></p><p>Na conversa, o brasileiro também coloca a pergunta no fim: <i>Você mora onde?</i></p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>¿Cuál?</td><td>Qual?</td></tr><tr><td>¿Qué?</td><td>O que?</td></tr><tr><td>¿Quién?</td><td>Quem?</td></tr><tr><td>¿Dónde?</td><td>Onde?</td></tr><tr><td>¿Cuántos?</td><td>Quantos?</td></tr><tr><td>¿Por qué?</td><td>Por que?</td></tr></table>",
+      "es": "Atenção ao <b>O que</b>: <i>¿Qué haces?</i> → <b>O que</b> você faz?",
+      "atencao": "<s>Qué</s> você faz? → <b>O que</b> você faz? A resposta “porque” vem junto: Por que? — <b>Porque</b>…"
+     }
+    ]
+   },
+   {
+    "secao": "Dias da semana",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Minha semana ideal",
+      "lead": "Conte sua semana ideal; o colega compara com a dele.",
+      "cards": [
+       "Na segunda-feira, eu… Às quartas, eu…",
+       "No fim de semana, eu…",
+       "O colega diz: Eu também! / Eu não, eu…"
+      ],
+      "check": [
+       "Usei na/no + dia.",
+       "Usei às segundas (= todas as segundas).",
+       "Comparei com o colega."
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Possessivos",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Meu, seu, dele, dela",
+      "ctx": "— Este é <b>meu</b> colega. — E <b>sua</b> mochila? — É aquela azul. A mochila <b>dele</b> é preta.",
+      "regra": "<p>O possessivo concorda com a <b>coisa</b>: meu livro, minha caneta, meus livros.</p><p><b>Seu/sua</b> = de você. Para falar de outra pessoa, o brasileiro prefere <b>dele, dela</b> (depois do nome): o carro <b>dele</b>.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>masc.</th><th>fem.</th></tr><tr><td>eu</td><td>meu / meus</td><td>minha / minhas</td></tr><tr><td>você</td><td>seu / seus</td><td>sua / suas</td></tr><tr><td>ele / ela</td><td>o … dele / dela</td><td></td></tr><tr><td>nós</td><td>nosso / nossos</td><td>nossa / nossas</td></tr></table>",
+      "es": "<i>su coche</i> pode ser de você, dele ou deles; em português <b>seu</b> = de você e <b>dele/dela</b> evita a dúvida.",
+      "atencao": "<s>Mi</s> livro → <b>meu</b> livro. É comum usar artigo: <b>o</b> meu livro (em espanhol não)."
+     }
+    ]
+   },
+   {
+    "secao": "Possessivos",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Achados e perdidos",
+      "lead": "O professor junta alguns objetos da turma. Descubram de quem é cada um.",
+      "cards": [
+       "Pegue um objeto e pergunte: De quem é esta caneta? É sua?",
+       "Responda: Não, não é minha. Acho que é dele / dela.",
+       "Devolva: Aqui está o seu celular!"
+      ],
+      "check": [
+       "Usei meu/minha e seu/sua.",
+       "Usei dele/dela para outra pessoa.",
+       "Concordei com o objeto."
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Demonstrativos",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Este, esse, aquele",
+      "ctx": "<b>Este</b> celular aqui é meu. <b>Essa</b> bolsa aí é sua? <b>Aquela</b> bicicleta lá é da Ana.",
+      "regra": "<p><b>este</b> = perto de quem fala (aqui) · <b>esse</b> = perto de quem ouve (aí) · <b>aquele</b> = longe dos dois (lá).</p><p>Para coisas sem nome: <b>isto, isso, aquilo</b> (invariáveis). Na fala do Brasil, este e esse se misturam muito.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>perto de mim</th><th>perto de você</th><th>longe</th></tr><tr><td>masc.</td><td>este(s)</td><td>esse(s)</td><td>aquele(s)</td></tr><tr><td>fem.</td><td>esta(s)</td><td>essa(s)</td><td>aquela(s)</td></tr><tr><td>neutro</td><td>isto</td><td>isso</td><td>aquilo</td></tr></table>",
+      "es": "Como <i>este, ese, aquel / esto, eso, aquello</i>. A novidade são as contrações: <b>neste</b>, <b>nessa</b>, <b>daquele</b>, <b>naquilo</b>.",
+      "atencao": "<s>Ese</s> → <b>esse</b> (com ss). Em + este = <b>neste</b>, não <s>en este</s>."
+     }
+    ]
+   },
+   {
+    "secao": "O verbo ir",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Ir: para onde e como",
+      "ctx": "— Você <b>vai</b> ao centro? — <b>Vou</b>, <b>de</b> ônibus. Amanhã <b>vou viajar</b>.",
+      "regra": "<p><b>ir a / para</b> + lugar: vou <b>ao</b> cinema, vou <b>à</b> praia, vou <b>para</b> casa.</p><p><b>ir de</b> + transporte: de carro, de ônibus, de metrô. Mas: <b>a pé</b>.</p><p><b>Futuro imediato</b>: ir + infinitivo → vou estudar, vamos sair.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>ir</th></tr><tr><td>eu</td><td><b>vou</b></td></tr><tr><td>você / ele / ela</td><td><b>vai</b></td></tr><tr><td>nós</td><td><b>vamos</b></td></tr><tr><td>vocês / eles / elas</td><td><b>vão</b></td></tr></table>",
+      "es": "<i>Voy a viajar</i> → <b>Vou viajar</b>, sem o <b>a</b>! a + a = <b>à</b> (vou à praia), a + o = <b>ao</b>.",
+      "atencao": "<s>Vou a estudar</s> → <b>vou estudar</b>. <s>Vou en carro</s> → vou <b>de</b> carro."
+     }
+    ]
+   },
+   {
+    "secao": "O verbo ir",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Planos para o fim de semana",
+      "lead": "Em dupla, combinem um programa.",
+      "cards": [
+       "Pergunte: O que você vai fazer no sábado?",
+       "Responda com dois planos: Vou… e depois vou…",
+       "Combinem como vão: Vamos de ônibus ou a pé?"
+      ],
+      "check": [
+       "Usei vou / vai / vamos + infinitivo.",
+       "Usei ao / à / para.",
+       "Usei de + transporte ou a pé."
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "O verbo poder",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Posso? Pode?",
+      "ctx": "— <b>Posso</b> entrar? — Claro! — Você <b>pode</b> repetir, por favor?",
+      "regra": "<p><b>poder</b> + infinitivo: possibilidade (posso ir amanhã), permissão (posso abrir a janela?) e pedido educado (você pode me ajudar?).</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>poder</th></tr><tr><td>eu</td><td><b>posso</b></td></tr><tr><td>você / ele / ela</td><td><b>pode</b></td></tr><tr><td>nós</td><td><b>podemos</b></td></tr><tr><td>vocês / eles / elas</td><td><b>podem</b></td></tr></table>",
+      "es": "<i>puedo, puede</i> → <b>posso, pode</b>: sem o “ue” do espanhol.",
+      "atencao": "<s>Puedo</s> / <s>puede</s> → <b>posso</b> / <b>pode</b>. A resposta curta repete o verbo: — Posso? — <b>Pode!</b>"
+     }
+    ]
+   },
+   {
+    "secao": "O verbo poder",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Na sala de aula",
+      "lead": "Você é aluno e precisa de várias coisas. O professor (um colega) responde.",
+      "cards": [
+       "Peça permissão: Posso abrir a janela? Posso usar o celular?",
+       "Peça ajuda: Você pode repetir? Pode falar mais devagar?",
+       "O colega responde: Pode, sim! / Agora não pode."
+      ],
+      "check": [
+       "Usei posso para permissão.",
+       "Usei pode para pedir ajuda.",
+       "Respondi com pode / não pode."
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Ter e ter que",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Ter e ter que",
+      "ctx": "<b>Tenho</b> uma reunião às 8. <b>Tenho que</b> sair cedo. Você <b>tem</b> tempo amanhã?",
+      "regra": "<p><b>ter</b> = possuir (tenho um carro) e também idade e sensações: tenho 25 anos, tenho fome, sede, sono.</p><p><b>ter que</b> + infinitivo = obrigação: tenho que trabalhar.</p><p>Na fala, <b>tem</b> também quer dizer <b>há</b>: <i>Tem</i> um banco aqui perto?</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>ter</th></tr><tr><td>eu</td><td><b>tenho</b></td></tr><tr><td>você / ele / ela</td><td><b>tem</b></td></tr><tr><td>nós</td><td><b>temos</b></td></tr><tr><td>vocês / eles / elas</td><td><b>têm</b></td></tr></table>",
+      "es": "<i>tener que</i> = <b>ter que</b>. <i>Hay</i> → <b>há</b> ou, no dia a dia, <b>tem</b>.",
+      "atencao": "Eles <b>têm</b> leva acento (plural); ele <b>tem</b> não."
+     }
+    ]
+   }
+  ],
+  "trocar_img": [
+   {
+    "slide": "Dias, caminhos e planos",
+    "de": "bus",
+    "para": "pelourinho"
+   },
+   {
+    "slide": "Dez perguntas, uma pessoa",
+    "de": "workteam",
+    "para": "conversa-cafe"
+   },
+   {
+    "slide": "Uma semana de possibilidades",
+    "de": "agenda",
+    "para": "calendario"
+   },
+   {
+    "slide": "Achados e perdidos",
+    "de": "phone",
+    "para": "achados-perdidos"
+   },
+   {
+    "slide": "Para onde você vai?",
+    "de": "bus",
+    "para": "onibus-bahia"
+   }
+  ]
+ },
+ "nab1-unidade3": {
+  "inserir": [
+   {
+    "secao": "Pedir comida e bebida",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Pedir com educação",
+      "ctx": "— O que a senhora <b>vai pedir</b>? — <b>Eu queria</b> um suco de laranja e, para comer, um misto-quente.",
+      "regra": "<p><b>querer</b>: quero, quer, queremos, querem.</p><p>Para pedir com educação: <b>Eu queria…</b> / <b>Eu gostaria de…</b> / <b>Me traz…, por favor?</b> (informal).</p><p>No restaurante: <b>a conta, por favor</b>; <b>garçom!</b>; <b>para viagem</b> (para levar).</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>querer</th></tr><tr><td>eu</td><td><b>quero</b></td></tr><tr><td>você / ele / ela</td><td><b>quer</b></td></tr><tr><td>nós</td><td><b>queremos</b></td></tr><tr><td>vocês / eles / elas</td><td><b>querem</b></td></tr></table>",
+      "es": "<i>Quisiera / quería</i> → <b>queria</b>; <i>me gustaría</i> → <b>gostaria</b>. <i>La cuenta</i> → <b>a conta</b>; <i>para llevar</i> → <b>para viagem</b>.",
+      "atencao": "<s>Quiero</s> → <b>quero</b>; ele <s>quiere</s> → ele <b>quer</b>."
+     }
+    ]
+   },
+   {
+    "secao": "O verbo gostar",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Gostar de",
+      "ctx": "— Você <b>gosta de</b> café? — <b>Gosto</b>! <b>Gosto do</b> café brasileiro.",
+      "regra": "<p>Em português, quem gosta é o <b>sujeito</b>: eu gosto, ela gosta. O verbo pede sempre <b>de</b>.</p><p>de + o = <b>do</b> · de + a = <b>da</b>: gosto <b>do</b> Brasil, <b>da</b> praia. Com infinitivo: gosto <b>de</b> dançar.</p><p>Resposta curta: — Gosta? — <b>Gosto.</b> / <b>Não gosto.</b></p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>Me gusta el café.</td><td><b>Eu gosto do</b> café.</td></tr><tr><td>¿Te gustan las frutas?</td><td><b>Você gosta das</b> frutas?</td></tr><tr><td>Nos gusta bailar.</td><td><b>Nós gostamos de</b> dançar.</td></tr></table>",
+      "es": "A estrutura é diferente! <i>A mí me gusta</i> → <b>eu gosto de</b>. O verbo concorda com a pessoa, não com a coisa.",
+      "atencao": "<s>Me gusta café</s> / <s>Me gosta</s> → <b>Eu gosto de café</b>. Não esqueça o <b>de</b>!"
+     }
+    ]
+   },
+   {
+    "secao": "Verbos em -er",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Verbos regulares em -er",
+      "ctx": "— O que você <b>bebe</b> no café da manhã? — <b>Bebo</b> café com leite e <b>como</b> pão com manteiga.",
+      "regra": "<p>Tire o <b>-er</b> e acrescente: o / e / emos / em. Outros verbos: aprender, vender, escrever, entender, correr.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>comer</th><th>beber</th></tr><tr><td>eu</td><td>com<b>o</b></td><td>beb<b>o</b></td></tr><tr><td>você / ele / ela</td><td>com<b>e</b></td><td>beb<b>e</b></td></tr><tr><td>nós</td><td>com<b>emos</b></td><td>beb<b>emos</b></td></tr><tr><td>vocês / eles / elas</td><td>com<b>em</b></td><td>beb<b>em</b></td></tr></table>",
+      "es": "Igual a <i>como, come, comemos, comen</i>. Só a 3ª do plural muda: <i>comen</i> → <b>comem</b> (som nasal).",
+      "atencao": "<s>Comen</s> → <b>comem</b>; <s>aprenden</s> → <b>aprendem</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Verbos em -er",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Hábitos à mesa",
+      "lead": "Entreviste um colega sobre o que ele come e bebe.",
+      "cards": [
+       "O que você come no café da manhã? E no almoço?",
+       "Você bebe café? Quantas xícaras por dia?",
+       "Conte para a turma: Ela come… e bebe…"
+      ],
+      "check": [
+       "Usei como / come / comemos.",
+       "Usei bebo / bebe.",
+       "Contei sobre outra pessoa."
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Ser e estar",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Ser ou estar à mesa",
+      "ctx": "A comida mineira <b>é</b> deliciosa. — Hum, esta sopa <b>está</b> ótima! — E a cerveja <b>está</b> gelada.",
+      "regra": "<p><b>ser</b>: característica geral (O pão de queijo é mineiro. O restaurante é caro.)</p><p><b>estar</b>: impressão do momento (A sopa está fria. A carne está salgada hoje.)</p>",
+      "tabela": "<table class='conj'><tr><th>ser</th><th>estar</th></tr><tr><td>É bom (em geral).</td><td>Está bom (este prato, agora).</td></tr><tr><td>O café é forte.</td><td>O café está frio.</td></tr><tr><td>Ela é bonita.</td><td>Ela está bonita hoje.</td></tr></table>",
+      "es": "Como no espanhol: <i>es rico / está rico</i>. Comida no momento → <b>está</b>.",
+      "atencao": "Para elogiar o prato: <b>Está</b> uma delícia! (não <s>é</s> uma delícia, se é o prato de hoje)."
+     }
+    ]
+   }
+  ],
+  "trocar_img": [
+   {
+    "slide": "Descubra três gostos em comum",
+    "de": "amigos",
+    "para": "pizza-amigos"
+   },
+   {
+    "slide": "Um convite com espaço para responder",
+    "de": "amigos",
+    "para": "dois-cafes"
+   }
+  ]
+ },
+ "nab1-unidade4": {
+  "inserir": [
+   {
+    "secao": "Comparativos",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Comparar",
+      "ctx": "O apartamento de frente é <b>mais caro que</b> o de fundo, mas é <b>tão confortável quanto</b>.",
+      "regra": "<p><b>mais … (do) que</b> · <b>menos … (do) que</b> · <b>tão … quanto</b> (igualdade).</p><p>Irregulares: bom → <b>melhor</b>; ruim → <b>pior</b>; grande → <b>maior</b>; pequeno → <b>menor</b>.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>más caro que</td><td>mais caro (do) que</td></tr><tr><td>tan grande como</td><td>tão grande quanto</td></tr><tr><td>mejor / peor</td><td>melhor / pior</td></tr><tr><td>mayor / menor</td><td>maior / menor</td></tr></table>",
+      "es": "<i>tan … como</i> → <b>tão … quanto</b>. <i>Más grande</i> → <b>maior</b> (não se diz <s>mais grande</s>).",
+      "atencao": "<s>Mais bom</s> → <b>melhor</b>; <s>mais grande</s> → <b>maior</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Verbos em -ir",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Verbos em -ir",
+      "ctx": "— A que horas a loja <b>abre</b>? — <b>Abre</b> às 9. Nós <b>abrimos</b> às 8.",
+      "regra": "<p>Regulares: o / e / imos / em → abrir, assistir, decidir, partir, dividir, discutir.</p><p>Alguns mudam a vogal só na forma <b>eu</b>: preferir → <b>prefiro</b>; dormir → <b>durmo</b>; seguir → <b>sigo</b>; sentir → <b>sinto</b>.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>abrir</th><th>preferir</th></tr><tr><td>eu</td><td>abr<b>o</b></td><td>pref<b>iro</b></td></tr><tr><td>você / ele / ela</td><td>abr<b>e</b></td><td>prefer<b>e</b></td></tr><tr><td>nós</td><td>abr<b>imos</b></td><td>prefer<b>imos</b></td></tr><tr><td>vocês / eles / elas</td><td>abr<b>em</b></td><td>prefer<b>em</b></td></tr></table>",
+      "es": "<i>prefiero, prefiere</i> → <b>prefiro, prefere</b>; <i>duermo</i> → <b>durmo</b>: o português não tem o ditongo do espanhol.",
+      "atencao": "<s>Prefiero</s> → <b>prefiro</b>; ele <s>prefiere</s> → ele <b>prefere</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Verbos em -ir",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "A que horas abre?",
+      "lead": "Uma pessoa trabalha no balcão de informações de um shopping; a outra é turista.",
+      "cards": [
+       "Pergunte a que horas abrem e fecham a farmácia, o cinema e o banco.",
+       "Responda: A farmácia abre às… e fecha às…",
+       "Diga o que você prefere fazer primeiro: Prefiro ir ao…"
+      ],
+      "check": [
+       "Usei abre / abrem / fecha.",
+       "Usei prefiro.",
+       "Disse as horas: às dez, ao meio-dia."
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Fazer e preferir",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Fazer e preferir",
+      "ctx": "— O que você <b>faz</b> no fim de semana? — <b>Faço</b> compras. — Eu <b>prefiro</b> ficar em casa.",
+      "regra": "<p><b>fazer</b> é irregular: faço, faz, fazemos, fazem. Usos: fazer compras, fazer uma reserva, fazer frio, fazer exercício.</p><p><b>preferir</b>: prefiro, prefere, preferimos, preferem. Prefiro A <b>a</b> B (prefiro chá a café).</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>fazer</th><th>preferir</th></tr><tr><td>eu</td><td><b>faço</b></td><td><b>prefiro</b></td></tr><tr><td>você / ele / ela</td><td><b>faz</b></td><td>prefere</td></tr><tr><td>nós</td><td>fazemos</td><td>preferimos</td></tr><tr><td>vocês / eles / elas</td><td>fazem</td><td>preferem</td></tr></table>",
+      "es": "<i>hago, hace</i> → <b>faço, faz</b> (com ç). <i>Prefiero té a café</i> → <b>prefiro chá a café</b>.",
+      "atencao": "<s>Hago</s> → <b>faço</b>; ele <s>hace</s> → ele <b>faz</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Pernambuco: Caruaru",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "reveal",
+      "title": "Festa junina em Caruaru",
+      "lead": "Responda e compare com uma festa do seu país.",
+      "items": [
+       {
+        "q": "Que festa popular do seu país você prefere? Por quê?",
+        "a": "Prefiro… porque é mais animada que…"
+       },
+       {
+        "q": "O que as pessoas fazem nessa festa?",
+        "a": "Elas dançam, comem… e usam roupas…"
+       },
+       {
+        "q": "Você prefere uma festa grande ou pequena?",
+        "a": "Prefiro uma festa pequena: é mais tranquila."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Estar + gerúndio",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Estar + gerúndio",
+      "ctx": "— O chuveiro não <b>está funcionando</b>! — Já <b>estamos resolvendo</b>, senhora.",
+      "regra": "<p>Para ações em andamento: <b>estar</b> + verbo terminado em <b>-ndo</b>.</p><p>falar → fala<b>ndo</b> · comer → come<b>ndo</b> · abrir → abri<b>ndo</b>.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>agora</th></tr><tr><td>eu</td><td>estou estudando</td></tr><tr><td>você / ele / ela</td><td>está comendo</td></tr><tr><td>nós</td><td>estamos abrindo</td></tr><tr><td>vocês / eles / elas</td><td>estão trabalhando</td></tr></table>",
+      "es": "Igual a <i>estoy hablando</i>. No Brasil usamos o gerúndio (em Portugal dizem <i>estou a falar</i>).",
+      "atencao": "<s>Hablando</s> → fala<b>ndo</b>; <s>comiendo</s> → come<b>ndo</b> (sem o i)."
+     }
+    ]
+   },
+   {
+    "secao": "Imperativo",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Imperativo: dar instruções",
+      "ctx": "<b>Siga</b> em frente, <b>vire</b> à direita e <b>pegue</b> a segunda rua. <b>Não estacione</b> aqui!",
+      "regra": "<p>Para <b>você</b>: tire o <b>-o</b> da forma <b>eu</b> do presente e troque a vogal: falo → <b>fale</b>; como → <b>coma</b>; abro → <b>abra</b>; faço → <b>faça</b>.</p><p>Plural (vocês): fale<b>m</b>, coma<b>m</b>, abra<b>m</b>. Negativo: <b>não</b> + a mesma forma.</p><p>Na fala do dia a dia, o brasileiro também usa a forma do presente: <i>Fala mais alto! Vem cá!</i></p>",
+      "tabela": "<table class='conj'><tr><th></th><th>-ar</th><th>-er</th><th>-ir</th></tr><tr><td>você</td><td>fale</td><td>coma</td><td>abra</td></tr><tr><td>vocês</td><td>falem</td><td>comam</td><td>abram</td></tr><tr><td>irregulares</td><td>vá · seja · esteja · dê · faça</td><td></td><td></td></tr></table>",
+      "es": "Funciona como o imperativo de <i>usted</i>: <i>hable, coma, abra</i> → <b>fale, coma, abra</b>; <i>haga</i> → <b>faça</b>; <i>vaya</i> → <b>vá</b>.",
+      "atencao": "Para ser gentil, acrescente <b>por favor</b> ou use <i>Você pode…?</i>"
+     }
+    ]
+   },
+   {
+    "secao": "Imperativo",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Instruções da turma",
+      "lead": "Escrevam regras para a sala ou para um hotel e leiam como um aviso.",
+      "cards": [
+       "Escreva três instruções positivas: Desligue o celular. Fale português.",
+       "Escreva duas negativas: Não coma na sala.",
+       "Leia para a turma; os colegas dizem se concordam."
+      ],
+      "check": [
+       "Usei fale / coma / abra.",
+       "Usei não + imperativo.",
+       "Usei por favor."
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Placas de trânsito",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Placas e avisos",
+      "ctx": "Cuidado: aqui é <b>contramão</b>! E ali está escrito <b>proibido estacionar</b>.",
+      "regra": "<p><b>Proibido</b> + infinitivo: proibido estacionar, proibido virar à esquerda.</p><p><b>mão única</b> (um sentido) · <b>mão dupla</b> (dois sentidos) · <b>contramão</b> (sentido errado) · <b>sinal / semáforo</b> · <b>faixa de pedestres</b> · <b>lombada</b> · <b>multa</b>.</p>",
+      "tabela": "<table class='conj'><tr><th>Costa Rica</th><th>Brasil</th></tr><tr><td>semáforo</td><td>sinal, semáforo (SP: farol)</td></tr><tr><td>muerto / reductor</td><td>lombada, quebra-molas</td></tr><tr><td>una vía</td><td>mão única</td></tr><tr><td>contravía</td><td>contramão</td></tr><tr><td>parquear</td><td>estacionar</td></tr></table>",
+      "es": "<i>Prohibido estacionar</i> = <b>proibido estacionar</b> (sem o h).",
+      "atencao": "<s>Parquear</s> não se usa: diga <b>estacionar</b>; o lugar é o <b>estacionamento</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Placas de trânsito",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Guarda de trânsito por um dia",
+      "lead": "Um colega dirige (imaginariamente) e comete erros; você é o guarda.",
+      "cards": [
+       "Guarda: O senhor está na contramão! Aqui é proibido estacionar.",
+       "Motorista: Desculpe! Onde posso estacionar?",
+       "Guarda: Siga em frente; o estacionamento fica à direita."
+      ],
+      "check": [
+       "Usei proibido + infinitivo.",
+       "Usei vocabulário de trânsito.",
+       "Dei uma instrução no imperativo."
+      ]
+     }
+    ]
+   }
+  ],
+  "trocar_img": [
+   {
+    "slide": "Prefere isto ou aquilo?",
+    "de": "cafe-janela",
+    "para": "xicara-cafe"
+   },
+   {
+    "slide": "Guia da sua cidade",
+    "de": "mapa-viagem",
+    "para": "mapa-rua"
+   }
+  ]
+ },
+ "nab1-unidade5": {
+  "inserir": [
+   {
+    "secao": "Tipos de moradia",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Há, tem: descrever a casa",
+      "ctx": "O apartamento <b>tem</b> dois quartos e uma varanda. No prédio <b>há</b> elevador e garagem.",
+      "regra": "<p><b>ter</b> + coisa: a casa tem três quartos.</p><p><b>há</b> (formal) / <b>tem</b> (falado) = existir: há um parque perto; tem uma padaria na esquina.</p><p>Tipos de moradia: casa, apartamento, kitnet, sobrado, casa de vila, condomínio. Para alugar: <b>aluguel</b>, <b>condomínio</b>, <b>imobiliária</b>.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>hay</td><td>há / tem</td></tr><tr><td>alquiler</td><td>aluguel</td></tr><tr><td>piso, departamento</td><td>apartamento</td></tr><tr><td>inmobiliaria</td><td>imobiliária</td></tr></table>",
+      "es": "<i>Hay</i> → <b>há</b> (escrito) ou <b>tem</b> (conversa). Os dois são invariáveis: há/tem dois quartos.",
+      "atencao": "<s>Hay</s> → <b>há</b> (com h e acento)."
+     }
+    ]
+   },
+   {
+    "secao": "Tipos de moradia",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Na imobiliária",
+      "lead": "Uma pessoa procura um lugar para morar; a outra trabalha na imobiliária.",
+      "cards": [
+       "Cliente: Estou procurando um apartamento para alugar. Precisa ter…",
+       "Corretor: Temos um apartamento com… Há… perto.",
+       "Cliente pergunta o preço do aluguel e do condomínio e decide."
+      ],
+      "check": [
+       "Usei tem / há.",
+       "Fiz perguntas sobre preço e lugar.",
+       "Expressei uma preferência."
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Cômodos e atividades",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "reveal",
+      "title": "Onde você faz isso?",
+      "lead": "Responda com o cômodo da casa.",
+      "items": [
+       {
+        "q": "Onde você estuda?",
+        "a": "Estudo no quarto / na sala / na cozinha."
+       },
+       {
+        "q": "Onde você descansa no fim de semana?",
+        "a": "Descanso na varanda, na rede."
+       },
+       {
+        "q": "Qual é o seu cômodo preferido? Por quê?",
+        "a": "Prefiro a cozinha porque gosto de cozinhar."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Descrever lugares",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Adjetivos: descrever lugares",
+      "ctx": "Esta sala é um pouco <b>escura</b>, mas o quarto é <b>claro</b> e <b>tranquilo</b>.",
+      "regra": "<p>O adjetivo concorda com o nome: quarto escur<b>o</b>, sala escur<b>a</b>, quartos escur<b>os</b>.</p><p>Muitos terminam em -e ou consoante e não mudam no feminino: grande, confortável, agradável.</p><p>Para suavizar: <b>um pouco</b> pequeno; para reforçar: <b>muito</b> barulhento.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>+</th><th>−</th></tr><tr><td>luz</td><td>claro</td><td>escuro</td></tr><tr><td>barulho</td><td>tranquilo, silencioso</td><td>barulhento</td></tr><tr><td>tamanho</td><td>grande, amplo</td><td>pequeno, apertado</td></tr><tr><td>preço</td><td>barato</td><td>caro</td></tr></table>",
+      "es": "<i>Ruidoso</i> → <b>barulhento</b>; <i>luminoso</i> → <b>claro</b>.",
+      "atencao": "<s>Muito grande</s> está certo; <s>mui</s> não existe: <b>muito</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Objetos da casa",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Minha casa nova",
+      "lead": "Você mudou de casa. Descreva para um colega e peça ajuda para decorar.",
+      "cards": [
+       "Descreva: A sala é…, tem…, mas não tem…",
+       "Peça opinião: Onde coloco o sofá?",
+       "O colega sugere: Coloque o sofá ao lado da janela."
+      ],
+      "check": [
+       "Usei adjetivos com concordância.",
+       "Usei vocabulário de objetos.",
+       "Usei preposições de lugar."
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Localização",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Onde está?",
+      "ctx": "— <b>Cadê</b> a chave? — Está <b>em cima da</b> mesa, <b>ao lado do</b> celular.",
+      "regra": "<p>em cima de · embaixo de · ao lado de · atrás de · em frente a / de · dentro de · entre … e …</p><p>Com artigo há contração: em cima <b>da</b> mesa, ao lado <b>do</b> sofá. <b>Cadê?</b> = onde está? (informal).</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>encima de</td><td>em cima de</td></tr><tr><td>debajo de</td><td>embaixo de</td></tr><tr><td>al lado de</td><td>ao lado de</td></tr><tr><td>detrás de</td><td>atrás de</td></tr><tr><td>enfrente de</td><td>em frente a / de</td></tr></table>",
+      "es": "Muito parecido! Só muda a forma: <i>encima</i> → <b>em cima</b> (duas palavras), <i>debajo</i> → <b>embaixo</b>.",
+      "atencao": "Faça a contração: em cima <s>de a</s> mesa → em cima <b>da</b> mesa."
+     }
+    ]
+   },
+   {
+    "secao": "Pretérito perfeito regular",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Pretérito perfeito: verbos regulares",
+      "ctx": "Ontem eu <b>trabalhei</b> até as 6, <b>comi</b> num restaurante e <b>assisti</b> a um filme.",
+      "regra": "<p>Ações terminadas no passado (ontem, no sábado, na semana passada).</p><p>Atenção: <b>nós falamos</b> é igual no presente e no passado; o contexto mostra o tempo.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>falar</th><th>comer</th><th>abrir</th></tr><tr><td>eu</td><td>fal<b>ei</b></td><td>com<b>i</b></td><td>abr<b>i</b></td></tr><tr><td>você / ele / ela</td><td>fal<b>ou</b></td><td>com<b>eu</b></td><td>abr<b>iu</b></td></tr><tr><td>nós</td><td>fal<b>amos</b></td><td>com<b>emos</b></td><td>abr<b>imos</b></td></tr><tr><td>vocês / eles / elas</td><td>fal<b>aram</b></td><td>com<b>eram</b></td><td>abr<b>iram</b></td></tr></table>",
+      "es": "Corresponde a <i>hablé, habló, comí, comió</i>. Como na Costa Rica, o brasileiro usa o perfeito simples até para hoje: <i>Hoje eu comi</i> (<i>hoy comí / he comido</i>).",
+      "atencao": "<s>Habló</s> → fal<b>ou</b>; <s>comió</s> → com<b>eu</b>; <s>abrió</s> → abr<b>iu</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Pretérito perfeito regular",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "O que você fez ontem?",
+      "lead": "Conte seu dia de ontem em cinco frases; o colega faz perguntas.",
+      "cards": [
+       "Comece: Ontem eu acordei às… Depois…",
+       "O colega pergunta: Você almoçou onde? A que horas você chegou em casa?",
+       "Contem para a turma uma coisa interessante do dia do colega."
+      ],
+      "check": [
+       "Usei -ei / -ou / -i / -eu.",
+       "Usei marcadores: ontem, depois, à noite.",
+       "Contei sobre outra pessoa (ele/ela …ou)."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "nab1-unidade6": {
+  "inserir": [
+   {
+    "secao": "Rotina e frequência",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Com que frequência?",
+      "ctx": "<b>Sempre</b> acordo às 6. <b>Às vezes</b> vou de bicicleta, mas <b>nunca</b> chego atrasada.",
+      "regra": "<p>sempre · quase sempre · geralmente · muitas vezes · às vezes · raramente · quase nunca · nunca.</p><p><b>todo dia</b> / <b>todos os dias</b> · uma vez <b>por</b> semana · duas vezes <b>por</b> mês.</p><p><b>Nunca</b> antes do verbo dispensa o <b>não</b>: nunca bebo café.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>a veces</td><td>às vezes</td></tr><tr><td>todos los días</td><td>todo dia / todos os dias</td></tr><tr><td>una vez a la semana</td><td>uma vez por semana</td></tr><tr><td>casi nunca</td><td>quase nunca</td></tr></table>",
+      "es": "<i>Una vez a la semana</i> → uma vez <b>por</b> semana.",
+      "atencao": "<s>A veces</s> → <b>às vezes</b> (com crase)."
+     }
+    ]
+   },
+   {
+    "secao": "Passado, presente e futuro",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "reveal",
+      "title": "Ontem, hoje e amanhã",
+      "lead": "Responda com três tempos diferentes.",
+      "items": [
+       {
+        "q": "O que você fez ontem à noite?",
+        "a": "Ontem à noite eu fui ao cinema."
+       },
+       {
+        "q": "O que você faz agora, normalmente, às sextas?",
+        "a": "Às sextas eu janto com amigos."
+       },
+       {
+        "q": "O que você vai fazer amanhã?",
+        "a": "Amanhã eu vou estudar e depois vou à academia."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Pretérito perfeito irregular",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Perfeito: verbos irregulares",
+      "ctx": "No sábado <b>fui</b> à praia. <b>Fez</b> muito calor! <b>Tive</b> que voltar cedo porque <b>estive</b> no trabalho de manhã.",
+      "regra": "<p><b>ser</b> e <b>ir</b> têm a mesma forma: fui, foi, fomos, foram. O contexto mostra o sentido.</p><p>Outros irregulares: fazer → fiz/fez; ter → tive/teve; estar → estive/esteve; poder → pude/pôde; querer → quis/quis; dar → dei/deu.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>ser / ir</th><th>fazer</th><th>ter</th><th>estar</th></tr><tr><td>eu</td><td>fui</td><td>fiz</td><td>tive</td><td>estive</td></tr><tr><td>você / ele / ela</td><td>foi</td><td>fez</td><td>teve</td><td>esteve</td></tr><tr><td>nós</td><td>fomos</td><td>fizemos</td><td>tivemos</td><td>estivemos</td></tr><tr><td>vocês / eles / elas</td><td>foram</td><td>fizeram</td><td>tiveram</td><td>estiveram</td></tr></table>",
+      "es": "Muito parecido: <i>fui, hice, tuve, estuve, pude, quise, di</i> → <b>fui, fiz, tive, estive, pude, quis, dei</b>.",
+      "atencao": "<s>Hizo</s> → <b>fez</b>; <s>tuvo</s> → <b>teve</b>; ele <b>pôde</b> (passado) tem acento; ele <b>pode</b> (presente) não."
+     }
+    ]
+   },
+   {
+    "secao": "Pronomes o, a, os, as",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Pronomes o, a, os, as",
+      "ctx": "— Você viu a Ana? — Vi, sim. Eu <b>a</b> vi ontem. — E os livros? — Comprei-<b>os</b> / <b>Os</b> comprei hoje.",
+      "regra": "<p>Substituem o objeto direto: vi <b>a Ana</b> → <b>a</b> vi.</p><p>Depois de infinitivo, o <b>-r</b> cai e entra <b>-lo/-la</b>: vou comprar o livro → vou compr<b>á-lo</b>.</p><p>Na fala do Brasil é muito comum: <i>Eu vi ela</i>, ou simplesmente <i>Eu vi</i>. Nos textos escritos, use o pronome.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português (escrito)</th><th>fala informal</th></tr><tr><td>Lo vi.</td><td>Eu o vi.</td><td>Eu vi ele.</td></tr><tr><td>La compré.</td><td>Eu a comprei.</td><td>Eu comprei.</td></tr><tr><td>Voy a comprarlo.</td><td>Vou comprá-lo.</td><td>Vou comprar.</td></tr></table>",
+      "es": "<i>lo, la, los, las</i> → <b>o, a, os, as</b>. <i>comprarlo</i> → <b>comprá-lo</b> (com hífen e acento).",
+      "atencao": "Não confunda: <b>o</b> pronome (eu <b>o</b> vi) e <b>o</b> artigo (<b>o</b> livro)."
+     }
+    ]
+   },
+   {
+    "secao": "Pronomes o, a, os, as",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Já fez?",
+      "lead": "Uma pessoa pergunta se a outra já fez as tarefas; a outra responde com pronome.",
+      "cards": [
+       "Pergunte: Você comprou o pão? Você viu a professora? Você pagou as contas?",
+       "Responda: Comprei, sim. Eu o comprei de manhã. / Não, ainda vou pagá-las.",
+       "Troquem os papéis."
+      ],
+      "check": [
+       "Usei o / a / os / as.",
+       "Usei -lo / -la depois do infinitivo.",
+       "Respondi sem repetir o nome."
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Meses e datas",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Datas",
+      "ctx": "O Carnaval é <b>em</b> fevereiro. Meu aniversário é <b>no dia</b> 5 <b>de</b> março. O Dia do Trabalho é <b>primeiro</b> de maio.",
+      "regra": "<p><b>em</b> + mês: em janeiro · <b>no dia</b> + número: no dia 10 · data completa: <b>10 de maio de 2026</b>.</p><p>O dia 1 é <b>primeiro</b>: primeiro de janeiro. Os meses se escrevem com letra minúscula.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>el 5 de marzo</td><td>no dia 5 de março</td></tr><tr><td>en enero</td><td>em janeiro</td></tr><tr><td>el primero de mayo</td><td>primeiro de maio</td></tr><tr><td>¿Qué fecha es hoy?</td><td>Que dia é hoje?</td></tr></table>",
+      "es": "<i>El 5 de marzo</i> → <b>no dia</b> 5 de março (com a preposição em).",
+      "atencao": "Pergunta comum: <b>Que dia é hoje?</b> — Hoje é dia 12."
+     }
+    ]
+   },
+   {
+    "secao": "Meses e datas",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Calendário da turma",
+      "lead": "Montem juntos um calendário com datas importantes da turma e do Brasil.",
+      "cards": [
+       "Diga seu aniversário: Meu aniversário é no dia… de…",
+       "Diga um feriado do seu país e um do Brasil.",
+       "Perguntem: Em que mês é o Carnaval? Quando é a festa junina?"
+      ],
+      "check": [
+       "Usei no dia + número.",
+       "Usei em + mês.",
+       "Disse primeiro para o dia 1."
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Pronúncia do L",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "reveal",
+      "title": "Diga e compare",
+      "lead": "Leia em voz alta; depois revele a dica.",
+      "items": [
+       {
+        "q": "Brasil · Portugal · papel · azul",
+        "a": "O L no fim da sílaba soa como U: Brasiu, Portugau, papéu, azuu."
+       },
+       {
+        "q": "mal × mau",
+        "a": "No Brasil soam iguais: [mau]. O contexto mostra se é advérbio (mal) ou adjetivo (mau)."
+       },
+       {
+        "q": "alto · calma · sol · Natal",
+        "a": "auto, cauma, sou, Natau: o L vira U antes de consoante ou no fim."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "trocar_img": [
+   {
+    "slide": "Dias que viram histórias",
+    "de": "cooking",
+    "para": "orla-guaiba"
+   },
+   {
+    "slide": "Nossa missão",
+    "de": "amigos",
+    "para": "feira-redencao"
+   },
+   {
+    "slide": "Uma história com três imagens",
+    "de": "bus",
+    "para": "rodoviaria-poa"
+   },
+   {
+    "slide": "Rotina também tem tempo livre",
+    "de": "parque",
+    "para": "parque-redencao"
+   },
+   {
+    "slide": "Qual rotina combina?",
+    "de": "agenda",
+    "para": "despertador"
+   },
+   {
+    "slide": "Entrevista: como foi seu dia?",
+    "de": "shopping",
+    "para": "conversa-rua"
+   },
+   {
+    "slide": "A mensagem que resolve",
+    "de": "phone",
+    "para": "mensagem-celular"
+   }
+  ]
+ }
+}

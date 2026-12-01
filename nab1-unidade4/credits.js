@@ -52,5 +52,17 @@ window.CREDITS={
   "author": "Max Vakhtbovych",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/interior-of-bright-room-in-hotel-6186819/"
+ },
+ "xicara-cafe": {
+  "title": "a time for a cup of coffee",
+  "author": "OiMax",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/72396314@N00/2260643716"
+ },
+ "mapa-rua": {
+  "title": "25.DCN.Q.WDC.7oct06",
+  "author": "Elvert Barnes",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/95413346@N00/264562846"
  }
 };

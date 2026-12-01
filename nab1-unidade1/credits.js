@@ -70,5 +70,41 @@ window.CREDITS={
   "author": "Mikhail Nilov",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/office-team-sitting-at-the-table-7988240/"
+ },
+ "recepcao-curso": {
+  "title": "Presiding Officer, Rosemary Butler AM at the Royal Welsh Show / Lywydd Rosemary Butler AC, Sioe Frenhinol Cymru 2011",
+  "author": "National Assembly For Wales / Cynulliad Cymru",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/39069511@N03/5976959139"
+ },
+ "sala-conversa": {
+  "title": "Back to school: USACE engineer interns in Europe to mentor students on academic futures",
+  "author": "USACE Europe District",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/34728058@N08/4594968855"
+ },
+ "amigos-cumprimento": {
+  "title": "Viene and friends",
+  "author": "barry.pousman",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/27202949@N00/5350653817"
+ },
+ "rio-jovens": {
+  "title": "File:Two Mentos vendors on the Copacabana promenade at night, Rio de Janeiro, Brazil.jpg",
+  "author": "Wilfredor",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Two_Mentos_vendors_on_the_Copacabana_promenade_at_night,_Rio_de_Janeiro,_Brazil.jpg"
+ },
+ "crachas": {
+  "title": "Brian Reynolds and Brian Reynolds",
+  "author": "Brian Reynolds",
+  "license": "CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/14246866@N05/2308832794"
+ },
+ "cadernos": {
+  "title": "Notebooks with Pattern Design",
+  "author": "VFS Digital Design",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/58816914@N05/5396609108"
  }
 };

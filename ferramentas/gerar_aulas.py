@@ -301,6 +301,7 @@ def gerar(inf):
     lines += ["  " + js(s) + "," for s in S] + ["];"]
     (out / "content.js").write_text("\n".join(lines) + "\n")
     (out / "credits.js").write_text("window.CREDITS=" + json.dumps(cred, ensure_ascii=False, indent=1) + ";\n")
+    from aplicar_correcoes import imagens_biblioteca; imagens_biblioteca(inf["dir"])  # fotos novas (ferramentas/imagens)
 
     tipos = {s["type"] for s in S}
     chips = ["📱 Sala com QR"] + [c for t_, c in (("memory", "Memória"), ("photoquiz", "Fotos"), ("sort", "Classificar"), ("hangman", "Forca")) if t_ in tipos][:3] + ["Equipes"]
