@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b3d2c"/><stop offset=".6" stop-color="#0d5a3a"/><stop offset="1" stop-color="#16784a"/></linearGradient></defs>
+<rect width="960" height="500" fill="url(#bg)"/>
+<circle cx="820" cy="80" r="160" fill="#c9dc4a" opacity=".12"/>
+<g><path d="M200,250 L170.7,102.9 A150,150 0 0 1 229.3,102.9 Z" fill="#1f8f4e" stroke="#fff" stroke-width="3"/>
+<text x="200.0" y="122.0" transform="rotate(-90.0 200.0 122.0)" text-anchor="end" dominant-baseline="middle" font-family="Nunito,Arial,sans-serif" font-weight="900" font-size="17" fill="#fff">500</text>
+<path d="M200,250 L229.3,102.9 A150,150 0 0 1 283.3,125.3 Z" fill="#145da1" stroke="#fff" stroke-width="3"/>
+<text x="249.0" y="131.7" transform="rotate(-67.5 249.0 131.7)" text-anchor="end" dominant-baseline="middle" font-family="Nunito,Arial,sans-serif" font-weight="900" font-size="17" fill="#fff">200</text>
+<path d="M200,250 L283.3,125.3 A150,150 0 0 1 324.7,166.7 Z" fill="#eef2f4" stroke="#fff" stroke-width="3"/>
+<path d="M200,250 L324.7,166.7 A150,150 0 0 1 347.1,220.7 Z" fill="#6b4598" stroke="#fff" stroke-width="3"/>
+<text x="318.3" y="201.0" transform="rotate(-22.5 318.3 201.0)" text-anchor="end" dominant-baseline="middle" font-family="Nunito,Arial,sans-serif" font-weight="900" font-size="17" fill="#fff">300</text>
+<path d="M200,250 L347.1,220.7 A150,150 0 0 1 347.1,279.3 Z" fill="#a6462d" stroke="#fff" stroke-width="3"/>
+<text x="328.0" y="250.0" transform="rotate(0.0 328.0 250.0)" text-anchor="end" dominant-baseline="middle" font-family="Nunito,Arial,sans-serif" font-weight="900" font-size="17" fill="#fff">800</text>
+<path d="M200,250 L347.1,279.3 A150,150 0 0 1 324.7,333.3 Z" fill="#0d7c8c" stroke="#fff" stroke-width="3"/>
+<text x="318.3" y="299.0" transform="rotate(22.5 318.3 299.0)" text-anchor="end" dominant-baseline="middle" font-family="Nunito,Arial,sans-serif" font-weight="900" font-size="17" fill="#fff">150</text>
+<path d="M200,250 L324.7,333.3 A150,150 0 0 1 283.3,374.7 Z" fill="#b8860b" stroke="#fff" stroke-width="3"/>
+<text x="290.5" y="340.5" transform="rotate(45.0 290.5 340.5)" text-anchor="end" dominant-baseline="middle" font-family="Nunito,Arial,sans-serif" font-weight="900" font-size="17" fill="#fff">400</text>
+<path d="M200,250 L283.3,374.7 A150,150 0 0 1 229.3,397.1 Z" fill="#151515" stroke="#fff" stroke-width="3"/>
+<path d="M200,250 L229.3,397.1 A150,150 0 0 1 170.7,397.1 Z" fill="#1f8f4e" stroke="#fff" stroke-width="3"/>
+<text x="200.0" y="378.0" transform="rotate(90.0 200.0 378.0)" text-anchor="end" dominant-baseline="middle" font-family="Nunito,Arial,sans-serif" font-weight="900" font-size="17" fill="#fff">250</text>
+<path d="M200,250 L170.7,397.1 A150,150 0 0 1 116.7,374.7 Z" fill="#145da1" stroke="#fff" stroke-width="3"/>
+<text x="151.0" y="368.3" transform="rotate(112.5 151.0 368.3)" text-anchor="end" dominant-baseline="middle" font-family="Nunito,Arial,sans-serif" font-weight="900" font-size="17" fill="#fff">600</text>
+<path d="M200,250 L116.7,374.7 A150,150 0 0 1 75.3,333.3 Z" fill="#c26a00" stroke="#fff" stroke-width="3"/>
+<text x="109.5" y="340.5" transform="rotate(135.0 109.5 340.5)" text-anchor="end" dominant-baseline="middle" font-family="Nunito,Arial,sans-serif" font-weight="900" font-size="17" fill="#fff">100</text>
+<path d="M200,250 L75.3,333.3 A150,150 0 0 1 52.9,279.3 Z" fill="#eef2f4" stroke="#fff" stroke-width="3"/>
+<path d="M200,250 L52.9,279.3 A150,150 0 0 1 52.9,220.7 Z" fill="#a6462d" stroke="#fff" stroke-width="3"/>
+<text x="72.0" y="250.0" transform="rotate(180.0 72.0 250.0)" text-anchor="end" dominant-baseline="middle" font-family="Nunito,Arial,sans-serif" font-weight="900" font-size="17" fill="#fff">350</text>
+<path d="M200,250 L52.9,220.7 A150,150 0 0 1 75.3,166.7 Z" fill="#0d7c8c" stroke="#fff" stroke-width="3"/>
+<text x="81.7" y="201.0" transform="rotate(202.5 81.7 201.0)" text-anchor="end" dominant-baseline="middle" font-family="Nunito,Arial,sans-serif" font-weight="900" font-size="17" fill="#fff">1000</text>
+<path d="M200,250 L75.3,166.7 A150,150 0 0 1 116.7,125.3 Z" fill="#b8860b" stroke="#fff" stroke-width="3"/>
+<text x="109.5" y="159.5" transform="rotate(225.0 109.5 159.5)" text-anchor="end" dominant-baseline="middle" font-family="Nunito,Arial,sans-serif" font-weight="900" font-size="17" fill="#fff">450</text>
+<path d="M200,250 L116.7,125.3 A150,150 0 0 1 170.7,102.9 Z" fill="#c2185b" stroke="#fff" stroke-width="3"/>
+<text x="151.0" y="131.7" transform="rotate(247.5 151.0 131.7)" text-anchor="end" dominant-baseline="middle" font-family="Nunito,Arial,sans-serif" font-weight="900" font-size="17" fill="#fff">700</text></g>
+<circle cx="200" cy="250" r="150" fill="none" stroke="#0b3d2c" stroke-width="8"/>
+<circle cx="200" cy="250" r="34" fill="#fff" stroke="#0d5a3a" stroke-width="5"/>
+<text x="200" y="251" text-anchor="middle" dominant-baseline="middle" font-size="30">🎡</text>
+<path d="M184,76 L216,76 L200,108 Z" fill="#c26a00" stroke="#fff" stroke-width="3"/>
+<rect x="400" y="112" width="44" height="56" rx="8" fill="#fff6c2"/><text x="422" y="152" text-anchor="middle" font-family="Nunito,Arial,sans-serif" font-weight="900" font-size="34" fill="#0b3d2c">G</text><rect x="450" y="112" width="44" height="56" rx="8" fill="#1f8f4e" stroke="#7bd39c" stroke-width="2"/><rect x="500" y="112" width="44" height="56" rx="8" fill="#1f8f4e" stroke="#7bd39c" stroke-width="2"/><rect x="550" y="112" width="44" height="56" rx="8" fill="#fff6c2"/><text x="572" y="152" text-anchor="middle" font-family="Nunito,Arial,sans-serif" font-weight="900" font-size="34" fill="#0b3d2c">A</text><text x="612" y="148" text-anchor="middle" font-family="Nunito,Arial,sans-serif" font-weight="900" font-size="40" fill="#fff">-</text><rect x="626" y="112" width="44" height="56" rx="8" fill="#fff6c2"/><text x="648" y="152" text-anchor="middle" font-family="Nunito,Arial,sans-serif" font-weight="900" font-size="34" fill="#0b3d2c">L</text><rect x="676" y="112" width="44" height="56" rx="8" fill="#1f8f4e" stroke="#7bd39c" stroke-width="2"/><rect x="726" y="112" width="44" height="56" rx="8" fill="#fff6c2"/><text x="748" y="152" text-anchor="middle" font-family="Nunito,Arial,sans-serif" font-weight="900" font-size="34" fill="#0b3d2c">T</text><rect x="776" y="112" width="44" height="56" rx="8" fill="#1f8f4e" stroke="#7bd39c" stroke-width="2"/><rect x="826" y="112" width="44" height="56" rx="8" fill="#fff6c2"/><text x="848" y="152" text-anchor="middle" font-family="Nunito,Arial,sans-serif" font-weight="900" font-size="34" fill="#0b3d2c">A</text><rect x="876" y="112" width="44" height="56" rx="8" fill="#1f8f4e" stroke="#7bd39c" stroke-width="2"/>
+<text x="400" y="250" font-family="Nunito,Arial,sans-serif" font-weight="900" font-size="30" fill="#c9dc4a">Gire, diga uma letra</text>
+<text x="400" y="290" font-family="Nunito,Arial,sans-serif" font-weight="900" font-size="30" fill="#fff">e descubra a palavra!</text>
+<g font-family="Nunito,Arial,sans-serif" font-weight="900" font-size="22">
+<rect x="400" y="330" width="120" height="40" rx="20" fill="#e8f6ee"/><text x="460" y="357" text-anchor="middle" fill="#2e8b57">★ Fácil</text>
+<rect x="532" y="330" width="140" height="40" rx="20" fill="#fff3d6"/><text x="602" y="357" text-anchor="middle" fill="#9a6200">★★ Médio</text>
+<rect x="684" y="330" width="160" height="40" rx="20" fill="#fde8e8"/><text x="764" y="357" text-anchor="middle" fill="#b3261e">★★★ Difícil</text>
+</g>
+</svg>

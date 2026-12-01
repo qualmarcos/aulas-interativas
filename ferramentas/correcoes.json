@@ -1,0 +1,75 @@
+{
+  "_sobre": "Correções de qualidade das aulas geradas (revisão de repetições, 01/12/2026). Aplicadas por gerar_aulas.py e por: python3 ferramentas/aplicar_correcoes.py. 'titulo' = novo título da aula; 'capas' = {capa antiga: [nova capa, nova estrutura ou null]}; 'slides' = {título do slide: campos que substituem os do gerador}.",
+  "nab2-unidade4": {
+    "_motivo": "Título igual ao da Revisão 1 e 2 do NAB2 (Gente, encontros e histórias).",
+    "titulo": "Famílias, festas e gerações"
+  },
+  "nab2-unidade5": {
+    "_motivo": "Seção, ordenação, memória de particípios e role-play quase iguais aos da Unidade 4.",
+    "capas": { "Mais-que-perfeito composto": ["Tenho feito × tinha feito", "perfeito composto (algo recente que se repete) × mais-que-perfeito (antes de outro passado)"] },
+    "slides": {
+      "O particípio na mala": {
+        "title": "Particípios da família",
+        "lead": "Encontre o verbo e o particípio. Dica: os derivados seguem o verbo de base (fazer → feito, refazer → refeito).<br><span style=\"font-size:.9em\">💬 Use dois pares em frases com tenho/temos + particípio sobre a sua semana.</span>",
+        "pairs": [["vir", "vindo"], ["cobrir", "coberto"], ["descobrir", "descoberto"], ["rever", "revisto"], ["refazer", "refeito"], ["descrever", "descrito"]]
+      },
+      "Reconstrua o imprevisto (1)": {
+        "title": "Um passeio em Bonito (1)",
+        "lead": "Ordene os fatos do mais antigo para o mais recente. Depois conte a história com: Quando o guia cancelou o passeio, Rui já tinha…",
+        "items": ["Na sexta, Rui reservou um passeio de flutuação em Bonito.", "No sábado, comprou uma capa à prova d’água para o celular.", "No domingo, choveu muito e o guia cancelou o passeio.", "Na segunda, o rio estava limpo e Rui finalmente flutuou entre os peixes."]
+      },
+      "A mala que viajou sem dono": {
+        "title": "O passeio que mudou de planos",
+        "lead": "Criem uma história breve sobre um passeio que não saiu como o planejado.<br><span style=\"font-size:.9em\">💬 Apresente sua ideia e faça uma pergunta para continuar a conversa.</span>",
+        "cards": ["O que o grupo já tinha preparado antes do passeio?", "O que aconteceu de surpresa quando vocês chegaram?", "O que vocês têm feito desde então para planejar melhor?"],
+        "check": ["Mostrei duas ações em sequência.", "Usei já tinha + particípio.", "Usei tenho/temos + particípio para algo recente."]
+      }
+    }
+  },
+  "nab3-unidade3": {
+    "_motivo": "Capa com o mesmo nome da Unidade 2 (Demonstrativos); aqui o foco é retomar ideias no texto.",
+    "capas": { "Demonstrativos": ["Demonstrativos no texto", "isso, isto, aquilo retomam ideias · este, esse, aquele em formulários"] }
+  },
+  "nab3-unidade9": {
+    "_motivo": "Título repetia o recorte cultural; memória de particípios igual à do NAB2.",
+    "titulo": "Lazer, convites e outros caminhos",
+    "capas": { "Registro": ["Registro e variação", "formal × informal · interjeições · a língua varia"] },
+    "slides": {
+      "Particípios para outros caminhos": {
+        "title": "Verbos com dois particípios",
+        "lead": "Encontre os pares. Alguns verbos têm dois particípios: com ter, aparecem as duas formas (tinha pagado / tinha pago); com ser e estar, use a forma curta (foi entregue, está impresso).",
+        "pairs": [["aceitar", "aceito"], ["entregar", "entregue"], ["ganhar", "ganho"], ["gastar", "gasto"], ["pagar", "pago"], ["imprimir", "impresso"]]
+      }
+    }
+  },
+  "nab3-unidade10": {
+    "_motivo": "Título repetia o recorte cultural; três capas com o mesmo nome da Unidade 9 e mímica quase igual.",
+    "titulo": "O jeito certo de dizer",
+    "capas": {
+      "Hipóteses sobre o passado": ["Hipóteses para reparar um erro", "Se tivesse + particípio, teria… · desculpas com ação"],
+      "Pronomes relativos": ["Relativos para dar pistas", "que, quem, onde · cujo, cuja · com quem, de que"],
+      "Registro": ["Registro e canais", "formal × informal · abreviações · rádio, TV, aplicativo"]
+    },
+    "slides": {
+      "Mímica: um lazer que o grupo descobre": {
+        "title": "A mesma notícia, três canais",
+        "lead": "Criem as versões em dupla ou grupo. Depois outro grupo descobre qual é qual.",
+        "cards": ["Escolham uma notícia simples: a roda de samba mudou de horário.", "Contem a notícia em três versões: mensagem para amigos, aviso formal do centro cultural e áudio curto.", "Outro grupo diz qual versão é de cada canal e explica as pistas de registro."],
+        "check": ["Mudei o registro conforme o canal.", "Usei uma forma informal e uma formal.", "A informação ficou clara nas três versões."],
+        "img": "img/phone.jpg"
+      }
+    }
+  },
+  "nab3-unidade11": {
+    "_motivo": "Título repetia o recorte cultural.",
+    "titulo": "Uma língua, muitos lugares"
+  },
+  "nab3-revisao91011": {
+    "_motivo": "Título repetia o recorte cultural.",
+    "titulo": "Histórias que a gente reconta"
+  },
+  "via1-unidade6": {
+    "_motivo": "Única regência verbal sem número na sequência (1)…(8).",
+    "capas": { "Regência e biografias": ["Regência verbal (6) e biografias", null] }
+  }
+}

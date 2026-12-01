@@ -7,10 +7,12 @@ Fontes (só leitura):
   NAB1/NAB2/NAB3:  ~/.codex/.chatgpt-projects/g-p-6ad61f35…/outputs/colecao-flipcharts-2026/nivel{1,2,3}/<deck>/conteudo.json
   Capas de tema:   ~/Documents/flipcharts-2026-autoria/tools/capas_niveis.py (CAPAS)
 A numeração segue a dos flipcharts publicados (NAB3 renumerado: Primeira aula = Unidade 1 … Unidade 8 = Unidade 11).
+Correções de qualidade (títulos, capas e slides revisados): ferramentas/correcoes.json.
 O motor (app.js, sala.js…) é copiado de nab3-unidade5 com o prefixo do localStorage trocado.
 Aulas feitas à mão e que NÃO são geradas aqui: nab2-unidade3, via-brasil1-unidade2, nab3-unidade4, nab3-unidade5.
 """
 from aplicar_forca import ajustar
+from aplicar_correcoes import corrigir, corrigir_cartao
 import json, re, shutil, subprocess, sys, html
 from pathlib import Path
 
@@ -286,6 +288,7 @@ def gerar(inf):
         S.append(dict(type="hangman", menu="Jogo da forca", title=f"Jogo da forca: {inf['short'].split(' · ', 1)[1]}",
                       lead="Escolha uma categoria e descubra a palavra antes de o boneco ficar completo. As equipes se alternam: cada uma joga uma palavra.", bank=bank))
     S.append(dict(type="credits", noFit=True, menu="Referências e créditos", title="Referências e créditos"))
+    S, titulo = corrigir(inf["dir"], S, titulo)  # revisão de qualidade: ferramentas/correcoes.json
 
     fontes = "; ".join(f'<a href="{s["url"]}" target="_blank" rel="noopener">{e(s["title"])}</a>' + (f' ({e(s["author"])})' if s.get("author") else "")
                        for s in d.get("sources", []) if isinstance(s, dict) and s.get("url"))
@@ -307,6 +310,7 @@ def gerar(inf):
     card = dict(dir=inf["dir"] + "/", level=inf["level"], unit=inf["unit"], tag=inf["short"], title=titulo,
                 sub=f'📍 {d.get("state", "")}' + (f' · {d["culturalFocus"]}' if d.get("culturalFocus") else ""), img=f'{inf["dir"]}/img/{capa}.jpg',
                 gram=gram, chips=chips, gerada=True)
+    card = corrigir_cartao(card)
     print(f"{inf['dir']}: {len(S)} slides, {len(cred)} fotos, forca {sum(len(v) for v in bank.values())}")
     return card
 

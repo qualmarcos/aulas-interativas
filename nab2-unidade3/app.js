@@ -649,6 +649,7 @@ function R_html(s, el) { el.innerHTML = s.html; }
   }));
 })();
 const R = { cover: R_cover, img: R_img, html: R_html, mc: R_mc, photoquiz: R_photoquiz, fill: R_fill, reveal: R_reveal, memory: R_memory, gallery: R_gallery, photos: R_photos, sort: R_sort, order: R_order, match: R_match, role: R_role, hangman: R_hangman, race: R_race, where: R_where, wheel: R_wheel, credits: R_credits };
+Object.assign(R, window.TIPOS_EXTRA || {}); // tipos de um jogo específico (ex.: jogos-letras/letras.js)
 
 /* ---------- construção (preguiçosa) e navegação ---------- */
 const els = S.map(() => { const sl = h("section", "slide"); stage.appendChild(sl); return sl; });

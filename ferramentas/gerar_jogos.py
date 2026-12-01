@@ -13,6 +13,9 @@ JOGOS = [
          desc="Jogo da forca com categorias de vocabulário para todos os níveis."),
     dict(dir="jogos-verdadeiro-falso", pfx="jogos-vf-", short="Jogos · Verdadeiro ou falso",
          desc="Verdadeiro ou falso sobre o Brasil e a língua portuguesa, por categorias."),
+    dict(dir="jogos-letras", pfx="jogos-letras-", short="Jogos · Gira-Letras",
+         desc="Gira-Letras: roda de pontos e painel de letras com um dicionário de português do Brasil.",
+         extra=["dicionario.js", "letras.js"]),  # scripts do próprio jogo, carregados antes de content.js
 ]
 
 for j in JOGOS:
@@ -24,6 +27,8 @@ for j in JOGOS:
         if f == "index.html":
             t = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{j["desc"]}">', t)
             t = re.sub(r"<title>[^<]*</title>", f"<title>{j['short']} · Intercultura</title>", t)
+            for x in j.get("extra", []):
+                t = t.replace('<script src="content.js', f'<script src="{x}?v=1"></script>\n<script src="content.js', 1)
         (out / f).write_text(t)
     if not (out / "credits.js").exists():
         (out / "credits.js").write_text("window.CREDITS = {};\n")

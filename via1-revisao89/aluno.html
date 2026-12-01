@@ -59,6 +59,7 @@ input[type=text]:focus{border-color:var(--blue)}
 .abc button:disabled{opacity:.45}
 .abc button.hit{background:#e3f4ea}
 .abc button.miss{background:#fbe9e7}
+.abc button.off{opacity:.18}
 </style>
 <link rel="stylesheet" href="../tema-aluno.css?v=1">
 <script src="../tema.js?v=1"></script>
@@ -147,14 +148,14 @@ input[type=text]:focus{border-color:var(--blue)}
     bindFooter();
   }
   function renderLetters() {
-    const a = act, used = new Set(a.used);
+    const a = act, used = new Set(a.used), off = new Set(a.off || []);
     app.innerHTML = `<h1>${esc(a.title)}</h1><div class="card center">${yourTurn}<div class="qn">${esc(a.cat)}</div>
       <div class="mask">${a.mask.map(c => c === " " ? `<i class="gap"></i>` : `<span class="${c === "_" ? "blank" : ""}">${c === "_" ? "&nbsp;" : esc(c)}</span>`).join("")}</div>
       <div class="lives">${"❤️".repeat(a.lives)}</div>${a.wrong.length ? `<div class="qn">Erradas: ${a.wrong.map(esc).join(" ")}</div>` : ""}
       <div class="abc" id="abc"></div><div id="fb"></div></div>${footer()}`;
     const box = document.getElementById("abc"), fb = document.getElementById("fb");
     "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("").forEach(L => {
-      const b = document.createElement("button"); b.textContent = L; b.disabled = used.has(L); if (a.wrong.includes(L)) b.className = "miss"; else if (used.has(L)) b.className = "hit";
+      const b = document.createElement("button"); b.textContent = L; b.disabled = used.has(L) || off.has(L); if (a.wrong.includes(L)) b.className = "miss"; else if (used.has(L)) b.className = "hit"; else if (off.has(L)) b.className = "off";
       b.onclick = () => { if (!conn || !conn.open) return noConn(fb); box.querySelectorAll("button").forEach(y => y.disabled = true); conn.send({ t: "choice", id: a.id, i: L }); };
       box.appendChild(b);
     });
