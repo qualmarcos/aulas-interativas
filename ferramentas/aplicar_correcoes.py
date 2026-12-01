@@ -36,6 +36,17 @@ def corrigir(pasta, S, titulo):
             n, g = c["capas"][s["subj"]]
             s["subj"] = s["menu"] = n
             if g: s["gram"] = g
+    # seções novas (conteúdo do livro-base que faltava): entram antes da capa indicada; as capas são renumeradas
+    for bloco in c.get("novas", []):
+        primeira = next((x for x in bloco["slides"] if x.get("type") == "cover"), None)
+        if primeira and any(x.get("type") == "cover" and x.get("subj") == primeira["subj"] for x in S): continue
+        k = next((i for i, x in enumerate(S) if x.get("type") == "cover" and x.get("subj") == bloco["antes_de"]), None)
+        if k is None: k = next((i for i, x in enumerate(S) if x.get("type") in ("hangman", "credits")), len(S))
+        S[k:k] = [dict(x) for x in bloco["slides"]]
+    if c.get("novas"):
+        n = 0
+        for x in S:
+            if x.get("type") == "cover" and not x.get("main"): n += 1; x["num"] = f"Parte {n}"
     for t, campos in c.get("slides", {}).items():
         alvo = [s for s in S if s.get("title") == t]
         if not alvo and not any(s.get("title") == campos.get("title") for s in S): print(f"  ⚠ {pasta}: slide não encontrado: {t}")
@@ -60,7 +71,7 @@ if __name__ == "__main__":
         antigo = principal["subj"]
         # o título antigo pode já ter sido trocado: recupera pelo slide de apresentação
         S, novo = corrigir(pasta, S, antigo)
-        for i, s in zip(idx, S): linhas[i] = "  " + json.dumps(s, ensure_ascii=False) + ","
+        linhas = linhas[:idx[0]] + ["  " + json.dumps(s, ensure_ascii=False) + "," for s in S] + linhas[idx[-1] + 1:]
         for i, l in enumerate(linhas):
             if l.startswith("const LESSON = "):
                 L = json.loads(l[len("const LESSON = "):].rstrip(";"))

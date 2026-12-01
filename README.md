@@ -24,3 +24,11 @@ Jogo de roda de pontos e painel de letras, em equipes e em rodadas. As regras es
 O dicionário (`jogos-letras/dicionario.js`) tem uma linha por palavra: `PALAVRA|definição|nível` (1 básico, 2 intermediário, 3 avançado).
 A dificuldade (fácil, médio, difícil) é calculada pela palavra: nível + tamanho + letras raras.
 O motor das aulas aceita tipos extras de um jogo por `window.TIPOS_EXTRA`; `gerar_jogos.py` inclui os scripts próprios do jogo (`extra`).
+
+## 📘 Livros-base nas aulas
+Cada aula mostra onde está o conteúdo no livro (Novo Avenida Brasil 1–3, Português Via Brasil):
+capa principal com a lição e as páginas, capa de cada parte com a página, etiqueta 📘 nos slides de atividade e o slide final “📘 No livro: onde estudar”.
+- Páginas por tema: `ferramentas/livros_paginas.py` (conferidas nos livros) → `python3 ferramentas/livros_refs.py` → `livros-refs.js` (lido pelo motor de todas as aulas).
+- Conteúdo novo baseado no livro: seções em `"novas"` dentro de `ferramentas/correcoes.json` (entram antes da capa indicada; as capas são renumeradas).
+- Ordem ao mudar algo: `aplicar_correcoes.py` → `livros_gerar.py` (se mudar livros_mapa.py) → `node gerar_sumario.js` → `livros_refs.py`.
+- O texto dos livros (OCR) fica só em `~/Documents/livros-base/` (direitos autorais: não publicar).

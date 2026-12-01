@@ -9,7 +9,7 @@ const plural = (n, a, b) => n === 1 ? a : b;
 
 function whoBtn() { const b = h("button", "btn gold who", "🎡 Quem responde?"); b.onclick = () => Roleta.open(); return b; }
 function header(s, el, kind) {
-  el.appendChild(h("div", "kicker", `<span>Intercultura · Português do Brasil</span><span>${LESSON.short} · ${kind || "Prática"}</span>`));
+  el.appendChild(h("div", "kicker", `<span>Intercultura · Português do Brasil</span><span>${LESSON.short} · ${kind || "Prática"}${livroPill(s)}</span>`));
   const t = h("div", "row"); t.appendChild(h("h1", null, s.title)); t.appendChild(whoBtn()); el.appendChild(t);
   if (s.lead) el.appendChild(h("p", "lead", s.lead));
 }
@@ -634,7 +634,7 @@ function R_cover(s, el) {
   <div class="wrap"><div class="num">${s.num}</div>
   <div class="lbl a">Assunto</div><div class="subj">${s.subj}</div>
   <div class="lbl b">Estrutura gramatical</div><div class="gramw"><span class="gram">${s.gram}</span></div>
-  <div class="goal">🎯 ${s.goal}</div></div><div class="foot">${LESSON.foot}</div>`;
+  <div class="goal">🎯 ${s.goal}</div>${livroCapa(s)}</div><div class="foot">${LESSON.foot}</div>`;
 }
 function R_img(s, el) { el.classList.add("imgslide"); el.innerHTML = `<img src="${I(s.src)}" alt="${s.menu}">`; }
 function R_html(s, el) { el.innerHTML = s.html; }
@@ -736,6 +736,34 @@ const R = { cover: R_cover, img: R_img, html: R_html, mc: R_mc, photoquiz: R_pho
 Object.assign(R, window.TIPOS_EXTRA || {}); // tipos de um jogo específico (ex.: jogos-letras/letras.js)
 
 /* ---------- construção (preguiçosa) e navegação ---------- */
+/* ============ LIVRO-BASE: em que página do livro está cada parte (../livros-refs.js) ============ */
+const AULA = (() => { const p = location.pathname.split("/").filter(Boolean); if (p.length && /\.html?$/.test(p[p.length - 1])) p.pop(); return p[p.length - 1] || ""; })();
+const LIVRO = (window.LIVRO_REFS || {})[AULA] || null;
+const capaDe = s => { for (let i = S.indexOf(s); i >= 0; i--) if (S[i].type === "cover") return S[i].main ? null : S[i]; return null; };
+function livroRef(s) {
+  if (!LIVRO) return null; const c = capaDe(s), r = c && LIVRO.capas[c.subj];
+  if (r) return r; const L0 = LIVRO.licoes[0]; return { n: L0.n, t: L0.t, pg: L0.pg, ex: L0.ex };
+}
+const livroPg = r => r.p ? `p. ${r.p}` : r.pg ? `p. ${r.pg[0]}–${r.pg[1]}` : "";
+const livroEx = r => r.p ? (r.e ? `p. ${r.e}` : "") : (r.ex ? `p. ${r.ex[0]}–${r.ex[1]}` : "");
+function livroCapa(s) {
+  if (!LIVRO) return "";
+  if (s.main) return `<div class="livro">📘 Livro: <b>${LIVRO.livro}</b> · ${LIVRO.licoes.map(l => `${l.n} “${l.t}” (p. ${l.pg[0]}–${l.pg[1]}${l.ex ? ` · exercícios p. ${l.ex[0]}–${l.ex[1]}` : ""})`).join(" + ")}</div>`;
+  const r = LIVRO.capas[s.subj]; if (!r) return "";
+  return `<div class="livro">📘 No livro: <b>${LIVRO.livro}</b> · ${r.n} · ${livroPg(r)}${livroEx(r) ? ` · exercícios ${livroEx(r)}` : ""}</div>`;
+}
+const livroPill = s => { const r = livroRef(s); return r ? ` <span class="livro-pill" title="${LIVRO.livro} · ${r.n} “${r.t}”">📘 ${r.n} · ${livroPg(r)}</span>` : ""; };
+function R_livro(s, el) {
+  el.appendChild(h("div", "kicker", `<span>Intercultura · Português do Brasil</span><span>${LESSON.short} · Para estudar em casa</span>`));
+  el.appendChild(h("h1", null, s.title));
+  el.appendChild(h("p", "lead", `Tudo o que vimos nesta aula está no livro <b>${LIVRO.livro}</b>. Releia a explicação e faça os exercícios das páginas indicadas.`));
+  const linhas = S.filter(x => x.type === "cover" && !x.main).map(c => { const r = LIVRO.capas[c.subj]; return `<tr><td><b>${c.subj}</b></td>${r ? `<td>${r.n}</td><td>${livroPg(r)}</td><td>${livroEx(r) || "—"}</td>` : `<td colspan="3" class="extra">➕ Conteúdo extra da aula (não está no livro)</td>`}</tr>`; }).join("");
+  const tot = LIVRO.licoes.map(l => `<tr class="tot"><td><b>📘 ${l.n} completa: “${l.t}”</b></td><td>${l.n}</td><td>p. ${l.pg[0]}–${l.pg[1]}</td><td>${l.ex ? `p. ${l.ex[0]}–${l.ex[1]}` : "no próprio livro"}</td></tr>`).join("");
+  el.appendChild(h("div", "card", `<table class="conj livro-tab"><tr><th>Parte da aula</th><th>Lição</th><th>Livro-texto</th><th>Exercícios</th></tr>${linhas}${tot}</table>`));
+  el.appendChild(h("p", "tip", "💡 Antes da próxima aula: leia a explicação no livro-texto e faça pelo menos um exercício de cada parte. Traga suas dúvidas!"));
+}
+R.livro = R_livro;
+if (LIVRO) { const k = S.findIndex(x => x.type === "credits"); S.splice(k < 0 ? S.length : k, 0, { type: "livro", menu: "📘 No livro", title: "📘 No livro: onde estudar" }); }
 const els = S.map(() => { const sl = h("section", "slide"); stage.appendChild(sl); return sl; });
 const built = [];
 function build(i) {
