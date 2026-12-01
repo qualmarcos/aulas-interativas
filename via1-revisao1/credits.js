@@ -40,5 +40,59 @@ window.CREDITS={
   "author": "Mikhail Nilov",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/office-team-sitting-at-the-table-7988240/"
+ },
+ "g-retrato-1": {
+  "title": "Smile because you want to",
+  "author": "mac.rj",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/38775064@N05/5614050826"
+ },
+ "cadernos": {
+  "title": "Notebooks with Pattern Design",
+  "author": "VFS Digital Design",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/58816914@N05/5396609108"
+ },
+ "pizza-amigos": {
+  "title": "#Sharing: Friday night pizza",
+  "author": "Dai Lygad",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/126337928@N05/17405004226"
+ },
+ "g-compras-1": {
+  "title": "File:Rua .25 De Março - Sé, São Paulo, Brasil . 26 - panoramio.jpg",
+  "author": "joão Scarpi",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rua_.25_De_Mar%C3%A7o_-_S%C3%A9,_S%C3%A3o_Paulo,_Brasil_._26_-_panoramio.jpg"
+ },
+ "rio-jovens": {
+  "title": "File:Two Mentos vendors on the Copacabana promenade at night, Rio de Janeiro, Brazil.jpg",
+  "author": "Wilfredor",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Two_Mentos_vendors_on_the_Copacabana_promenade_at_night,_Rio_de_Janeiro,_Brazil.jpg"
+ },
+ "g-conversa-1": {
+  "title": "coffee talk",
+  "author": "AnyaLogic",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/7387371@N06/2315310261"
+ },
+ "sala-conversa": {
+  "title": "Back to school: USACE engineer interns in Europe to mentor students on academic futures",
+  "author": "USACE Europe District",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/34728058@N08/4594968855"
+ },
+ "g-conversa-2": {
+  "title": "The Conversation",
+  "author": "Son of Groucho",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/23401669@N00/2711057519"
+ },
+ "debate-grupo": {
+  "title": "Green MEPs listen to David Peña, lawyer of the families of Bety Cariño and Jyri Jaakkola.",
+  "author": "greensefa",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/21733269@N06/8049991228"
  }
 };

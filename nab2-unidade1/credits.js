@@ -124,5 +124,65 @@ window.CREDITS={
   "author": "Evan-Lovely",
   "license": "CC BY 2.0",
   "page": "https://www.flickr.com/photos/70797980@N00/2470547374"
+ },
+ "g-celular-1": {
+  "title": "Let Me See",
+  "author": "garryknight",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/8176740@N05/25919778867"
+ },
+ "calendario": {
+  "title": "Wall calendar, the kitchen, Grandma's condo, Century Village, Deerfield Beach, Florida, USA.jpg",
+  "author": "gruntzooki",
+  "license": "CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/37996580417@N01/5309672184"
+ },
+ "pizza-amigos": {
+  "title": "#Sharing: Friday night pizza",
+  "author": "Dai Lygad",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/126337928@N05/17405004226"
+ },
+ "recepcao-curso": {
+  "title": "Presiding Officer, Rosemary Butler AM at the Royal Welsh Show / Lywydd Rosemary Butler AC, Sioe Frenhinol Cymru 2011",
+  "author": "National Assembly For Wales / Cynulliad Cymru",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/39069511@N03/5976959139"
+ },
+ "despertador": {
+  "title": "sleepless night A - introducing Clocky",
+  "author": "dabboj",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/49763823@N00/2320036725"
+ },
+ "g-festa-1": {
+  "title": "Happy Birthday",
+  "author": "Skakerman (Archive)",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/27482959@N08/5391215641"
+ },
+ "rio-jovens": {
+  "title": "File:Two Mentos vendors on the Copacabana promenade at night, Rio de Janeiro, Brazil.jpg",
+  "author": "Wilfredor",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Two_Mentos_vendors_on_the_Copacabana_promenade_at_night,_Rio_de_Janeiro,_Brazil.jpg"
+ },
+ "g-retrato-3": {
+  "title": "Smile",
+  "author": "Nick-K (Nikos Koutoulas)",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/33284937@N04/6909443813"
+ },
+ "g-retrato-2": {
+  "title": "Smiling portrait",
+  "author": "Capture The Uncapturable",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/44612398@N04/6563509303"
+ },
+ "g-conversa-1": {
+  "title": "coffee talk",
+  "author": "AnyaLogic",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/7387371@N06/2315310261"
  }
 };

@@ -28,5 +28,23 @@ window.CREDITS={
   "author": "NiltonLeme",
   "license": "CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Tartaruga_Projeto_Tamar.JPG"
+ },
+ "g-celular-1": {
+  "title": "Let Me See",
+  "author": "garryknight",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/8176740@N05/25919778867"
+ },
+ "g-conversa-3": {
+  "title": "Conversations",
+  "author": "pointn'click",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/27568572@N06/15493241371"
+ },
+ "g-conversa-4": {
+  "title": "File:Amigos conversando.jpg",
+  "author": "Cristiano de Assis",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Amigos_conversando.jpg"
  }
 };

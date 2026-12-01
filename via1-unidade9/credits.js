@@ -58,5 +58,47 @@ window.CREDITS={
   "author": "Mikhail Nilov",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/office-team-sitting-at-the-table-7988240/"
+ },
+ "g-retrato-1": {
+  "title": "Smile because you want to",
+  "author": "mac.rj",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/38775064@N05/5614050826"
+ },
+ "cadernos": {
+  "title": "Notebooks with Pattern Design",
+  "author": "VFS Digital Design",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/58816914@N05/5396609108"
+ },
+ "pizza-amigos": {
+  "title": "#Sharing: Friday night pizza",
+  "author": "Dai Lygad",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/126337928@N05/17405004226"
+ },
+ "g-escritorio-1": {
+  "title": "Three Coworkers",
+  "author": "Chris Hunkeler",
+  "license": "CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/14913305@N00/6927640425"
+ },
+ "rio-jovens": {
+  "title": "File:Two Mentos vendors on the Copacabana promenade at night, Rio de Janeiro, Brazil.jpg",
+  "author": "Wilfredor",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Two_Mentos_vendors_on_the_Copacabana_promenade_at_night,_Rio_de_Janeiro,_Brazil.jpg"
+ },
+ "mensagem-celular": {
+  "title": "Messaging",
+  "author": "Håkan Dahlström",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/93755244@N00/8041061787"
+ },
+ "debate-grupo": {
+  "title": "Green MEPs listen to David Peña, lawyer of the families of Bety Cariño and Jyri Jaakkola.",
+  "author": "greensefa",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/21733269@N06/8049991228"
  }
 };

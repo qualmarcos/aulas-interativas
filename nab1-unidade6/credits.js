@@ -112,5 +112,11 @@ window.CREDITS={
   "author": "Nate Cull from Christchurch, New Zealand",
   "license": "CC BY-SA 2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Rodoviaria_de_Porto_Alegre_dentro.jpg"
+ },
+ "amigos-cumprimento": {
+  "title": "Viene and friends",
+  "author": "barry.pousman",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/27202949@N00/5350653817"
  }
 };

@@ -46,5 +46,47 @@ window.CREDITS={
   "author": "Mikhail Nilov",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/office-team-sitting-at-the-table-7988240/"
+ },
+ "g-retrato-1": {
+  "title": "Smile because you want to",
+  "author": "mac.rj",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/38775064@N05/5614050826"
+ },
+ "feira-sp": {
+  "title": "File:Families shopping at a Sunday feira livre, São Paulo.jpg",
+  "author": "Wilfredor",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Families_shopping_at_a_Sunday_feira_livre,_S%C3%A3o_Paulo.jpg"
+ },
+ "g-conversa-3": {
+  "title": "Conversations",
+  "author": "pointn'click",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/27568572@N06/15493241371"
+ },
+ "g-estudo-2": {
+  "title": "Story Hour Swanton, Nebraska",
+  "author": "shannonpatrick17",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/10799351@N00/5905443607"
+ },
+ "g-conversa-1": {
+  "title": "coffee talk",
+  "author": "AnyaLogic",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/7387371@N06/2315310261"
+ },
+ "g-retrato-2": {
+  "title": "Smiling portrait",
+  "author": "Capture The Uncapturable",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/44612398@N04/6563509303"
+ },
+ "g-conversa-2": {
+  "title": "The Conversation",
+  "author": "Son of Groucho",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/23401669@N00/2711057519"
  }
 };

@@ -40,5 +40,53 @@ window.CREDITS={
   "author": "Mikhail Nilov",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/office-team-sitting-at-the-table-7988240/"
+ },
+ "g-retrato-1": {
+  "title": "Smile because you want to",
+  "author": "mac.rj",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/38775064@N05/5614050826"
+ },
+ "debate-grupo": {
+  "title": "Green MEPs listen to David Peña, lawyer of the families of Bety Cariño and Jyri Jaakkola.",
+  "author": "greensefa",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/21733269@N06/8049991228"
+ },
+ "g-escritorio-1": {
+  "title": "Three Coworkers",
+  "author": "Chris Hunkeler",
+  "license": "CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/14913305@N00/6927640425"
+ },
+ "conversa-rua": {
+  "title": "Canterbury Cafe Culture - Aug 2008 - Stop Me If You've Heard It Before",
+  "author": "Gareth1953 All Right Now",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/40837632@N05/5244570078"
+ },
+ "amigos-cumprimento": {
+  "title": "Viene and friends",
+  "author": "barry.pousman",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/27202949@N00/5350653817"
+ },
+ "sala-conversa": {
+  "title": "Back to school: USACE engineer interns in Europe to mentor students on academic futures",
+  "author": "USACE Europe District",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/34728058@N08/4594968855"
+ },
+ "g-escritorio-2": {
+  "title": "PAX Coworking Jelly #7",
+  "author": "yutaka-f",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/32235035@N06/5356033046"
+ },
+ "conversa-cafe": {
+  "title": "Reflections",
+  "author": "21limited",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/69451390@N02/8062667248"
  }
 };

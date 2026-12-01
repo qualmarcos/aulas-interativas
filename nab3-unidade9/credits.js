@@ -64,5 +64,65 @@ window.CREDITS={
   "author": "Kaboompics",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/white-clock-and-notepad-on-blue-paper-5477697/"
+ },
+ "g-parque-1": {
+  "title": "File:Ibirapuera park.jpg",
+  "author": "Wilfredor",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ibirapuera_park.jpg"
+ },
+ "amigos-cumprimento": {
+  "title": "Viene and friends",
+  "author": "barry.pousman",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/27202949@N00/5350653817"
+ },
+ "calendario": {
+  "title": "Wall calendar, the kitchen, Grandma's condo, Century Village, Deerfield Beach, Florida, USA.jpg",
+  "author": "gruntzooki",
+  "license": "CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/37996580417@N01/5309672184"
+ },
+ "g-estudo-1": {
+  "title": "College Students",
+  "author": "CollegeDegrees360",
+  "license": "CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/83633410@N07/7658261288"
+ },
+ "g-estudo-2": {
+  "title": "Story Hour Swanton, Nebraska",
+  "author": "shannonpatrick17",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/10799351@N00/5905443607"
+ },
+ "conversa-rua": {
+  "title": "Canterbury Cafe Culture - Aug 2008 - Stop Me If You've Heard It Before",
+  "author": "Gareth1953 All Right Now",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/40837632@N05/5244570078"
+ },
+ "recepcao-curso": {
+  "title": "Presiding Officer, Rosemary Butler AM at the Royal Welsh Show / Lywydd Rosemary Butler AC, Sioe Frenhinol Cymru 2011",
+  "author": "National Assembly For Wales / Cynulliad Cymru",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/39069511@N03/5976959139"
+ },
+ "orla-guaiba": {
+  "title": "File:Orla do Guaíba 2.jpg",
+  "author": "Otávio Astor Vaz Costa",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Orla_do_Gua%C3%ADba_2.jpg"
+ },
+ "mensagem-celular": {
+  "title": "Messaging",
+  "author": "Håkan Dahlström",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/93755244@N00/8041061787"
+ },
+ "conversa-cafe": {
+  "title": "Reflections",
+  "author": "21limited",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/69451390@N02/8062667248"
  }
 };

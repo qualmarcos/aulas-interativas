@@ -28,5 +28,29 @@ window.CREDITS={
   "author": "Mikhail Nilov",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/office-team-sitting-at-the-table-7988240/"
+ },
+ "sala-conversa": {
+  "title": "Back to school: USACE engineer interns in Europe to mentor students on academic futures",
+  "author": "USACE Europe District",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/34728058@N08/4594968855"
+ },
+ "debate-grupo": {
+  "title": "Green MEPs listen to David Peña, lawyer of the families of Bety Cariño and Jyri Jaakkola.",
+  "author": "greensefa",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/21733269@N06/8049991228"
+ },
+ "onibus-bahia": {
+  "title": "File:Bahia atinge 60% de renovação da frota intermunicipal de ônibus (4114487149).jpg",
+  "author": "Jaques Wagner Governador from Bahia/Brasil",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bahia_atinge_60%25_de_renova%C3%A7%C3%A3o_da_frota_intermunicipal_de_%C3%B4nibus_(4114487149).jpg"
+ },
+ "conversa-rua": {
+  "title": "Canterbury Cafe Culture - Aug 2008 - Stop Me If You've Heard It Before",
+  "author": "Gareth1953 All Right Now",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/40837632@N05/5244570078"
  }
 };

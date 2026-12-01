@@ -70,5 +70,29 @@ window.CREDITS={
   "author": "Mikhail Nilov",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/office-team-sitting-at-the-table-7988240/"
+ },
+ "sala-conversa": {
+  "title": "Back to school: USACE engineer interns in Europe to mentor students on academic futures",
+  "author": "USACE Europe District",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/34728058@N08/4594968855"
+ },
+ "g-festa-2": {
+  "title": "0264",
+  "author": "Cia de Foto",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/26611570@N04/3392782398"
+ },
+ "g-festa-3": {
+  "title": "XOKA3809s",
+  "author": "Phuketian.S",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/124790945@N06/45617093004"
+ },
+ "debate-grupo": {
+  "title": "Green MEPs listen to David Peña, lawyer of the families of Bety Cariño and Jyri Jaakkola.",
+  "author": "greensefa",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/21733269@N06/8049991228"
  }
 };

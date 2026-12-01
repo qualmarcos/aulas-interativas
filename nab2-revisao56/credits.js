@@ -52,5 +52,23 @@ window.CREDITS={
   "author": "Mikhail Nilov",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/office-team-sitting-at-the-table-7988240/"
+ },
+ "mensagem-celular": {
+  "title": "Messaging",
+  "author": "Håkan Dahlström",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/93755244@N00/8041061787"
+ },
+ "g-agenda-1": {
+  "title": "Pen, Diary and Glasses",
+  "author": "Generationbass.com",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/46959536@N04/4827013488"
+ },
+ "g-celular-2": {
+  "title": "Street Moment | Family?",
+  "author": "Johnragai-Moment Catcher",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/40642065@N06/14016353667"
  }
 };

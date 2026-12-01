@@ -82,5 +82,59 @@ window.CREDITS={
   "author": "Lars Plougmann",
   "license": "CC BY-SA 2.0",
   "page": "https://www.flickr.com/photos/75062596@N00/6027975310"
+ },
+ "g-celular-1": {
+  "title": "Let Me See",
+  "author": "garryknight",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/8176740@N05/25919778867"
+ },
+ "g-estudo-1": {
+  "title": "College Students",
+  "author": "CollegeDegrees360",
+  "license": "CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/83633410@N07/7658261288"
+ },
+ "g-festa-2": {
+  "title": "0264",
+  "author": "Cia de Foto",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/26611570@N04/3392782398"
+ },
+ "g-cozinha-1": {
+  "title": "2009 US Army Europe and IMCOM-E Culinary Arts Competition - US Army Africa - 091130",
+  "author": "US Army Africa",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/36281822@N08/4149680145"
+ },
+ "mapa-rua": {
+  "title": "25.DCN.Q.WDC.7oct06",
+  "author": "Elvert Barnes",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/95413346@N00/264562846"
+ },
+ "g-familia-1": {
+  "title": "File:Família brasileira posa com a nova Bandeira Nacional, após cerimônia de troca da bandeira (52334112988).jpg",
+  "author": "Marinha do Brasil",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fam%C3%ADlia_brasileira_posa_com_a_nova_Bandeira_Nacional,_ap%C3%B3s_cerim%C3%B4nia_de_troca_da_bandeira_(52334112988).jpg"
+ },
+ "g-celular-2": {
+  "title": "Street Moment | Family?",
+  "author": "Johnragai-Moment Catcher",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/40642065@N06/14016353667"
+ },
+ "mensagem-celular": {
+  "title": "Messaging",
+  "author": "Håkan Dahlström",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/93755244@N00/8041061787"
+ },
+ "g-conversa-2": {
+  "title": "The Conversation",
+  "author": "Son of Groucho",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/23401669@N00/2711057519"
  }
 };

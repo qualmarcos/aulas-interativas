@@ -70,5 +70,41 @@ window.CREDITS={
   "author": "Melvin Buezo",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/pair-of-white-and-gray-sneakers-2529148/"
+ },
+ "avo-neto": {
+  "title": "grandmother and grandson",
+  "author": "Rennett Stowe",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/10393601@N08/2595362165"
+ },
+ "cadernos": {
+  "title": "Notebooks with Pattern Design",
+  "author": "VFS Digital Design",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/58816914@N05/5396609108"
+ },
+ "g-cozinha-1": {
+  "title": "2009 US Army Europe and IMCOM-E Culinary Arts Competition - US Army Africa - 091130",
+  "author": "US Army Africa",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/36281822@N08/4149680145"
+ },
+ "despertador": {
+  "title": "sleepless night A - introducing Clocky",
+  "author": "dabboj",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/49763823@N00/2320036725"
+ },
+ "g-familia-1": {
+  "title": "File:Família brasileira posa com a nova Bandeira Nacional, após cerimônia de troca da bandeira (52334112988).jpg",
+  "author": "Marinha do Brasil",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fam%C3%ADlia_brasileira_posa_com_a_nova_Bandeira_Nacional,_ap%C3%B3s_cerim%C3%B4nia_de_troca_da_bandeira_(52334112988).jpg"
+ },
+ "debate-grupo": {
+  "title": "Green MEPs listen to David Peña, lawyer of the families of Bety Cariño and Jyri Jaakkola.",
+  "author": "greensefa",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/21733269@N06/8049991228"
  }
 };

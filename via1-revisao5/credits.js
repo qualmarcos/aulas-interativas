@@ -34,5 +34,29 @@ window.CREDITS={
   "author": "Mikhail Nilov",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/office-team-sitting-at-the-table-7988240/"
+ },
+ "g-retrato-3": {
+  "title": "Smile",
+  "author": "Nick-K (Nikos Koutoulas)",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/33284937@N04/6909443813"
+ },
+ "g-conversa-3": {
+  "title": "Conversations",
+  "author": "pointn'click",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/27568572@N06/15493241371"
+ },
+ "g-conversa-4": {
+  "title": "File:Amigos conversando.jpg",
+  "author": "Cristiano de Assis",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Amigos_conversando.jpg"
+ },
+ "g-conversa-5": {
+  "title": "File:Pessoas conversando entre as Praças da Oliveira e Santiago.jpg",
+  "author": "Guy MOLL from Faro, Portugal",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pessoas_conversando_entre_as_Pra%C3%A7as_da_Oliveira_e_Santiago.jpg"
  }
 };

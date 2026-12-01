@@ -214,7 +214,7 @@ LIVROS = [
     "site": ["via-brasil1-unidade2", "via1-revisao2"],
     "cob": [["Subjuntivo e conjunções", "ok", "U2 · Gramática em revisão: o subjuntivo"], ["Colocação pronominal", "ok", "U2 · Colocação pronominal"], ["Masculino ou feminino", "ok", "U2 · Masculino ou feminino?"],
             ["Concordância nominal", "parcial", "U2 · Masculino ou feminino?"], ["Formando verbos", "ok", "U2 · Formação de palavras (2)"], ["Superlativo", "ok", "U2 · Adjetivos: superlativo"],
-            ["Pronúncia do X", "ok", "U2 · Teste da pronúncia: o X"], ["Regência verbal (2)", "ok", "U2 · Regência verbal (2)"], ["Identidade e preconceito racial", "falta", ""]],
+            ["Pronúncia do X", "ok", "U2 · Teste da pronúncia: o X"], ["Regência verbal (2)", "ok", "U2 · Regência verbal (2)"], ["Identidade e preconceito racial", "ok", "U2 · Identidade e preconceito racial"]],
     "extra": ["Mensagens de texto e interjeições"]},
    {"n": "Unidade 3", "titulo": "Infância, tradições e sociedade", "pdf": [49, 70], "pg": [40, 61],
     "temas": "Textos: Criança ontem e hoje (Otto Lara Resende) · Cena pernambucana: festas juninas · Num país com tanto sol… · Simpatias · Do Sol & da Chuva com Pequeno Milagre (Jorge Amado).",

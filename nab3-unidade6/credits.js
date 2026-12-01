@@ -82,5 +82,47 @@ window.CREDITS={
   "author": "Mikhail Nilov",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/office-team-sitting-at-the-table-7988240/"
+ },
+ "cadernos": {
+  "title": "Notebooks with Pattern Design",
+  "author": "VFS Digital Design",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/58816914@N05/5396609108"
+ },
+ "calendario": {
+  "title": "Wall calendar, the kitchen, Grandma's condo, Century Village, Deerfield Beach, Florida, USA.jpg",
+  "author": "gruntzooki",
+  "license": "CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/37996580417@N01/5309672184"
+ },
+ "g-estudo-2": {
+  "title": "Story Hour Swanton, Nebraska",
+  "author": "shannonpatrick17",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/10799351@N00/5905443607"
+ },
+ "parque-redencao": {
+  "title": "File:Cachorródromo no Parque Farroupilha (Redenção), Porto Alegre, março de 2023 (2).jpg",
+  "author": "Fronteira",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cachorr%C3%B3dromo_no_Parque_Farroupilha_(Reden%C3%A7%C3%A3o),_Porto_Alegre,_mar%C3%A7o_de_2023_(2).jpg"
+ },
+ "g-festa-1": {
+  "title": "Happy Birthday",
+  "author": "Skakerman (Archive)",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/27482959@N08/5391215641"
+ },
+ "rio-jovens": {
+  "title": "File:Two Mentos vendors on the Copacabana promenade at night, Rio de Janeiro, Brazil.jpg",
+  "author": "Wilfredor",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Two_Mentos_vendors_on_the_Copacabana_promenade_at_night,_Rio_de_Janeiro,_Brazil.jpg"
+ },
+ "debate-grupo": {
+  "title": "Green MEPs listen to David Peña, lawyer of the families of Bety Cariño and Jyri Jaakkola.",
+  "author": "greensefa",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/21733269@N06/8049991228"
  }
 };

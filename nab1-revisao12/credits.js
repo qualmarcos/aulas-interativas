@@ -70,5 +70,35 @@ window.CREDITS={
   "author": "Mikhail Nilov",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/office-team-sitting-at-the-table-7988240/"
+ },
+ "g-estudo-1": {
+  "title": "College Students",
+  "author": "CollegeDegrees360",
+  "license": "CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/83633410@N07/7658261288"
+ },
+ "g-cozinha-1": {
+  "title": "2009 US Army Europe and IMCOM-E Culinary Arts Competition - US Army Africa - 091130",
+  "author": "US Army Africa",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/36281822@N08/4149680145"
+ },
+ "g-agenda-1": {
+  "title": "Pen, Diary and Glasses",
+  "author": "Generationbass.com",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/46959536@N04/4827013488"
+ },
+ "g-conversa-1": {
+  "title": "coffee talk",
+  "author": "AnyaLogic",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/7387371@N06/2315310261"
+ },
+ "g-conversa-2": {
+  "title": "The Conversation",
+  "author": "Son of Groucho",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/23401669@N00/2711057519"
  }
 };

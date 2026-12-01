@@ -64,5 +64,17 @@ window.CREDITS={
   "author": "Donatas Dabravolskas",
   "license": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Mercado_Ver-o-Peso_-_Mercado_Ver-o-Peso_-_20231223164122.jpg"
+ },
+ "g-conversa-5": {
+  "title": "File:Pessoas conversando entre as Praças da Oliveira e Santiago.jpg",
+  "author": "Guy MOLL from Faro, Portugal",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pessoas_conversando_entre_as_Pra%C3%A7as_da_Oliveira_e_Santiago.jpg"
+ },
+ "g-estudo-2": {
+  "title": "Story Hour Swanton, Nebraska",
+  "author": "shannonpatrick17",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/10799351@N00/5905443607"
  }
 };

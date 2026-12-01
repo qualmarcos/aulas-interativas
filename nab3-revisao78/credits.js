@@ -76,5 +76,35 @@ window.CREDITS={
   "author": "Mikhail Nilov",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/office-team-sitting-at-the-table-7988240/"
+ },
+ "g-celular-1": {
+  "title": "Let Me See",
+  "author": "garryknight",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/8176740@N05/25919778867"
+ },
+ "calendario": {
+  "title": "Wall calendar, the kitchen, Grandma's condo, Century Village, Deerfield Beach, Florida, USA.jpg",
+  "author": "gruntzooki",
+  "license": "CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/37996580417@N01/5309672184"
+ },
+ "g-agenda-1": {
+  "title": "Pen, Diary and Glasses",
+  "author": "Generationbass.com",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/46959536@N04/4827013488"
+ },
+ "g-conversa-1": {
+  "title": "coffee talk",
+  "author": "AnyaLogic",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/7387371@N06/2315310261"
+ },
+ "g-conversa-2": {
+  "title": "The Conversation",
+  "author": "Son of Groucho",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/23401669@N00/2711057519"
  }
 };

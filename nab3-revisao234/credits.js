@@ -64,5 +64,29 @@ window.CREDITS={
   "author": "Mikhail Nilov",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/office-team-sitting-at-the-table-7988240/"
+ },
+ "mensagem-celular": {
+  "title": "Messaging",
+  "author": "Håkan Dahlström",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/93755244@N00/8041061787"
+ },
+ "calendario": {
+  "title": "Wall calendar, the kitchen, Grandma's condo, Century Village, Deerfield Beach, Florida, USA.jpg",
+  "author": "gruntzooki",
+  "license": "CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/37996580417@N01/5309672184"
+ },
+ "g-estudo-2": {
+  "title": "Story Hour Swanton, Nebraska",
+  "author": "shannonpatrick17",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/10799351@N00/5905443607"
+ },
+ "conversa-rua": {
+  "title": "Canterbury Cafe Culture - Aug 2008 - Stop Me If You've Heard It Before",
+  "author": "Gareth1953 All Right Now",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/40837632@N05/5244570078"
  }
 };

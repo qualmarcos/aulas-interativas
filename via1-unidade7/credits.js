@@ -46,5 +46,53 @@ window.CREDITS={
   "author": "Mikhail Nilov",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/office-team-sitting-at-the-table-7988240/"
+ },
+ "g-conversa-5": {
+  "title": "File:Pessoas conversando entre as Praças da Oliveira e Santiago.jpg",
+  "author": "Guy MOLL from Faro, Portugal",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pessoas_conversando_entre_as_Pra%C3%A7as_da_Oliveira_e_Santiago.jpg"
+ },
+ "conversa-cafe": {
+  "title": "Reflections",
+  "author": "21limited",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/69451390@N02/8062667248"
+ },
+ "conversa-rua": {
+  "title": "Canterbury Cafe Culture - Aug 2008 - Stop Me If You've Heard It Before",
+  "author": "Gareth1953 All Right Now",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/40837632@N05/5244570078"
+ },
+ "g-escritorio-3": {
+  "title": "Another Day at the Office",
+  "author": "Peter Kaminski",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/35034359460@N01/1486766"
+ },
+ "amigos-cumprimento": {
+  "title": "Viene and friends",
+  "author": "barry.pousman",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/27202949@N00/5350653817"
+ },
+ "g-retrato-3": {
+  "title": "Smile",
+  "author": "Nick-K (Nikos Koutoulas)",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/33284937@N04/6909443813"
+ },
+ "g-conversa-4": {
+  "title": "File:Amigos conversando.jpg",
+  "author": "Cristiano de Assis",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Amigos_conversando.jpg"
+ },
+ "paneleira-goiabeiras": {
+  "title": "File:Ofício das paneleiras de goiabeiras Vitória 5.jpg",
+  "author": "Rafael Deminicis",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Of%C3%ADcio_das_paneleiras_de_goiabeiras_Vit%C3%B3ria_5.jpg"
  }
 };

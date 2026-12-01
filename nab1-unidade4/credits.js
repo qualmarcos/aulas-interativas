@@ -64,5 +64,23 @@ window.CREDITS={
   "author": "Elvert Barnes",
   "license": "CC BY 2.0",
   "page": "https://www.flickr.com/photos/95413346@N00/264562846"
+ },
+ "g-parque-1": {
+  "title": "File:Ibirapuera park.jpg",
+  "author": "Wilfredor",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ibirapuera_park.jpg"
+ },
+ "g-cozinha-3": {
+  "title": "Jen Su with Danny K and Kurt Darren in the Cook-off SA Challenge 2012",
+  "author": "Jennifer Su",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/7161715@N07/8083501071"
+ },
+ "g-cafe-1": {
+  "title": "Felix coffee",
+  "author": "RaeAllen",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/30628871@N00/14566770943"
  }
 };

@@ -70,5 +70,65 @@ window.CREDITS={
   "author": "Mikhail Nilov",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/office-team-sitting-at-the-table-7988240/"
+ },
+ "g-parque-2": {
+  "title": "File:Ibirapuera Park in São Paulo 2.jpg",
+  "author": "Wilfredor",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ibirapuera_Park_in_S%C3%A3o_Paulo_2.jpg"
+ },
+ "g-conversa-3": {
+  "title": "Conversations",
+  "author": "pointn'click",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/27568572@N06/15493241371"
+ },
+ "g-escritorio-1": {
+  "title": "Three Coworkers",
+  "author": "Chris Hunkeler",
+  "license": "CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/14913305@N00/6927640425"
+ },
+ "g-conversa-4": {
+  "title": "File:Amigos conversando.jpg",
+  "author": "Cristiano de Assis",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Amigos_conversando.jpg"
+ },
+ "g-familia-1": {
+  "title": "File:Família brasileira posa com a nova Bandeira Nacional, após cerimônia de troca da bandeira (52334112988).jpg",
+  "author": "Marinha do Brasil",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fam%C3%ADlia_brasileira_posa_com_a_nova_Bandeira_Nacional,_ap%C3%B3s_cerim%C3%B4nia_de_troca_da_bandeira_(52334112988).jpg"
+ },
+ "g-celular-2": {
+  "title": "Street Moment | Family?",
+  "author": "Johnragai-Moment Catcher",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/40642065@N06/14016353667"
+ },
+ "g-conversa-1": {
+  "title": "coffee talk",
+  "author": "AnyaLogic",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/7387371@N06/2315310261"
+ },
+ "rodoviaria-poa": {
+  "title": "File:Rodoviaria de Porto Alegre dentro.jpg",
+  "author": "Nate Cull from Christchurch, New Zealand",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rodoviaria_de_Porto_Alegre_dentro.jpg"
+ },
+ "g-conversa-2": {
+  "title": "The Conversation",
+  "author": "Son of Groucho",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/23401669@N00/2711057519"
+ },
+ "g-escritorio-2": {
+  "title": "PAX Coworking Jelly #7",
+  "author": "yutaka-f",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/32235035@N06/5356033046"
  }
 };

@@ -1,0 +1,1727 @@
+{
+ "_sobre": "gerado por imagens_auto.py",
+ "nab1-revisao12": {
+  "trocar_img": [
+   {
+    "slide": "Pessoas e planos",
+    "de": "workteam",
+    "para": "g-conversa-1"
+   },
+   {
+    "slide": "O colega secreto",
+    "de": "teacher",
+    "para": "g-estudo-1"
+   },
+   {
+    "slide": "Números que resolvem situações",
+    "de": "agenda",
+    "para": "g-agenda-1"
+   },
+   {
+    "slide": "Recepção de visitantes",
+    "de": "workteam",
+    "para": "g-conversa-2"
+   },
+   {
+    "slide": "Mímica com uma missão",
+    "de": "cooking",
+    "para": "g-cozinha-1"
+   }
+  ]
+ },
+ "nab1-revisao56": {
+  "trocar_img": [
+   {
+    "slide": "A missão de hoje",
+    "de": "amigos",
+    "para": "g-conversa-3"
+   },
+   {
+    "slide": "Três momentos da mesma viagem",
+    "de": "cooking",
+    "para": "g-cozinha-2"
+   },
+   {
+    "slide": "Ontem eu fui...",
+    "de": "amigos",
+    "para": "g-conversa-4"
+   },
+   {
+    "slide": "Quando o nome já apareceu",
+    "de": "phone",
+    "para": "g-celular-1"
+   }
+  ]
+ },
+ "nab1-unidade2": {
+  "trocar_img": [
+   {
+    "slide": "Agendas que combinam",
+    "de": "agenda",
+    "para": "calendario"
+   }
+  ]
+ },
+ "nab1-unidade4": {
+  "trocar_img": [
+   {
+    "slide": "Escolham um programa para a turma",
+    "de": "parque",
+    "para": "g-parque-1"
+   },
+   {
+    "slide": "Quanto custa? Quantos são?",
+    "de": "cafe-janela",
+    "para": "g-cafe-1"
+   },
+   {
+    "slide": "Sua oficina de instruções",
+    "de": "cooking",
+    "para": "g-cozinha-3"
+   }
+  ]
+ },
+ "nab1-unidade5": {
+  "trocar_img": [
+   {
+    "slide": "Objetos que ajudam no dia a dia",
+    "de": "livros-xicara",
+    "para": "g-estudo-2"
+   },
+   {
+    "slide": "Convivência: vamos combinar?",
+    "de": "amigos",
+    "para": "g-conversa-5"
+   }
+  ]
+ },
+ "nab1-unidade6": {
+  "trocar_img": [
+   {
+    "slide": "Rotina também tem tempo livre",
+    "de": "amigos",
+    "para": "amigos-cumprimento"
+   }
+  ]
+ },
+ "nab2-revisao12": {
+  "trocar_img": [
+   {
+    "slide": "Gente, encontros e histórias",
+    "de": "amigos",
+    "para": "conversa-cafe"
+   },
+   {
+    "slide": "Descrever, sem adivinhar",
+    "de": "retrato",
+    "para": "g-retrato-1"
+   },
+   {
+    "slide": "Descrever, sem adivinhar",
+    "de": "maos",
+    "para": "paneleira-goiabeiras"
+   },
+   {
+    "slide": "Repórteres de um visitante imaginário",
+    "de": "workteam",
+    "para": "conversa-rua"
+   },
+   {
+    "slide": "Mistério do bolo desaparecido",
+    "de": "amigos",
+    "para": "sala-conversa"
+   }
+  ]
+ },
+ "nab2-revisao34": {
+  "trocar_img": [
+   {
+    "slide": "Um encontro em Goiás",
+    "de": "amigos",
+    "para": "debate-grupo"
+   },
+   {
+    "slide": "Futuro: a intenção precisa de contexto",
+    "de": "agenda",
+    "para": "despertador"
+   },
+   {
+    "slide": "Conheça os personagens desta revisão",
+    "de": "familia",
+    "para": "g-familia-1"
+   },
+   {
+    "slide": "Apresente quem vai com você",
+    "de": "familia",
+    "para": "avo-neto"
+   },
+   {
+    "slide": "Uma carta para abrir daqui a dez anos",
+    "de": "livros-xicara",
+    "para": "cadernos"
+   },
+   {
+    "slide": "Mímica de uma história anterior",
+    "de": "cooking",
+    "para": "g-cozinha-1"
+   }
+  ]
+ },
+ "nab2-revisao56": {
+  "trocar_img": [
+   {
+    "slide": "O período muda a mensagem",
+    "de": "agenda",
+    "para": "g-agenda-1"
+   },
+   {
+    "slide": "Repórter por dois minutos",
+    "de": "phone",
+    "para": "g-celular-2"
+   },
+   {
+    "slide": "A feira mudou: resolva em equipe",
+    "de": "phone",
+    "para": "mensagem-celular"
+   }
+  ]
+ },
+ "nab2-unidade1": {
+  "trocar_img": [
+   {
+    "slide": "Palavras que orientam uma ação",
+    "de": "caderno",
+    "para": "recepcao-curso"
+   },
+   {
+    "slide": "Tenho que…: uma necessidade e um objetivo",
+    "de": "agenda",
+    "para": "calendario"
+   },
+   {
+    "slide": "Dê um jeito: um plano possível",
+    "de": "agenda",
+    "para": "despertador"
+   },
+   {
+    "slide": "A quem? · lhe e lhes",
+    "de": "phone",
+    "para": "g-celular-1"
+   },
+   {
+    "slide": "A quem? · lhe e lhes",
+    "de": "presente",
+    "para": "g-festa-1"
+   },
+   {
+    "slide": "Um comentário com mais cor",
+    "de": "amigos",
+    "para": "rio-jovens"
+   },
+   {
+    "slide": "Descrever sem adivinhar a personalidade",
+    "de": "retrato",
+    "para": "g-retrato-2"
+   },
+   {
+    "slide": "Descrever sem adivinhar a personalidade",
+    "de": "workteam",
+    "para": "pizza-amigos"
+   },
+   {
+    "slide": "Retrato falado",
+    "de": "retrato",
+    "para": "g-retrato-3"
+   },
+   {
+    "slide": "Retrato falado",
+    "de": "workteam",
+    "para": "g-conversa-1"
+   }
+  ]
+ },
+ "nab2-unidade2": {
+  "trocar_img": [
+   {
+    "slide": "Uma cena em andamento e uma surpresa",
+    "de": "cooking",
+    "para": "g-cozinha-2"
+   },
+   {
+    "slide": "Uma cena em andamento e uma surpresa",
+    "de": "phone",
+    "para": "g-celular-2"
+   },
+   {
+    "slide": "Álibi do bolo desaparecido",
+    "de": "cooking",
+    "para": "g-cozinha-3"
+   }
+  ]
+ },
+ "nab2-unidade4": {
+  "trocar_img": [
+   {
+    "slide": "Uma viagem, três imprevistos",
+    "de": "phone",
+    "para": "mensagem-celular"
+   },
+   {
+    "slide": "Uma rede de pessoas importantes",
+    "de": "familia",
+    "para": "jantar-familia"
+   },
+   {
+    "slide": "Achados, perdidos e combinados",
+    "de": "presente",
+    "para": "g-festa-2"
+   },
+   {
+    "slide": "Conselho de convivência",
+    "de": "amigos",
+    "para": "g-conversa-2"
+   },
+   {
+    "slide": "Saber e conhecer: informação ou contato?",
+    "de": "cooking",
+    "para": "g-cozinha-1"
+   },
+   {
+    "slide": "Saber e conhecer: informação ou contato?",
+    "de": "mapa-viagem",
+    "para": "mapa-rua"
+   },
+   {
+    "slide": "Dizer: quem falou e quando?",
+    "de": "phone",
+    "para": "g-celular-1"
+   },
+   {
+    "slide": "A mensagem chegou diferente",
+    "de": "phone",
+    "para": "g-celular-2"
+   },
+   {
+    "slide": "Na leitura: fizera, dissera, chegara",
+    "de": "livros-xicara",
+    "para": "g-estudo-1"
+   },
+   {
+    "slide": "Um encontro que vale contar",
+    "de": "familia",
+    "para": "g-familia-1"
+   }
+  ]
+ },
+ "nab2-unidade5": {
+  "trocar_img": [
+   {
+    "slide": "Da ideia ao relato de viagem",
+    "de": "amigos",
+    "para": "g-conversa-3"
+   },
+   {
+    "slide": "Uma viagem começa com perguntas",
+    "de": "bus",
+    "para": "g-onibus-1"
+   },
+   {
+    "slide": "Um passado antes de outro passado",
+    "de": "agenda",
+    "para": "g-agenda-1"
+   },
+   {
+    "slide": "Guia secreto: mude o tom",
+    "de": "phone",
+    "para": "mensagem-celular"
+   },
+   {
+    "slide": "Achados e perdidos",
+    "de": "phone",
+    "para": "g-celular-1"
+   },
+   {
+    "slide": "Pequeno no tamanho, grande no tom",
+    "de": "presente",
+    "para": "g-festa-3"
+   }
+  ]
+ },
+ "nab2-unidade6": {
+  "trocar_img": [
+   {
+    "slide": "Nossa missão de comunicação",
+    "de": "cooking",
+    "para": "g-cozinha-2"
+   },
+   {
+    "slide": "Diferentes vozes, mesma conversa",
+    "de": "amigos",
+    "para": "g-conversa-4"
+   },
+   {
+    "slide": "Convite para uma comemoração",
+    "de": "presente",
+    "para": "g-festa-1"
+   },
+   {
+    "slide": "A ação e o estado resultante",
+    "de": "workteam",
+    "para": "g-conversa-5"
+   },
+   {
+    "slide": "Mural do bairro",
+    "de": "phone",
+    "para": "g-celular-2"
+   },
+   {
+    "slide": "Cada pessoa, uma contribuição",
+    "de": "workteam",
+    "para": "amigos-cumprimento"
+   },
+   {
+    "slide": "Uma notícia que eu já consigo contar",
+    "de": "amigos",
+    "para": "conversa-cafe"
+   }
+  ]
+ },
+ "nab3-revisao234": {
+  "trocar_img": [
+   {
+    "slide": "Um problema, duas possibilidades",
+    "de": "amigos",
+    "para": "conversa-rua"
+   },
+   {
+    "slide": "Os objetos têm lugar; as ideias têm referência",
+    "de": "caderno",
+    "para": "g-estudo-2"
+   },
+   {
+    "slide": "Os objetos têm lugar; as ideias têm referência",
+    "de": "phone",
+    "para": "mensagem-celular"
+   },
+   {
+    "slide": "Um projeto que cabe na vida",
+    "de": "agenda",
+    "para": "calendario"
+   }
+  ]
+ },
+ "nab3-revisao56": {
+  "trocar_img": [
+   {
+    "slide": "Menos objetos, mais possibilidades?",
+    "de": "presente",
+    "para": "g-festa-2"
+   },
+   {
+    "slide": "Do presente para um contexto passado",
+    "de": "workteam",
+    "para": "sala-conversa"
+   },
+   {
+    "slide": "A proposta vista por outra pessoa",
+    "de": "amigos",
+    "para": "debate-grupo"
+   },
+   {
+    "slide": "Um presente com orçamento e história",
+    "de": "presente",
+    "para": "g-festa-3"
+   }
+  ]
+ },
+ "nab3-revisao56-complementar": {
+  "trocar_img": [
+   {
+    "slide": "Como vamos construir a visita",
+    "de": "agenda",
+    "para": "despertador"
+   },
+   {
+    "slide": "Como vamos construir a visita",
+    "de": "mapa-viagem",
+    "para": "turistas-fotos"
+   },
+   {
+    "slide": "Escolha uma porta para o E se...",
+    "de": "amigos",
+    "para": "rio-jovens"
+   },
+   {
+    "slide": "Um pedido de ontem ainda pode ser contado",
+    "de": "caderno",
+    "para": "cadernos"
+   },
+   {
+    "slide": "A mesma visita, outra perspectiva",
+    "de": "workteam",
+    "para": "pizza-amigos"
+   }
+  ]
+ },
+ "nab3-revisao78": {
+  "trocar_img": [
+   {
+    "slide": "Três imagens, três decisões",
+    "de": "agenda",
+    "para": "g-agenda-1"
+   },
+   {
+    "slide": "Do problema ao próximo passo",
+    "de": "phone",
+    "para": "g-celular-1"
+   },
+   {
+    "slide": "Um futuro aberto, três conclusões",
+    "de": "agenda",
+    "para": "calendario"
+   },
+   {
+    "slide": "Uma condição muda a próxima decisão",
+    "de": "workteam",
+    "para": "g-conversa-1"
+   },
+   {
+    "slide": "Linguagem para negociar a vida real",
+    "de": "amigos",
+    "para": "g-conversa-2"
+   }
+  ]
+ },
+ "nab3-revisao91011": {
+  "trocar_img": [
+   {
+    "slide": "Histórias que a gente reconta",
+    "de": "amigos",
+    "para": "g-conversa-3"
+   },
+   {
+    "slide": "Prioridades: escolhas que podem mudar",
+    "de": "agenda",
+    "para": "despertador"
+   },
+   {
+    "slide": "Uma tarde, três prioridades",
+    "de": "agenda",
+    "para": "g-agenda-1"
+   },
+   {
+    "slide": "Relativos: manter a referência clara",
+    "de": "caderno",
+    "para": "recepcao-curso"
+   },
+   {
+    "slide": "Registro: quem recebe a mensagem?",
+    "de": "phone",
+    "para": "g-celular-2"
+   },
+   {
+    "slide": "Contar o que outra pessoa disse",
+    "de": "amigos",
+    "para": "g-conversa-4"
+   },
+   {
+    "slide": "Telefone sem fio, com confirmação",
+    "de": "phone",
+    "para": "mensagem-celular"
+   },
+   {
+    "slide": "O plano mudou. Como avisar?",
+    "de": "phone",
+    "para": "g-celular-1"
+   }
+  ]
+ },
+ "nab3-unidade1": {
+  "trocar_img": [
+   {
+    "slide": "Novos encontros, novos caminhos",
+    "de": "workteam",
+    "para": "g-conversa-5"
+   },
+   {
+    "slide": "Quem chega com você?",
+    "de": "amigos",
+    "para": "amigos-cumprimento"
+   },
+   {
+    "slide": "Vou fazer · um plano na conversa",
+    "de": "bus",
+    "para": "g-onibus-2"
+   },
+   {
+    "slide": "Vou fazer · um plano na conversa",
+    "de": "agenda",
+    "para": "calendario"
+   },
+   {
+    "slide": "Encontro marcado",
+    "de": "agenda",
+    "para": "despertador"
+   },
+   {
+    "slide": "Meu, seu, dele: de quem é?",
+    "de": "caderno",
+    "para": "g-estudo-1"
+   },
+   {
+    "slide": "O objeto voltou para quem?",
+    "de": "caderno",
+    "para": "g-estudo-2"
+   },
+   {
+    "slide": "Gostar de: preferência com uma ligação",
+    "de": "livros-xicara",
+    "para": "cadernos"
+   },
+   {
+    "slide": "Ficar muda de sentido com o contexto",
+    "de": "amigos",
+    "para": "conversa-cafe"
+   },
+   {
+    "slide": "Um desencontro vira uma conversa",
+    "de": "phone",
+    "para": "g-celular-2"
+   },
+   {
+    "slide": "Comparar para escolher",
+    "de": "agenda",
+    "para": "g-agenda-1"
+   },
+   {
+    "slide": "Comparar para escolher",
+    "de": "parque",
+    "para": "g-parque-2"
+   },
+   {
+    "slide": "Melhor para quem?",
+    "de": "parque",
+    "para": "g-parque-3"
+   },
+   {
+    "slide": "Melhor para quem?",
+    "de": "workteam",
+    "para": "conversa-rua"
+   },
+   {
+    "slide": "Um pequeno museu da turma",
+    "de": "caderno",
+    "para": "recepcao-curso"
+   },
+   {
+    "slide": "Uma pequena irritação, uma solução",
+    "de": "phone",
+    "para": "mensagem-celular"
+   }
+  ]
+ },
+ "nab3-unidade10": {
+  "trocar_img": [
+   {
+    "slide": "Conexões e convivência",
+    "de": "phone",
+    "para": "g-celular-1"
+   },
+   {
+    "slide": "Uma tela, muitos usos",
+    "de": "phone",
+    "para": "g-celular-2"
+   },
+   {
+    "slide": "Uma tela, muitos usos",
+    "de": "amigos",
+    "para": "sala-conversa"
+   },
+   {
+    "slide": "A mensagem precisa de contexto",
+    "de": "phone",
+    "para": "mensagem-celular"
+   },
+   {
+    "slide": "Convite que não deixa ninguém perdido",
+    "de": "phone",
+    "para": "mensagem-celular"
+   },
+   {
+    "slide": "Se eu tivesse confirmado…",
+    "de": "mapa-viagem",
+    "para": "mapa-rua"
+   },
+   {
+    "slide": "Outro passado, um próximo passo",
+    "de": "phone",
+    "para": "mensagem-celular"
+   },
+   {
+    "slide": "Identificar pessoas e informações",
+    "de": "phone",
+    "para": "mensagem-celular"
+   },
+   {
+    "slide": "Quem é? Dê pistas sem dizer o nome",
+    "de": "phone",
+    "para": "mensagem-celular"
+   },
+   {
+    "slide": "Escolher o registro também é comunicar",
+    "de": "caderno",
+    "para": "g-estudo-1"
+   },
+   {
+    "slide": "A mesma notícia, três canais",
+    "de": "phone",
+    "para": "mensagem-celular"
+   }
+  ]
+ },
+ "nab3-unidade11": {
+  "trocar_img": [
+   {
+    "slide": "Muitos portugueses, muitas histórias",
+    "de": "amigos",
+    "para": "debate-grupo"
+   },
+   {
+    "slide": "O vocabulário pode viajar",
+    "de": "phone",
+    "para": "g-celular-1"
+   },
+   {
+    "slide": "Um encontro entre maneiras de falar",
+    "de": "phone",
+    "para": "g-celular-2"
+   },
+   {
+    "slide": "Discurso direto e indireto",
+    "de": "amigos",
+    "para": "rio-jovens"
+   },
+   {
+    "slide": "Relatar agora ou depois?",
+    "de": "phone",
+    "para": "mensagem-celular"
+   },
+   {
+    "slide": "Perguntar, pedir e informar",
+    "de": "phone",
+    "para": "mensagem-celular"
+   },
+   {
+    "slide": "Entrevista em três vozes",
+    "de": "amigos",
+    "para": "pizza-amigos"
+   },
+   {
+    "slide": "Quando hoje vira naquele dia",
+    "de": "agenda",
+    "para": "calendario"
+   },
+   {
+    "slide": "Relatar a partir de outro momento",
+    "de": "agenda",
+    "para": "despertador"
+   },
+   {
+    "slide": "Um recado que chega inteiro",
+    "de": "phone",
+    "para": "mensagem-celular"
+   },
+   {
+    "slide": "Mímica com uma notícia depois",
+    "de": "cooking",
+    "para": "g-cozinha-3"
+   }
+  ]
+ },
+ "nab3-unidade2": {
+  "trocar_img": [
+   {
+    "slide": "Desejos que viram conversa",
+    "de": "amigos",
+    "para": "g-conversa-1"
+   },
+   {
+    "slide": "Uma caixa de bons desejos",
+    "de": "caderno",
+    "para": "g-estudo-2"
+   },
+   {
+    "slide": "Eu sei… / Eu espero que…",
+    "de": "workteam",
+    "para": "g-conversa-2"
+   },
+   {
+    "slide": "Algumas formas para guardar",
+    "de": "agenda",
+    "para": "g-agenda-1"
+   },
+   {
+    "slide": "Eu duvido… e você explica",
+    "de": "amigos",
+    "para": "g-conversa-3"
+   },
+   {
+    "slide": "Este, esse, aquele · uma convenção útil",
+    "de": "caderno",
+    "para": "cadernos"
+   },
+   {
+    "slide": "Este, esse, aquele · uma convenção útil",
+    "de": "agenda",
+    "para": "calendario"
+   },
+   {
+    "slide": "O que você está apontando?",
+    "de": "caderno",
+    "para": "recepcao-curso"
+   },
+   {
+    "slide": "O vendedor de objetos impossíveis",
+    "de": "phone",
+    "para": "g-celular-1"
+   },
+   {
+    "slide": "Estudo e trabalho: caminhos possíveis",
+    "de": "workteam",
+    "para": "g-conversa-4"
+   },
+   {
+    "slide": "Expectativas para conviver",
+    "de": "workteam",
+    "para": "g-conversa-5"
+   },
+   {
+    "slide": "Cartas para um próximo encontro",
+    "de": "caderno",
+    "para": "g-estudo-1"
+   }
+  ]
+ },
+ "nab3-unidade3": {
+  "trocar_img": [
+   {
+    "slide": "Uma habilidade fora do currículo",
+    "de": "amigos",
+    "para": "amigos-cumprimento"
+   },
+   {
+    "slide": "Curso, carreira e experiência",
+    "de": "workteam",
+    "para": "conversa-cafe"
+   },
+   {
+    "slide": "Curso, carreira e experiência",
+    "de": "caderno",
+    "para": "g-estudo-2"
+   },
+   {
+    "slide": "A escola no Brasil: nomes para comparar",
+    "de": "teacher",
+    "para": "cadernos"
+   },
+   {
+    "slide": "Antes de se inscrever",
+    "de": "phone",
+    "para": "g-celular-2"
+   },
+   {
+    "slide": "Aconselhar sem decidir pelo outro",
+    "de": "amigos",
+    "para": "conversa-rua"
+   },
+   {
+    "slide": "Rodada de conselhos",
+    "de": "workteam",
+    "para": "sala-conversa"
+   },
+   {
+    "slide": "Demonstrativos para organizar informações",
+    "de": "caderno",
+    "para": "recepcao-curso"
+   },
+   {
+    "slide": "Demonstrativos para organizar informações",
+    "de": "agenda",
+    "para": "despertador"
+   },
+   {
+    "slide": "Escolher envolve mais de um critério",
+    "de": "agenda",
+    "para": "g-agenda-1"
+   },
+   {
+    "slide": "Escolher envolve mais de um critério",
+    "de": "bus",
+    "para": "g-onibus-3"
+   },
+   {
+    "slide": "Uma carta de metas e possibilidades",
+    "de": "caderno",
+    "para": "g-estudo-1"
+   }
+  ]
+ },
+ "nab3-unidade6": {
+  "trocar_img": [
+   {
+    "slide": "Concordo, em parte ou vejo diferente",
+    "de": "amigos",
+    "para": "debate-grupo"
+   },
+   {
+    "slide": "Quatro palavras, quatro focos",
+    "de": "livros-xicara",
+    "para": "g-estudo-2"
+   },
+   {
+    "slide": "Um objeto, uma memória, uma hipótese",
+    "de": "presente",
+    "para": "g-festa-1"
+   },
+   {
+    "slide": "E se o dia ganhasse duas horas?",
+    "de": "agenda",
+    "para": "calendario"
+   },
+   {
+    "slide": "Desejos e pedidos vistos do passado",
+    "de": "workteam",
+    "para": "rio-jovens"
+   },
+   {
+    "slide": "Colocar-se no lugar de alguém",
+    "de": "teacher",
+    "para": "cadernos"
+   },
+   {
+    "slide": "Tabuleiro das possibilidades",
+    "de": "parque",
+    "para": "parque-redencao"
+   }
+  ]
+ },
+ "nab3-unidade7": {
+  "trocar_img": [
+   {
+    "slide": "Descreva antes de pedir ajuda",
+    "de": "phone",
+    "para": "mensagem-celular"
+   },
+   {
+    "slide": "O conserto que não ficou combinado",
+    "de": "phone",
+    "para": "g-celular-1"
+   },
+   {
+    "slide": "Trabalho: rotina e condições",
+    "de": "workteam",
+    "para": "pizza-amigos"
+   },
+   {
+    "slide": "Uma mudança pequena na rotina",
+    "de": "workteam",
+    "para": "g-conversa-1"
+   },
+   {
+    "slide": "Quando o técnico vier...",
+    "de": "agenda",
+    "para": "despertador"
+   },
+   {
+    "slide": "Escolha o conector pela relação",
+    "de": "phone",
+    "para": "g-celular-2"
+   },
+   {
+    "slide": "O jogo do plano A e plano B",
+    "de": "agenda",
+    "para": "g-agenda-1"
+   },
+   {
+    "slide": "Espero que você tenha recebido",
+    "de": "phone",
+    "para": "g-celular-2"
+   },
+   {
+    "slide": "Se eu tivesse confirmado antes...",
+    "de": "agenda",
+    "para": "calendario"
+   },
+   {
+    "slide": "Atender é confirmar entendimento",
+    "de": "phone",
+    "para": "g-celular-2"
+   },
+   {
+    "slide": "Atender é confirmar entendimento",
+    "de": "workteam",
+    "para": "g-conversa-2"
+   },
+   {
+    "slide": "Central de soluções da turma",
+    "de": "phone",
+    "para": "g-celular-2"
+   },
+   {
+    "slide": "Da dúvida ao combinado",
+    "de": "amigos",
+    "para": "g-conversa-3"
+   }
+  ]
+ },
+ "nab3-unidade8": {
+  "trocar_img": [
+   {
+    "slide": "Veja o detalhe, explique a necessidade",
+    "de": "phone",
+    "para": "mensagem-celular"
+   },
+   {
+    "slide": "A oficina pede mais informações",
+    "de": "phone",
+    "para": "g-celular-1"
+   },
+   {
+    "slide": "Para nós chegarmos juntos",
+    "de": "agenda",
+    "para": "despertador"
+   },
+   {
+    "slide": "Para fazermos. Quando fizermos.",
+    "de": "agenda",
+    "para": "g-agenda-1"
+   },
+   {
+    "slide": "Por que, porque, por quê, porquê",
+    "de": "phone",
+    "para": "g-celular-2"
+   },
+   {
+    "slide": "Já era: e agora?",
+    "de": "phone",
+    "para": "g-celular-2"
+   },
+   {
+    "slide": "Reunião de moradores: o que falta saber?",
+    "de": "amigos",
+    "para": "g-conversa-4"
+   },
+   {
+    "slide": "Explicar para compartilhar",
+    "de": "amigos",
+    "para": "g-conversa-5"
+   }
+  ]
+ },
+ "nab3-unidade9": {
+  "trocar_img": [
+   {
+    "slide": "Tempo livre, encontros e outras possibilidades",
+    "de": "amigos",
+    "para": "amigos-cumprimento"
+   },
+   {
+    "slide": "O que combina com você?",
+    "de": "livros-xicara",
+    "para": "recepcao-curso"
+   },
+   {
+    "slide": "O que combina com você?",
+    "de": "bicicleta",
+    "para": "orla-guaiba"
+   },
+   {
+    "slide": "Convites que abrem espaço para escolhas",
+    "de": "amigos",
+    "para": "conversa-cafe"
+   },
+   {
+    "slide": "Um passeio que cabe na vida real",
+    "de": "agenda",
+    "para": "calendario"
+   },
+   {
+    "slide": "O encontro que quase aconteceu",
+    "de": "phone",
+    "para": "mensagem-celular"
+   },
+   {
+    "slide": "Identificar com que, quem e onde",
+    "de": "livros-xicara",
+    "para": "g-estudo-1"
+   },
+   {
+    "slide": "Cujo: uma relação entre dois nomes",
+    "de": "livros-xicara",
+    "para": "g-estudo-2"
+   },
+   {
+    "slide": "Formas de falar: entender e adequar",
+    "de": "amigos",
+    "para": "conversa-rua"
+   },
+   {
+    "slide": "Mímica com perguntas",
+    "de": "bicicleta",
+    "para": "g-parque-1"
+   }
+  ]
+ },
+ "via1-revisao1": {
+  "trocar_img": [
+   {
+    "slide": "Revisão 1 · Gigantes da língua",
+    "de": "amigos",
+    "para": "sala-conversa"
+   },
+   {
+    "slide": "Dinâmica das qualidades",
+    "de": "amigos",
+    "para": "debate-grupo"
+   },
+   {
+    "slide": "Forme uma frase",
+    "de": "workteam",
+    "para": "rio-jovens"
+   },
+   {
+    "slide": "Álibi",
+    "de": "retrato",
+    "para": "g-retrato-1"
+   },
+   {
+    "slide": "Verdade ou consequência",
+    "de": "amigos",
+    "para": "pizza-amigos"
+   },
+   {
+    "slide": "Problema e conselho com bola",
+    "de": "workteam",
+    "para": "g-conversa-1"
+   },
+   {
+    "slide": "Jogo da memória dos compostos",
+    "de": "shopping",
+    "para": "g-compras-1"
+   },
+   {
+    "slide": "Stop dos prefixos e sufixos",
+    "de": "caderno",
+    "para": "cadernos"
+   },
+   {
+    "slide": "Problemas da Costa Rica",
+    "de": "workteam",
+    "para": "g-conversa-2"
+   }
+  ]
+ },
+ "via1-revisao10": {
+  "trocar_img": [
+   {
+    "slide": "Revisão 10 · Bichos, apoio e conclusões",
+    "de": "amigos",
+    "para": "g-conversa-3"
+   },
+   {
+    "slide": "Grupo de apoio",
+    "de": "phone",
+    "para": "g-celular-1"
+   },
+   {
+    "slide": "Ombro amigo",
+    "de": "amigos",
+    "para": "g-conversa-4"
+   }
+  ]
+ },
+ "via1-revisao2": {
+  "trocar_img": [
+   {
+    "slide": "Revisão 2 · A maior festa da gramática",
+    "de": "amigos",
+    "para": "g-conversa-5"
+   },
+   {
+    "slide": "Perguntas com duplo sentido",
+    "de": "amigos",
+    "para": "amigos-cumprimento"
+   },
+   {
+    "slide": "Quem é o mais…?",
+    "de": "phone",
+    "para": "g-celular-2"
+   },
+   {
+    "slide": "Faça perguntas",
+    "de": "workteam",
+    "para": "conversa-cafe"
+   }
+  ]
+ },
+ "via1-revisao3": {
+  "trocar_img": [
+   {
+    "slide": "Revisão 3 · Os rios como estradas",
+    "de": "amigos",
+    "para": "conversa-rua"
+   },
+   {
+    "slide": "Jogo do Pi",
+    "de": "workteam",
+    "para": "sala-conversa"
+   },
+   {
+    "slide": "Complete do seu jeito",
+    "de": "bus",
+    "para": "onibus-bahia"
+   },
+   {
+    "slide": "Mímica das expressões",
+    "de": "amigos",
+    "para": "debate-grupo"
+   }
+  ]
+ },
+ "via1-revisao4": {
+  "trocar_img": [
+   {
+    "slide": "Revisão 4 · No ritmo da comitiva",
+    "de": "amigos",
+    "para": "rio-jovens"
+   },
+   {
+    "slide": "Por que o domingo é deprê?",
+    "de": "familia",
+    "para": "avo-neto"
+   },
+   {
+    "slide": "Qual é o dia mais deprê?",
+    "de": "amigos",
+    "para": "pizza-amigos"
+   },
+   {
+    "slide": "Uma pessoa famosa: o que ela tem feito?",
+    "de": "workteam",
+    "para": "g-conversa-1"
+   },
+   {
+    "slide": "Nomeie cinco situações",
+    "de": "retrato",
+    "para": "g-retrato-2"
+   },
+   {
+    "slide": "Coisas que… diz",
+    "de": "amigos",
+    "para": "g-conversa-2"
+   },
+   {
+    "slide": "Jogo da caneta: perguntas com conta",
+    "de": "phone",
+    "para": "mensagem-celular"
+   }
+  ]
+ },
+ "via1-revisao5": {
+  "trocar_img": [
+   {
+    "slide": "Revisão 5 · Uma ilha só nossa",
+    "de": "amigos",
+    "para": "g-conversa-3"
+   },
+   {
+    "slide": "Jogo do tabu",
+    "de": "workteam",
+    "para": "g-conversa-4"
+   },
+   {
+    "slide": "Reclame de um colega (de brincadeira)",
+    "de": "retrato",
+    "para": "g-retrato-3"
+   },
+   {
+    "slide": "A cartomante",
+    "de": "amigos",
+    "para": "g-conversa-5"
+   }
+  ]
+ },
+ "via1-revisao6": {
+  "trocar_img": [
+   {
+    "slide": "Revisão 6 · Daqui a pouquinho",
+    "de": "amigos",
+    "para": "amigos-cumprimento"
+   },
+   {
+    "slide": "Se você tivesse apenas 24 horas…",
+    "de": "retrato",
+    "para": "g-retrato-1"
+   },
+   {
+    "slide": "Charadas de palavras",
+    "de": "workteam",
+    "para": "conversa-cafe"
+   },
+   {
+    "slide": "Inveja e sucesso",
+    "de": "escritorio",
+    "para": "g-escritorio-1"
+   },
+   {
+    "slide": "A vida secreta do seu colega",
+    "de": "amigos",
+    "para": "conversa-rua"
+   },
+   {
+    "slide": "Uma história fora de ordem",
+    "de": "workteam",
+    "para": "sala-conversa"
+   },
+   {
+    "slide": "A revolução que acabou com o emprego",
+    "de": "escritorio",
+    "para": "g-escritorio-2"
+   },
+   {
+    "slide": "Olha a bolha!",
+    "de": "amigos",
+    "para": "debate-grupo"
+   }
+  ]
+ },
+ "via1-revisao7": {
+  "trocar_img": [
+   {
+    "slide": "Revisão 7 · Ponto por ponto",
+    "de": "amigos",
+    "para": "rio-jovens"
+   },
+   {
+    "slide": "Dois minutos por tópico",
+    "de": "workteam",
+    "para": "pizza-amigos"
+   },
+   {
+    "slide": "Direito ou de qualquer jeito?",
+    "de": "retrato",
+    "para": "g-retrato-2"
+   },
+   {
+    "slide": "Três boas perguntas",
+    "de": "phone",
+    "para": "g-celular-1"
+   },
+   {
+    "slide": "Palavras proibidas: mão e pé",
+    "de": "maos",
+    "para": "paneleira-goiabeiras"
+   },
+   {
+    "slide": "Inimigo secreto",
+    "de": "amigos",
+    "para": "g-conversa-1"
+   }
+  ]
+ },
+ "via1-revisao89": {
+  "trocar_img": [
+   {
+    "slide": "Revisão 8 e 9 · Memória e liberdade",
+    "de": "amigos",
+    "para": "g-conversa-2"
+   },
+   {
+    "slide": "Jogo da mentira",
+    "de": "workteam",
+    "para": "g-conversa-3"
+   },
+   {
+    "slide": "Coisas que eu odeio: senta e levanta",
+    "de": "phone",
+    "para": "g-celular-2"
+   },
+   {
+    "slide": "Uma mensagem de apoio",
+    "de": "retrato",
+    "para": "g-retrato-3"
+   },
+   {
+    "slide": "Conversa: divórcio e recomeços",
+    "de": "familia",
+    "para": "jantar-familia"
+   }
+  ]
+ },
+ "via1-unidade1": {
+  "trocar_img": [
+   {
+    "slide": "Um problema, um conselho",
+    "de": "amigos",
+    "para": "g-conversa-4"
+   },
+   {
+    "slide": "Um comercial para o barracão",
+    "de": "shopping",
+    "para": "g-compras-2"
+   },
+   {
+    "slide": "Improviso",
+    "de": "workteam",
+    "para": "g-conversa-5"
+   },
+   {
+    "slide": "Como nascem as palavras",
+    "de": "retrato",
+    "para": "g-retrato-1"
+   },
+   {
+    "slide": "Corrida de palavras",
+    "de": "caderno",
+    "para": "recepcao-curso"
+   },
+   {
+    "slide": "Cinco minutos de papo",
+    "de": "phone",
+    "para": "mensagem-celular"
+   },
+   {
+    "slide": "Debate: problemas e soluções",
+    "de": "workteam",
+    "para": "amigos-cumprimento"
+   }
+  ]
+ },
+ "via1-unidade10": {
+  "trocar_img": [
+   {
+    "slide": "Unidade 10 · Maravilhas, escolhas e conexões",
+    "de": "workteam",
+    "para": "conversa-cafe"
+   },
+   {
+    "slide": "Eu também, eu não, nem eu",
+    "de": "amigos",
+    "para": "conversa-rua"
+   },
+   {
+    "slide": "Você decide!",
+    "de": "workteam",
+    "para": "sala-conversa"
+   },
+   {
+    "slide": "Adivinhe a cena",
+    "de": "amigos",
+    "para": "debate-grupo"
+   },
+   {
+    "slide": "Dá para…? Um pedido educado",
+    "de": "phone",
+    "para": "g-celular-1"
+   },
+   {
+    "slide": "Peça com educação",
+    "de": "amigos",
+    "para": "rio-jovens"
+   },
+   {
+    "slide": "Currículo",
+    "de": "escritorio",
+    "para": "g-escritorio-3"
+   },
+   {
+    "slide": "Última unidade do livro!",
+    "de": "amigos",
+    "para": "pizza-amigos"
+   }
+  ]
+ },
+ "via1-unidade3": {
+  "trocar_img": [
+   {
+    "slide": "Unidade 3 · Fé, pressa e palavras",
+    "de": "amigos",
+    "para": "g-conversa-1"
+   },
+   {
+    "slide": "Dez minutos de papo",
+    "de": "amigos",
+    "para": "g-conversa-2"
+   },
+   {
+    "slide": "Quando eu me formar…",
+    "de": "escritorio",
+    "para": "g-escritorio-1"
+   },
+   {
+    "slide": "De carro, a pé, a cavalo",
+    "de": "bicicleta",
+    "para": "g-parque-2"
+   },
+   {
+    "slide": "Um carro a menos",
+    "de": "bus",
+    "para": "rodoviaria-poa"
+   },
+   {
+    "slide": "Mentiras entre pais e filhos",
+    "de": "familia",
+    "para": "g-familia-1"
+   },
+   {
+    "slide": "Contra a cultura da pressa",
+    "de": "escritorio",
+    "para": "g-escritorio-2"
+   },
+   {
+    "slide": "Correria: problema ou orgulho?",
+    "de": "workteam",
+    "para": "g-conversa-3"
+   },
+   {
+    "slide": "Jogo da conjugação",
+    "de": "workteam",
+    "para": "g-conversa-4"
+   },
+   {
+    "slide": "Mais dez minutos de papo",
+    "de": "phone",
+    "para": "g-celular-2"
+   }
+  ]
+ },
+ "via1-unidade4": {
+  "trocar_img": [
+   {
+    "slide": "Unidade 4 · Escolhas e caminhos",
+    "de": "workteam",
+    "para": "g-conversa-5"
+   },
+   {
+    "slide": "Jogo das cinco letras",
+    "de": "amigos",
+    "para": "amigos-cumprimento"
+   },
+   {
+    "slide": "Um esforço da imaginação",
+    "de": "workteam",
+    "para": "conversa-cafe"
+   },
+   {
+    "slide": "Qual é o maior problema do seu país?",
+    "de": "caderno",
+    "para": "g-estudo-1"
+   },
+   {
+    "slide": "Você deveria ter…",
+    "de": "retrato",
+    "para": "g-retrato-2"
+   },
+   {
+    "slide": "O pior conselho possível",
+    "de": "amigos",
+    "para": "conversa-rua"
+   },
+   {
+    "slide": "Conte uma gafe",
+    "de": "phone",
+    "para": "mensagem-celular"
+   },
+   {
+    "slide": "Faça uma biografia",
+    "de": "retrato",
+    "para": "g-retrato-3"
+   },
+   {
+    "slide": "Cozinha cultural",
+    "de": "cooking",
+    "para": "g-cozinha-1"
+   },
+   {
+    "slide": "Tópicos de conversa",
+    "de": "familia",
+    "para": "avo-neto"
+   },
+   {
+    "slide": "Gire a caneta e pergunte",
+    "de": "amigos",
+    "para": "sala-conversa"
+   }
+  ]
+ },
+ "via1-unidade5": {
+  "trocar_img": [
+   {
+    "slide": "Unidade 5 · Gestos, queixas e combinados",
+    "de": "amigos",
+    "para": "debate-grupo"
+   },
+   {
+    "slide": "A mensagem de Bianca",
+    "de": "phone",
+    "para": "g-celular-1"
+   },
+   {
+    "slide": "Uma reclamação para um parente",
+    "de": "familia",
+    "para": "jantar-familia"
+   },
+   {
+    "slide": "As regras não escritas",
+    "de": "workteam",
+    "para": "rio-jovens"
+   },
+   {
+    "slide": "Momento de conversa",
+    "de": "amigos",
+    "para": "pizza-amigos"
+   }
+  ]
+ },
+ "via1-unidade6": {
+  "trocar_img": [
+   {
+    "slide": "Unidade 6 · O jeito de falar",
+    "de": "amigos",
+    "para": "g-conversa-1"
+   },
+   {
+    "slide": "O que foi?",
+    "de": "retrato",
+    "para": "g-retrato-1"
+   },
+   {
+    "slide": "Palavras do inglês no português do Brasil",
+    "de": "shopping",
+    "para": "feira-sp"
+   },
+   {
+    "slide": "Empréstimos: sim ou não?",
+    "de": "workteam",
+    "para": "g-conversa-2"
+   },
+   {
+    "slide": "Leia sem tropeçar",
+    "de": "amigos",
+    "para": "g-conversa-3"
+   },
+   {
+    "slide": "Invente uma biografia",
+    "de": "retrato",
+    "para": "g-retrato-2"
+   },
+   {
+    "slide": "Uma historinha em quadrinhos",
+    "de": "caderno",
+    "para": "g-estudo-2"
+   }
+  ]
+ },
+ "via1-unidade7": {
+  "trocar_img": [
+   {
+    "slide": "Unidade 7 · Trabalho, ócio e cuidado",
+    "de": "workteam",
+    "para": "g-conversa-4"
+   },
+   {
+    "slide": "Beleza dá lucro?",
+    "de": "escritorio",
+    "para": "g-escritorio-3"
+   },
+   {
+    "slide": "Beleza e sucesso profissional",
+    "de": "workteam",
+    "para": "g-conversa-5"
+   },
+   {
+    "slide": "Mão de vaca ou mão aberta?",
+    "de": "maos",
+    "para": "paneleira-goiabeiras"
+   },
+   {
+    "slide": "Jeitinho: virtude ou problema?",
+    "de": "amigos",
+    "para": "amigos-cumprimento"
+   },
+   {
+    "slide": "Demita o seu colega (de brincadeira)!",
+    "de": "workteam",
+    "para": "conversa-cafe"
+   },
+   {
+    "slide": "Fofocas absurdas",
+    "de": "amigos",
+    "para": "conversa-rua"
+   },
+   {
+    "slide": "Paraíba · São Bento, a capital das redes",
+    "de": "maos",
+    "para": "paneleira-goiabeiras"
+   },
+   {
+    "slide": "Conversa final",
+    "de": "retrato",
+    "para": "g-retrato-3"
+   }
+  ]
+ },
+ "via1-unidade8": {
+  "trocar_img": [
+   {
+    "slide": "Leia sem misturar",
+    "de": "amigos",
+    "para": "sala-conversa"
+   },
+   {
+    "slide": "Cinco minutos de papo",
+    "de": "phone",
+    "para": "g-celular-2"
+   }
+  ]
+ },
+ "via1-unidade9": {
+  "trocar_img": [
+   {
+    "slide": "Unidade 9 · Emoção e medida certa",
+    "de": "escritorio",
+    "para": "g-escritorio-1"
+   },
+   {
+    "slide": "Superprodutivo ou sobrecarregado?",
+    "de": "workteam",
+    "para": "debate-grupo"
+   },
+   {
+    "slide": "Jogo da mentira",
+    "de": "amigos",
+    "para": "rio-jovens"
+   },
+   {
+    "slide": "Tornar e tornar-se",
+    "de": "retrato",
+    "para": "g-retrato-1"
+   },
+   {
+    "slide": "Palavrões e eufemismos",
+    "de": "amigos",
+    "para": "pizza-amigos"
+   },
+   {
+    "slide": "Entreviste uma celebridade",
+    "de": "phone",
+    "para": "mensagem-celular"
+   },
+   {
+    "slide": "Uma mensagem de agradecimento",
+    "de": "caderno",
+    "para": "cadernos"
+   }
+  ]
+ }
+}

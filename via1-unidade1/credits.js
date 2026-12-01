@@ -70,5 +70,47 @@ window.CREDITS={
   "author": "Mikhail Nilov",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/office-team-sitting-at-the-table-7988240/"
+ },
+ "g-retrato-1": {
+  "title": "Smile because you want to",
+  "author": "mac.rj",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/38775064@N05/5614050826"
+ },
+ "g-conversa-5": {
+  "title": "File:Pessoas conversando entre as Praças da Oliveira e Santiago.jpg",
+  "author": "Guy MOLL from Faro, Portugal",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pessoas_conversando_entre_as_Pra%C3%A7as_da_Oliveira_e_Santiago.jpg"
+ },
+ "recepcao-curso": {
+  "title": "Presiding Officer, Rosemary Butler AM at the Royal Welsh Show / Lywydd Rosemary Butler AC, Sioe Frenhinol Cymru 2011",
+  "author": "National Assembly For Wales / Cynulliad Cymru",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/39069511@N03/5976959139"
+ },
+ "g-conversa-4": {
+  "title": "File:Amigos conversando.jpg",
+  "author": "Cristiano de Assis",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Amigos_conversando.jpg"
+ },
+ "amigos-cumprimento": {
+  "title": "Viene and friends",
+  "author": "barry.pousman",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/27202949@N00/5350653817"
+ },
+ "mensagem-celular": {
+  "title": "Messaging",
+  "author": "Håkan Dahlström",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/93755244@N00/8041061787"
+ },
+ "g-compras-2": {
+  "title": "File:Rua 25 de Março, SP 3.JPG",
+  "author": "Dornicke",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Rua_25_de_Mar%C3%A7o,_SP_3.JPG"
  }
 };

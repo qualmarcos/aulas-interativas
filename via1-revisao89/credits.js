@@ -40,5 +40,35 @@ window.CREDITS={
   "author": "Mikhail Nilov",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/office-team-sitting-at-the-table-7988240/"
+ },
+ "g-conversa-3": {
+  "title": "Conversations",
+  "author": "pointn'click",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/27568572@N06/15493241371"
+ },
+ "jantar-familia": {
+  "title": "Bbq steak dinner",
+  "author": "Lars Plougmann",
+  "license": "CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/75062596@N00/6027975310"
+ },
+ "g-celular-2": {
+  "title": "Street Moment | Family?",
+  "author": "Johnragai-Moment Catcher",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/40642065@N06/14016353667"
+ },
+ "g-retrato-3": {
+  "title": "Smile",
+  "author": "Nick-K (Nikos Koutoulas)",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/33284937@N04/6909443813"
+ },
+ "g-conversa-2": {
+  "title": "The Conversation",
+  "author": "Son of Groucho",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/23401669@N00/2711057519"
  }
 };

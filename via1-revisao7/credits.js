@@ -40,5 +40,41 @@ window.CREDITS={
   "author": "Mikhail Nilov",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/office-team-sitting-at-the-table-7988240/"
+ },
+ "g-celular-1": {
+  "title": "Let Me See",
+  "author": "garryknight",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/8176740@N05/25919778867"
+ },
+ "pizza-amigos": {
+  "title": "#Sharing: Friday night pizza",
+  "author": "Dai Lygad",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/126337928@N05/17405004226"
+ },
+ "rio-jovens": {
+  "title": "File:Two Mentos vendors on the Copacabana promenade at night, Rio de Janeiro, Brazil.jpg",
+  "author": "Wilfredor",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Two_Mentos_vendors_on_the_Copacabana_promenade_at_night,_Rio_de_Janeiro,_Brazil.jpg"
+ },
+ "g-conversa-1": {
+  "title": "coffee talk",
+  "author": "AnyaLogic",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/7387371@N06/2315310261"
+ },
+ "g-retrato-2": {
+  "title": "Smiling portrait",
+  "author": "Capture The Uncapturable",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/44612398@N04/6563509303"
+ },
+ "paneleira-goiabeiras": {
+  "title": "File:Ofício das paneleiras de goiabeiras Vitória 5.jpg",
+  "author": "Rafael Deminicis",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Of%C3%ADcio_das_paneleiras_de_goiabeiras_Vit%C3%B3ria_5.jpg"
  }
 };

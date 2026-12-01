@@ -100,5 +100,41 @@ window.CREDITS={
   "author": "Otávio Nogueira",
   "license": "CC BY 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Rio_Sucuri%C3%BA_2026_25.jpg"
+ },
+ "g-celular-1": {
+  "title": "Let Me See",
+  "author": "garryknight",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/8176740@N05/25919778867"
+ },
+ "g-conversa-3": {
+  "title": "Conversations",
+  "author": "pointn'click",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/27568572@N06/15493241371"
+ },
+ "g-agenda-1": {
+  "title": "Pen, Diary and Glasses",
+  "author": "Generationbass.com",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/46959536@N04/4827013488"
+ },
+ "mensagem-celular": {
+  "title": "Messaging",
+  "author": "Håkan Dahlström",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/93755244@N00/8041061787"
+ },
+ "g-festa-3": {
+  "title": "XOKA3809s",
+  "author": "Phuketian.S",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/124790945@N06/45617093004"
+ },
+ "g-onibus-1": {
+  "title": "File:CAIO Induscar Millennium II MB O500MA - Sambaíba Transportes Urbanos - SP - 2 1551.jpg",
+  "author": "LeoMSantos",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:CAIO_Induscar_Millennium_II_MB_O500MA_-_Samba%C3%ADba_Transportes_Urbanos_-_SP_-_2_1551.jpg"
  }
 };

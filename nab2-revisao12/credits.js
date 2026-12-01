@@ -118,5 +118,35 @@ window.CREDITS={
   "author": "Mikhail Nilov",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/office-team-sitting-at-the-table-7988240/"
+ },
+ "g-retrato-1": {
+  "title": "Smile because you want to",
+  "author": "mac.rj",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/38775064@N05/5614050826"
+ },
+ "conversa-cafe": {
+  "title": "Reflections",
+  "author": "21limited",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/69451390@N02/8062667248"
+ },
+ "conversa-rua": {
+  "title": "Canterbury Cafe Culture - Aug 2008 - Stop Me If You've Heard It Before",
+  "author": "Gareth1953 All Right Now",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/40837632@N05/5244570078"
+ },
+ "sala-conversa": {
+  "title": "Back to school: USACE engineer interns in Europe to mentor students on academic futures",
+  "author": "USACE Europe District",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/34728058@N08/4594968855"
+ },
+ "paneleira-goiabeiras": {
+  "title": "File:Ofício das paneleiras de goiabeiras Vitória 5.jpg",
+  "author": "Rafael Deminicis",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Of%C3%ADcio_das_paneleiras_de_goiabeiras_Vit%C3%B3ria_5.jpg"
  }
 };

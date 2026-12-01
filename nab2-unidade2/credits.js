@@ -178,5 +178,23 @@ window.CREDITS={
   "author": "mckaysavage",
   "license": "CC BY 2.0",
   "page": "https://www.flickr.com/photos/56796376@N00/2279204706"
+ },
+ "g-cozinha-3": {
+  "title": "Jen Su with Danny K and Kurt Darren in the Cook-off SA Challenge 2012",
+  "author": "Jennifer Su",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/7161715@N07/8083501071"
+ },
+ "g-celular-2": {
+  "title": "Street Moment | Family?",
+  "author": "Johnragai-Moment Catcher",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/40642065@N06/14016353667"
+ },
+ "g-cozinha-2": {
+  "title": "lasagna in the making",
+  "author": "Muffet",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/53133240@N00/3998983910"
  }
 };
