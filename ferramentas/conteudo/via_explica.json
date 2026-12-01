@@ -1,0 +1,594 @@
+{
+ "_sobre": "Explicações com espanhol para as partes existentes do VIA — gerado por via_explica.py",
+ "via1-unidade1": {
+  "inserir": [
+   {
+    "secao": "Ser, estar e ficar",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Ser, estar e ficar",
+      "ctx": "Ela <b>é</b> passista. Hoje <b>está</b> nervosa. Quando a escola entrou, <b>ficou</b> emocionada. O barracão <b>fica</b> no Centro.",
+      "regra": "<p><b>ser</b>: identidade, características, onde acontece um evento (O desfile é na Sapucaí).</p><p><b>estar</b>: estado no momento.</p><p><b>ficar</b>: (1) mudança de estado (ficou triste), (2) permanecer (fiquei em casa), (3) localização fixa (o hotel fica no centro).</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>se puso triste</td><td>ficou triste</td></tr><tr><td>me quedé en casa</td><td>fiquei em casa</td></tr><tr><td>el hotel está en el centro</td><td>o hotel fica (é) no centro</td></tr><tr><td>la fiesta es en mi casa</td><td>a festa é na minha casa</td></tr></table>",
+      "es": "<b>ficar</b> cobre três verbos do espanhol: <i>ponerse, quedarse</i> e <i>estar</i> (lugar fixo).",
+      "atencao": "<s>O museu está no centro</s> soa estranho: use <b>fica</b> (ou é)."
+     }
+    ]
+   },
+   {
+    "secao": "Pronomes oblíquos",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Pronomes oblíquos: o, lo, no",
+      "ctx": "Comprei o presente e <b>o</b> entreguei. Vou entregá-<b>lo</b> amanhã. Eles compraram-<b>no</b> ontem.",
+      "regra": "<p><b>o, a, os, as</b> mudam conforme o fim do verbo: depois de <b>-r, -s, -z</b> → <b>lo, la</b> (e o verbo perde a letra: comprar → comprá-lo; fiz → fi-lo); depois de som nasal (<b>-m, -ão, -õe</b>) → <b>no, na</b> (compraram-no, põe-na).</p><p>No Brasil, na fala, o pronome vem antes do verbo (Eu <b>o</b> vi) ou é trocado por <i>ele</i> (vi ele). Na escrita formal, siga as regras.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português (escrita)</th></tr><tr><td>lo compré</td><td>comprei-o / eu o comprei</td></tr><tr><td>voy a comprarlo</td><td>vou comprá-lo</td></tr><tr><td>lo compraron</td><td>compraram-no</td></tr><tr><td>dámelo</td><td>dê-mo (raro) → me dê isso</td></tr></table>",
+      "es": "O espanhol junta o pronome ao infinitivo sem mudança (<i>comprarlo</i>); o português tira o <b>r</b> e acentua: <b>comprá-lo, vendê-lo, abri-lo</b>.",
+      "atencao": "<s>Comprar-lo</s> → <b>comprá-lo</b>; <s>compraram-o</s> → <b>compraram-no</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Sílabas e acentuação",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Acentuação: português × espanhol",
+      "ctx": "café · você · sofá · fácil · lâmpada · pública · saúde · país",
+      "regra": "<p>Português tem três sinais: <b>agudo</b> (´) para vogal aberta (café, fácil), <b>circunflexo</b> (^) para vogal fechada (você, lâmpada) e <b>til</b> (~) para nasal (mão, põe). Todas as proparoxítonas levam acento.</p><p>Paroxítonas terminadas em <b>-l, -r, -x, -ão, -um, -i(s)</b> levam acento: fácil, açúcar, tórax, órgão, álbum, táxi.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>teléfono</td><td>telefone</td></tr><tr><td>fácil</td><td>fácil</td></tr><tr><td>acción</td><td>ação</td></tr><tr><td>está / esta</td><td>está / esta</td></tr><tr><td>sábado</td><td>sábado</td></tr><tr><td>inglés</td><td>inglês</td></tr></table>",
+      "es": "Muitas palavras perdem o acento do espanhol (<i>acción → ação</i>, <i>razón → razão</i>) e outras ganham o circunflexo (<i>inglés → inglês</i>, <i>bebé → bebê</i>).",
+      "atencao": "<b>pôr</b> (verbo) × <b>por</b> (preposição); <b>pôde</b> (passado) × <b>pode</b> (presente): acentos diferenciais que continuam."
+     }
+    ]
+   },
+   {
+    "secao": "Regência verbal (1)",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Regência (1): português × espanhol",
+      "ctx": "Eu <b>acredito em</b> você e te <b>aconselho a</b> desfilar este ano!",
+      "regra": "<p>Cada verbo escolhe a sua preposição, que se junta ao artigo (de + o = <b>do</b>, em + a = <b>na</b>, a + a = <b>à</b>, por + o = <b>pelo</b>). Aprenda o verbo <b>com</b> a preposição.</p>",
+      "tabela": "<table class='conj'><tr><th>português</th><th>espanhol</th><th>exemplo</th></tr><tr><td>acreditar <b>em</b></td><td>creer en</td><td>Acredito em você.</td></tr><tr><td>aconselhar alguém <b>a</b> + inf.</td><td>aconsejar + inf.</td><td>Aconselhei-o a estudar.</td></tr><tr><td>acabar <b>de</b> + inf.</td><td>acabar de</td><td>Acabei de chegar.</td></tr><tr><td>agradar <b>a</b></td><td>agradar a</td><td>O samba agradou ao público.</td></tr><tr><td>aborrecer-se <b>com</b></td><td>enfadarse con</td><td>Aborreceu-se com o vizinho.</td></tr></table>",
+      "es": "Quase igual. A diferença está em <b>aconselhar a</b> + infinitivo (<i>le aconsejé estudiar</i> → aconselhei-o <b>a</b> estudar).",
+      "atencao": "<s>Acredito no que você</s>… está certo; mas <s>acredito você</s> não: <b>acredito em você</b>."
+     }
+    ]
+   }
+  ]
+ },
+ "via1-unidade3": {
+  "inserir": [
+   {
+    "secao": "Precisão: contrações e todo/tudo",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Contrações: muito mais que al e del",
+      "ctx": "Moro <b>nesta</b> rua, perto <b>daquele</b> prédio. Fui <b>à</b> igreja <b>pela</b> manhã.",
+      "regra": "<p>As preposições <b>de, em, a, por</b> se juntam a artigos, demonstrativos e pronomes: do, no, ao, pelo; deste, neste, desse, nesse, daquele, naquele, àquele; dele, nele.</p><p>A contração é obrigatória na escrita e na fala.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>del / al</td><td>do / ao</td></tr><tr><td>en el / en la</td><td>no / na</td></tr><tr><td>en este</td><td>neste</td></tr><tr><td>de aquel</td><td>daquele</td></tr><tr><td>por el / por la</td><td>pelo / pela</td></tr><tr><td>de él</td><td>dele</td></tr></table>",
+      "es": "O espanhol só tem <i>al</i> e <i>del</i>; o português contrai quase tudo: <i>en esta</i> → <b>nesta</b>, <i>de ella</i> → <b>dela</b>.",
+      "atencao": "<s>Em o</s> → <b>no</b>; <s>de ele</s> → <b>dele</b>; <s>por a</s> → <b>pela</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Futuro do subjuntivo",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Futuro do subjuntivo (revisão avançada)",
+      "ctx": "<b>Quando</b> eu <b>me formar</b>, vou viajar. <b>Se</b> você <b>for</b> a Salvador, <b>assim que chegar</b>, amarre uma fita.",
+      "regra": "<p>Depois de <b>quando, se, assim que, logo que, enquanto, sempre que, conforme, à medida que</b> e de relativos com sentido futuro (<b>quem quiser</b>, <b>o que vier</b>).</p><p>Forma: perfeito (eles) sem <b>-ram</b>: fize-ram → <b>fizer</b>, estive-ram → <b>estiver</b>, pude-ram → <b>puder</b>, fo-ram → <b>for</b>.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol (presente do subj.)</th><th>português (futuro do subj.)</th></tr><tr><td>cuando llegues</td><td>quando você chegar</td></tr><tr><td>si puedes</td><td>se você puder</td></tr><tr><td>el que quiera</td><td>quem quiser</td></tr><tr><td>sea lo que sea</td><td>seja o que for</td></tr></table>",
+      "es": "O espanhol usa o presente do subjuntivo; o português, o <b>futuro do subjuntivo</b>. Com <b>se</b>, o espanhol usa indicativo: <i>si puedes</i> → se você <b>puder</b>.",
+      "atencao": "<s>Quando eu tenho tempo</s> (futuro) → quando eu <b>tiver</b> tempo."
+     }
+    ]
+   },
+   {
+    "secao": "Numerais",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Numerais: o que muda",
+      "ctx": "<b>Duzentas e duas</b> páginas · <b>mil e uma</b> noites · a <b>centésima décima segunda</b> posição · o <b>dobro</b> · um <b>terço</b>",
+      "regra": "<p>Os números concordam em gênero: <b>um/uma, dois/duas</b> e as centenas (<b>duzentos/duzentas</b>).</p><p>Ordinais: primeiro, segundo… décimo, vigésimo, centésimo, milésimo. Frações: meio/metade, um terço, um quarto, dois quintos, um décimo. Multiplicativos: dobro, triplo, quádruplo.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>doscientas personas</td><td>duzentas pessoas</td></tr><tr><td>un millón de</td><td>um milhão de</td></tr><tr><td>el doble</td><td>o dobro</td></tr><tr><td>la mitad</td><td>a metade</td></tr><tr><td>un tercio</td><td>um terço</td></tr></table>",
+      "es": "<i>Doble</i> → <b>dobro</b>; <i>mitad</i> → <b>metade</b>. Como no espanhol, <b>mil</b> não leva “um”.",
+      "atencao": "Ordinais concordam: a <b>primeira</b> vez, as <b>segundas</b> opções."
+     }
+    ]
+   },
+   {
+    "secao": "Regência verbal (3)",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Regência (3): português × espanhol",
+      "ctx": "Eles <b>se casaram com</b> pressa, mas não <b>se arrependeram de</b> nada.",
+      "regra": "<p>Cada verbo escolhe a sua preposição, que se junta ao artigo (de + o = <b>do</b>, em + a = <b>na</b>, a + a = <b>à</b>, por + o = <b>pelo</b>). Aprenda o verbo <b>com</b> a preposição.</p>",
+      "tabela": "<table class='conj'><tr><th>português</th><th>espanhol</th><th>exemplo</th></tr><tr><td>casar-se <b>com</b></td><td>casarse con</td><td>Ela se casou com um baiano.</td></tr><tr><td>arrepender-se <b>de</b></td><td>arrepentirse de</td><td>Arrependi-me de ter saído.</td></tr><tr><td>concentrar-se <b>em</b></td><td>concentrarse en</td><td>Concentre-se na prova.</td></tr><tr><td>começar <b>a</b> + inf. / <b>por</b></td><td>empezar a / por</td><td>Comecei a estudar.</td></tr><tr><td>combinar <b>com</b></td><td>quedar con / combinar</td><td>Combinei com ela às 8.</td></tr></table>",
+      "es": "Muito parecido. Atenção a <b>combinar com alguém</b> = <i>quedar con alguien</i>.",
+      "atencao": "<s>Casou-se a</s> → casou-se <b>com</b>."
+     }
+    ]
+   }
+  ]
+ },
+ "via1-unidade4": {
+  "inserir": [
+   {
+    "secao": "Perfeito composto",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Perfeito composto × pretérito perfeito",
+      "ctx": "Ultimamente vocês não <b>têm vindo</b> às aulas. — Ontem eu não <b>vim</b> porque estava doente.",
+      "regra": "<p><b>tenho feito</b>: ação repetida ou contínua do passado até agora (ultimamente, nos últimos tempos).</p><p><b>fiz</b>: ação pontual e terminada, mesmo que recente (hoje, agora há pouco).</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>He comido (hoy).</td><td>Comi.</td></tr><tr><td>He estado trabajando mucho.</td><td>Tenho trabalhado muito.</td></tr><tr><td>¿Has visto a Ana? (alguna vez)</td><td>Você já viu a Ana?</td></tr></table>",
+      "es": "Falso amigo de tempo verbal: <i>he hecho</i> quase nunca é <b>tenho feito</b>. Para experiência use <b>já</b> + perfeito: <i>¿Has estado en Brasil?</i> → <b>Você já esteve no Brasil?</b>",
+      "atencao": "<s>Hoje tenho almoçado tarde</s> → hoje <b>almocei</b> tarde."
+     }
+    ]
+   },
+   {
+    "secao": "Lamentar e criticar o passado",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Deveria ter, poderia ter",
+      "ctx": "Você <b>deveria ter</b> chutado para o gol! Eu <b>poderia ter</b> estudado mais.",
+      "regra": "<p><b>deveria / poderia + ter + particípio</b>: crítica ou lamento sobre algo que não aconteceu.</p><p>Também: <b>devia ter</b> (mais coloquial), <b>tinha que ter</b> + particípio.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>Deberías haber estudiado.</td><td>Você deveria ter estudado.</td></tr><tr><td>Podría haber llamado.</td><td>Poderia ter ligado.</td></tr><tr><td>Debí haberlo dicho.</td><td>Eu devia ter dito.</td></tr></table>",
+      "es": "<i>haber</i> → <b>ter</b>: <i>debería haber ido</i> → deveria <b>ter</b> ido.",
+      "atencao": "<s>Deveria haver ido</s> (calco) → deveria <b>ter</b> ido."
+     }
+    ]
+   },
+   {
+    "secao": "Ir e vir + gerúndio",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Vir vindo, ir indo",
+      "ctx": "— Como vai o trabalho? — <b>Vai indo</b>. A crise <b>vem piorando</b> desde o ano passado.",
+      "regra": "<p><b>ir</b> + gerúndio: ação progressiva, aos poucos (vai melhorando). <b>vir</b> + gerúndio: ação que vem do passado até agora (vem crescendo).</p><p><b>vai indo</b> = mais ou menos, sem grandes novidades.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>va mejorando</td><td>vai melhorando</td></tr><tr><td>viene creciendo</td><td>vem crescendo</td></tr><tr><td>ahí vamos</td><td>vai indo</td></tr></table>",
+      "es": "Funciona como em espanhol (<i>va mejorando, viene creciendo</i>).",
+      "atencao": "Gerúndio sem <b>i</b>: <s>comiendo</s> → <b>comendo</b>; <s>viniendo</s> → <b>vindo</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Regência verbal (4)",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Regência (4): português × espanhol",
+      "ctx": "Pode <b>contar comigo</b>: <b>confio em</b> você.",
+      "regra": "<p>Cada verbo escolhe a sua preposição, que se junta ao artigo (de + o = <b>do</b>, em + a = <b>na</b>, a + a = <b>à</b>, por + o = <b>pelo</b>). Aprenda o verbo <b>com</b> a preposição.</p>",
+      "tabela": "<table class='conj'><tr><th>português</th><th>espanhol</th><th>exemplo</th></tr><tr><td>confiar <b>em</b></td><td>confiar en</td><td>Confio em você.</td></tr><tr><td>contar <b>com</b></td><td>contar con</td><td>Conte comigo!</td></tr><tr><td>depender <b>de</b></td><td>depender de</td><td>Depende do tempo.</td></tr><tr><td>desconfiar <b>de</b></td><td>desconfiar de</td><td>Desconfio dele.</td></tr></table>",
+      "es": "Iguais ao espanhol! Basta lembrar as contrações: depende <b>do</b> tempo, confio <b>nela</b>.",
+      "atencao": "<s>Conte conmigo</s> → conte <b>comigo</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Pronomes indefinidos e acabar",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Algum, nenhum, certo e os sentidos de acabar",
+      "ctx": "Não vi filme <b>algum</b> (= nenhum). <b>Certas</b> pessoas não mudam. <b>Acabou por</b> aceitar e <b>acabou com</b> a discussão.",
+      "regra": "<p><b>algum</b> depois do nome, em frase negativa = <b>nenhum</b>: não tenho dúvida alguma.</p><p><b>certo</b> antes do nome = algum (certo dia); depois = correto (a resposta certa).</p><p><b>acabar de</b> (acabou de chegar), <b>acabar com</b> (terminar, destruir), <b>acabar por</b> / <b>acabar</b> + gerúndio (no fim: acabou aceitando), <b>acabar em</b> (terminar em: acabou em pizza).</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>acaba de llegar</td><td>acabou de chegar</td></tr><tr><td>terminó aceptando</td><td>acabou aceitando / por aceitar</td></tr><tr><td>no tengo duda alguna</td><td>não tenho dúvida alguma</td></tr></table>",
+      "es": "<i>Acabar de</i> no presente espanhol (<i>acaba de llegar</i>) → no Brasil usamos o <b>perfeito</b>: <b>acabou de chegar</b>.",
+      "atencao": "Expressão: <b>acabar em pizza</b> = terminar sem punição."
+     }
+    ]
+   }
+  ]
+ },
+ "via1-unidade5": {
+  "inserir": [
+   {
+    "secao": "Vir e derivados",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Vir e seus derivados",
+      "ctx": "Convém que você <b>intervenha</b>. Se o problema <b>sobrevier</b>, avise. O dinheiro <b>provém</b> do turismo.",
+      "regra": "<p><b>convir, intervir, provir, sobrevir, advir</b> se conjugam como <b>vir</b>: intervenho, intervém, intervim, interveio, interviesse, intervier.</p><p>Lembre: o derivado de <b>ver</b> (prever, rever) segue <b>ver</b>; o de <b>vir</b> segue <b>vir</b>.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>vir</th><th>intervir</th></tr><tr><td>presente (eu)</td><td>venho</td><td>intervenho</td></tr><tr><td>perfeito (ele)</td><td>veio</td><td>interveio</td></tr><tr><td>imperf. subj.</td><td>viesse</td><td>interviesse</td></tr><tr><td>futuro subj.</td><td>vier</td><td>intervier</td></tr></table>",
+      "es": "<i>intervenir, convenir</i> → <b>intervir, convir</b> (sem o -enir). <i>intervino</i> → <b>interveio</b>.",
+      "atencao": "<s>Ele interviu</s> → ele <b>interveio</b> (como veio)."
+     }
+    ]
+   },
+   {
+    "secao": "Pôr: expressões e derivados",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Pôr e seus derivados",
+      "ctx": "<b>Proponho</b> que coloquemos as cartas na mesa. Ninguém <b>impôs</b> nada; <b>suponho</b> que todos concordem.",
+      "regra": "<p><b>propor, impor, supor, compor, dispor, expor, repor, opor</b> se conjugam como <b>pôr</b>: ponho → proponho; pôs → propôs; pusesse → propusesse; puser → propuser.</p><p>Expressões: pôr as barbas de molho (precaver-se), pôr as cartas na mesa (falar com franqueza), pôr os pingos nos is (esclarecer).</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>propongo</td><td>proponho</td></tr><tr><td>propuso</td><td>propôs</td></tr><tr><td>supongo</td><td>suponho</td></tr><tr><td>poner los puntos sobre las íes</td><td>pôr os pingos nos is</td></tr></table>",
+      "es": "<i>propongo, propuso</i> → <b>proponho, propôs</b>: mesmo padrão de <i>poner → pôr</i>.",
+      "atencao": "Os derivados não levam acento no infinitivo: propor, supor (só <b>pôr</b> tem)."
+     }
+    ]
+   },
+   {
+    "secao": "Haver e fazer impessoais",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Haver e fazer: sempre no singular",
+      "ctx": "<b>Havia</b> muitas vagas. <b>Houve</b> problemas. <b>Faz</b> dois anos que moro aqui.",
+      "regra": "<p><b>haver</b> = existir e <b>fazer</b> = tempo decorrido ou clima são <b>impessoais</b>: ficam no singular, mesmo com plural depois (havia muitas pessoas; faz dez dias).</p><p>Com locução, o auxiliar também fica no singular: <b>vai haver</b> eleições; <b>deve fazer</b> três anos.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>había muchas personas</td><td>havia muitas pessoas</td></tr><tr><td>hubo problemas</td><td>houve problemas</td></tr><tr><td>hace dos años</td><td>faz / há dois anos</td></tr><tr><td>va a haber</td><td>vai haver</td></tr></table>",
+      "es": "Igual ao espanhol (<i>había, hubo, hace</i>), e com o mesmo erro comum: pluralizar.",
+      "atencao": "<s>Haviam</s> muitas pessoas → <b>havia</b>; <s>fazem</s> dois anos → <b>faz</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Regência verbal (5)",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Regência (5): português × espanhol",
+      "ctx": "Ele <b>desistiu do</b> curso, mas ainda <b>se interessa por</b> história.",
+      "regra": "<p>Cada verbo escolhe a sua preposição, que se junta ao artigo (de + o = <b>do</b>, em + a = <b>na</b>, a + a = <b>à</b>, por + o = <b>pelo</b>). Aprenda o verbo <b>com</b> a preposição.</p>",
+      "tabela": "<table class='conj'><tr><th>português</th><th>espanhol</th><th>exemplo</th></tr><tr><td>desistir <b>de</b></td><td>desistir de</td><td>Desisti da viagem.</td></tr><tr><td>insistir <b>em</b></td><td>insistir en</td><td>Ela insiste em pagar.</td></tr><tr><td>interessar-se <b>por</b></td><td>interesarse por</td><td>Interesso-me por arte.</td></tr><tr><td>fugir <b>de</b></td><td>huir de</td><td>Fugiu do trânsito.</td></tr></table>",
+      "es": "Iguais ao espanhol. Atenção às formas: <i>huir</i> → <b>fugir</b> (fujo, foge).",
+      "atencao": "<s>Insistir a</s> → insistir <b>em</b>."
+     }
+    ]
+   }
+  ]
+ },
+ "via1-unidade6": {
+  "inserir": [
+   {
+    "secao": "Situar no tempo",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Há, a, à, daqui a",
+      "ctx": "Cheguei <b>há</b> duas horas. A festa começa <b>daqui a</b> três dias. Moro <b>a</b> dez minutos do centro. Saio <b>às</b> seis.",
+      "regra": "<p><b>há</b> (verbo haver) = tempo passado: há dois anos.</p><p><b>daqui a</b> / <b>a</b> = futuro ou distância: daqui a uma semana; fica a 5 km.</p><p><b>à / às</b> = horas (crase): à uma, às duas.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>hace dos años</td><td>há dos anos</td></tr><tr><td>dentro de una semana</td><td>daqui a uma semana</td></tr><tr><td>a diez minutos</td><td>a dez minutos</td></tr><tr><td>a las seis</td><td>às seis</td></tr></table>",
+      "es": "<i>Hace</i> (passado) → <b>há</b>; <i>dentro de</i> (futuro) → <b>daqui a</b>.",
+      "atencao": "<s>Daqui há dois dias</s> → daqui <b>a</b> dois dias (futuro não leva h)."
+     }
+    ]
+   },
+   {
+    "secao": "Pronúncia: r e rr",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "R e RR: o som que muda o sentido",
+      "ctx": "caro × carro · coro × corro · era × erra · muro × murro",
+      "regra": "<p><b>r</b> entre vogais = som suave, como no espanhol <i>pero</i>.</p><p><b>rr</b>, <b>r</b> no início da palavra e depois de <b>n, l, s</b> = som forte, que no Brasil sai pela garganta, parecido com o <i>j</i> espanhol (<b>rato</b> ≈ “jato”, <b>carro</b> ≈ “cajo”).</p><p>No fim da sílaba varia por região: porta, mar (no interior de SP, o r caipira).</p>",
+      "tabela": "<table class='conj'><tr><th>palavra</th><th>som do r</th></tr><tr><td>caro</td><td>suave (como “pero”)</td></tr><tr><td>carro</td><td>forte (garganta, ≈ j)</td></tr><tr><td>Rio</td><td>forte</td></tr><tr><td>honra</td><td>forte</td></tr></table>",
+      "es": "O <i>rr</i> vibrante do espanhol não é o padrão no Brasil: <b>carro</b> soa mais perto de “cajo” do que de <i>carro</i>.",
+      "atencao": "<b>Rio de Janeiro</b>: os dois R fortes, ≈ “Hio de Janeiro”."
+     }
+    ]
+   },
+   {
+    "secao": "Progredir e derivados",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Progredir, prevenir, agredir",
+      "ctx": "Eu <b>progrido</b> a cada semana. Ele <b>agride</b> com palavras. É bom que <b>previnamos</b> os problemas.",
+      "regra": "<p>Verbos com <b>e</b> no radical que viram <b>i</b> nas formas tônicas do presente (eu, você, eles) e em todo o presente do subjuntivo: progredir, agredir, prevenir, transgredir, regredir.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>progredir</th><th>prevenir</th></tr><tr><td>eu</td><td>progrido</td><td>previno</td></tr><tr><td>você / ele</td><td>progride</td><td>previne</td></tr><tr><td>nós</td><td>progredimos</td><td>prevenimos</td></tr><tr><td>eles</td><td>progridem</td><td>previnem</td></tr><tr><td>que eu</td><td>progrida</td><td>previna</td></tr></table>",
+      "es": "<i>progreso → progrido</i>; <i>prevengo → previno</i> (o espanhol usa -go; o português muda a vogal).",
+      "atencao": "<s>Eu progredo</s> → eu <b>progrido</b>; <s>que eles prevenham</s> → que eles <b>previnam</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Regência verbal (6) e biografias",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Regência (6): português × espanhol",
+      "ctx": "Ele <b>se parece com</b> o avô e também <b>lutou pelos</b> direitos dos trabalhadores.",
+      "regra": "<p>Cada verbo escolhe a sua preposição, que se junta ao artigo (de + o = <b>do</b>, em + a = <b>na</b>, a + a = <b>à</b>, por + o = <b>pelo</b>). Aprenda o verbo <b>com</b> a preposição.</p>",
+      "tabela": "<table class='conj'><tr><th>português</th><th>espanhol</th><th>exemplo</th></tr><tr><td>parecer-se <b>com</b></td><td>parecerse a</td><td>Ela se parece com a mãe.</td></tr><tr><td>lutar <b>por</b> / <b>contra</b></td><td>luchar por / contra</td><td>Lutou pela liberdade.</td></tr><tr><td>prevenir <b>de</b> / <b>contra</b></td><td>prevenir de / contra</td><td>Preveniu-o do perigo.</td></tr><tr><td>nascer <b>em</b></td><td>nacer en</td><td>Nasceu em 1902.</td></tr></table>",
+      "es": "A diferença importante: <i>parecerse <b>a</b></i> → parecer-se <b>com</b>.",
+      "atencao": "<s>Parece-se a seu pai</s> → parece-se <b>com</b> o pai."
+     }
+    ]
+   }
+  ]
+ },
+ "via1-unidade7": {
+  "inserir": [
+   {
+    "secao": "Falsos amigos",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Falsos amigos (1)",
+      "ctx": "Ele é muito <b>esperto</b>: resolveu tudo sozinho. A rua é <b>larga</b>, mas o caminho é <b>comprido</b>.",
+      "regra": "<p>Palavras parecidas com sentidos diferentes confundem até alunos avançados.</p>",
+      "tabela": "<table class='conj'><tr><th>português</th><th>quer dizer</th><th>em espanhol se diz</th></tr><tr><td>esperto</td><td>inteligente, sagaz</td><td>listo</td></tr><tr><td>largo</td><td>de grande largura</td><td>ancho</td></tr><tr><td>comprido</td><td>longo</td><td>largo</td></tr><tr><td>exquisito → esquisito</td><td>estranho</td><td>raro</td></tr><tr><td>polvo</td><td>pulpo (animal)</td><td>pulpo</td></tr><tr><td>borracha</td><td>goma de borrar</td><td>goma</td></tr></table>",
+      "es": "<i>Largo</i> em espanhol (longo) → <b>comprido</b>; <b>largo</b> em português é <i>ancho</i>.",
+      "atencao": "<i>Expert</i> (especialista) existe em português, mas <b>esperto</b> não é <i>experto</i>."
+     }
+    ]
+   },
+   {
+    "secao": "Plural em -ão e -al",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Plural de -ão e -al",
+      "ctx": "Os <b>balões</b>, os <b>alemães</b>, as <b>bênçãos</b> e os <b>túneis</b> da festa.",
+      "regra": "<p><b>-ão</b>: a maioria vira <b>-ões</b> (balão → balões); algumas <b>-ães</b> (alemão, pão, capitão, cão); poucas <b>-ãos</b> (mão, irmão, cidadão, bênção, órgão). Algumas aceitam duas formas: verões/verãos, anciãos/anciões.</p><p><b>-al, -el, -ol, -ul</b> → <b>-ais, -éis, -óis, -uis</b>; <b>-il</b> tônico → <b>-is</b> (funil → funis), átono → <b>-eis</b> (túnel → túneis, fácil → fáceis).</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>canciones</td><td>canções</td></tr><tr><td>alemanes</td><td>alemães</td></tr><tr><td>hermanos</td><td>irmãos</td></tr><tr><td>túneles</td><td>túneis</td></tr><tr><td>animales</td><td>animais</td></tr></table>",
+      "es": "Pista: se o espanhol termina em <i>-ones</i>, o português costuma ter <b>-ões</b>; <i>-anes</i> → <b>-ães</b>; <i>-anos</i> → <b>-ãos</b>.",
+      "atencao": "<s>Cidadões</s> → <b>cidadãos</b> (cf. <i>ciudadanos</i>)."
+     }
+    ]
+   },
+   {
+    "secao": "Dizer, pedir e derivados",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Derivados de dizer e de pedir",
+      "ctx": "Não me <b>contradiga</b>! Ninguém <b>predisse</b> a crise. Ele <b>impediu</b> a entrada e <b>se despediu</b>.",
+      "regra": "<p><b>contradizer, predizer, desdizer, bendizer, maldizer</b> se conjugam como <b>dizer</b>: contradigo, contradisse, contradissesse, contradisser.</p><p><b>impedir, despedir, expedir</b> se conjugam como <b>pedir</b>: impeço, impede; que eu impeça.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>dizer</th><th>contradizer</th><th>pedir</th><th>impedir</th></tr><tr><td>eu (pres.)</td><td>digo</td><td>contradigo</td><td>peço</td><td>impeço</td></tr><tr><td>ele (perf.)</td><td>disse</td><td>contradisse</td><td>pediu</td><td>impediu</td></tr><tr><td>que eu</td><td>diga</td><td>contradiga</td><td>peça</td><td>impeça</td></tr></table>",
+      "es": "<i>contradigo, contradijo</i> → <b>contradigo, contradisse</b>; <i>impido</i> → <b>impeço</b>.",
+      "atencao": "<s>Eu impido</s> → eu <b>impeço</b>; <s>despido-me</s> → <b>despeço-me</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Verbos pronominais",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Verbos pronominais e se, si, consigo",
+      "ctx": "Ele <b>se debateu</b> na água (= agitou-se). Eles <b>debateram</b> o tema. Ela só pensa em <b>si</b> e leva tudo <b>consigo</b>.",
+      "regra": "<p>Alguns verbos mudam de sentido ou de regência com o pronome: debater (discutir) × debater-se (agitar-se); admirar (alguém) × admirar-se <b>de</b> (espantar-se); esquecer (algo) × esquecer-se <b>de</b> algo; lembrar × lembrar-se <b>de</b>.</p><p><b>si</b> e <b>consigo</b> são reflexivos (referem-se ao sujeito): Ele fala de si. Ela levou o livro consigo.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>acordarse de</td><td>lembrar-se de</td></tr><tr><td>olvidarse de</td><td>esquecer-se de</td></tr><tr><td>consigo (mismo)</td><td>consigo</td></tr><tr><td>sí mismo</td><td>si mesmo</td></tr></table>",
+      "es": "Igual ao espanhol em <b>si / consigo</b>. Mas no Brasil <b>consigo</b> = com a própria pessoa (não “com você”).",
+      "atencao": "<s>Quero falar consigo</s> (=com você, uso de Portugal) → no Brasil: <b>quero falar com você</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Regência verbal (7)",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Regência (7): português × espanhol",
+      "ctx": "Eu <b>preciso de</b> férias: só <b>penso na</b> praia e <b>me queixo do</b> trabalho.",
+      "regra": "<p>Cada verbo escolhe a sua preposição, que se junta ao artigo (de + o = <b>do</b>, em + a = <b>na</b>, a + a = <b>à</b>, por + o = <b>pelo</b>). Aprenda o verbo <b>com</b> a preposição.</p>",
+      "tabela": "<table class='conj'><tr><th>português</th><th>espanhol</th><th>exemplo</th></tr><tr><td>pensar <b>em</b></td><td>pensar en</td><td>Penso em você.</td></tr><tr><td>precisar <b>de</b> + nome</td><td>necesitar (sin prep.)</td><td>Preciso de ajuda.</td></tr><tr><td>queixar-se <b>de</b></td><td>quejarse de</td><td>Queixou-se do barulho.</td></tr><tr><td>referir-se <b>a</b></td><td>referirse a</td><td>Refiro-me ao texto.</td></tr><tr><td>pedir <b>para</b> / <b>que</b></td><td>pedir que</td><td>Pediu que eu ficasse.</td></tr></table>",
+      "es": "A grande diferença: <i>necesitar ayuda</i> → precisar <b>de</b> ajuda (mas precisar + verbo, sem de: preciso sair).",
+      "atencao": "<s>Preciso um médico</s> → preciso <b>de</b> um médico."
+     }
+    ]
+   }
+  ]
+ },
+ "via1-unidade8": {
+  "inserir": [
+   {
+    "secao": "Falsos amigos",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Falsos amigos (2)",
+      "ctx": "Vou <b>fazer</b> um curso de inglês. Ele <b>tentou</b> abrir a porta. Precisamos <b>tratar</b> desse assunto.",
+      "regra": "<p>Mais pares que enganam o falante de espanhol.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th><th>atenção</th></tr><tr><td>llevar un curso</td><td>fazer um curso</td><td>levar = carregar</td></tr><tr><td>intentar</td><td>tentar</td><td>tentar (esp.) = seduzir</td></tr><tr><td>tratar de (intentar)</td><td>tentar</td><td>tratar = cuidar, falar de</td></tr><tr><td>laboral</td><td>trabalhista / profissional</td><td>laboral é raro</td></tr><tr><td>oficina (trabajo)</td><td>escritório</td><td>oficina = garage</td></tr></table>",
+      "es": "<i>Trato de llegar temprano</i> → <b>tento chegar cedo</b> (não “trato de”).",
+      "atencao": "<s>Levo um curso</s> → <b>faço</b> um curso."
+     }
+    ]
+   },
+   {
+    "secao": "Pronúncia: j, g, v, b",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "J, G, V e B",
+      "ctx": "janela · gelo · chá · vala × bala · vela × bela",
+      "regra": "<p><b>j</b> e <b>g</b> (antes de e, i) soam como o <i>y</i> argentino (“sh” sonoro): janela, gente, girafa — nunca como o <i>j</i> espanhol.</p><p><b>ch</b> soa “sh” surdo: chá, chuva.</p><p><b>v</b> (dentes no lábio) é diferente de <b>b</b> (lábios juntos): vala ≠ bala, vela ≠ bela.</p>",
+      "tabela": "<table class='conj'><tr><th>letra</th><th>som em português</th><th>referência</th></tr><tr><td>j / ge, gi</td><td>[ʒ] sonoro</td><td>como “ll/y” rioplatense</td></tr><tr><td>ch</td><td>[ʃ] surdo</td><td>como “sh”</td></tr><tr><td>v</td><td>lábio + dentes</td><td>como o v do inglês</td></tr><tr><td>b</td><td>dois lábios</td><td>como o b espanhol</td></tr></table>",
+      "es": "O <i>j</i> espanhol (garganta) não existe em português; o som mais parecido é o <b>rr</b> brasileiro (rato).",
+      "atencao": "<b>Janeiro</b> ≠ “Ranero”. Treine: “gente”, “janela”, “hoje”."
+     }
+    ]
+   },
+   {
+    "secao": "Aumentativo e diminutivo",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Aumentativo e diminutivo: tamanho e atitude",
+      "ctx": "Que <b>casarão</b>! Um <b>gatinho</b> lindo. Que <b>gentinha</b>… (desprezo) · Que <b>golaço</b>!",
+      "regra": "<p>Diminutivo: <b>-inho, -zinho</b> (comum), <b>-ejo</b> (lugarejo), <b>-ela</b> (ruela), <b>-ito</b> (cabrito). Aumentativo: <b>-ão</b> (casarão), <b>-aço</b> (golaço), <b>-orra</b> (cabeçorra), <b>-arra</b> (bocarra).</p><p>Além do tamanho, mostram <b>afeto</b> (amorzinho), <b>desprezo</b> (gentinha, livreco) ou <b>ironia</b> (que jeitinho…).</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>cafecito</td><td>cafezinho</td></tr><tr><td>casona</td><td>casarão</td></tr><tr><td>golazo</td><td>golaço</td></tr><tr><td>callejuela</td><td>ruela</td></tr></table>",
+      "es": "<i>-ito → -inho</i>; <i>-ón/-ona → -ão/-ona</i>; <i>-azo → -aço</i>.",
+      "atencao": "Cuidado: <b>-ão</b> nem sempre aumenta: <b>portão</b> (porta grande) mas <b>cartão</b> (tarjeta) e <b>pião</b> não são aumentativos."
+     }
+    ]
+   },
+   {
+    "secao": "Pronomes com preposição",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Para mim, comigo, conosco",
+      "ctx": "Isso é <b>para mim</b>? — É, e é <b>para eu</b> usar amanhã. Venha <b>conosco</b>!",
+      "regra": "<p>Depois de preposição: <b>mim, ti, si</b> (para mim, de ti, entre si). Com <b>com</b>: <b>comigo, contigo, consigo, conosco, convosco</b>. Para as outras pessoas, a forma é igual ao pronome reto: para ele, com você, com eles.</p><p>Se o pronome é sujeito de um infinitivo: <b>para eu fazer</b>.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>para mí</td><td>para mim</td></tr><tr><td>conmigo / contigo</td><td>comigo / contigo</td></tr><tr><td>con nosotros</td><td>conosco</td></tr><tr><td>para que yo haga</td><td>para eu fazer</td></tr></table>",
+      "es": "<i>con nosotros</i> → <b>conosco</b> (numa palavra só).",
+      "atencao": "<s>Com nós</s> → <b>conosco</b> (exceto “com nós dois/todos”)."
+     }
+    ]
+   },
+   {
+    "secao": "Regência verbal (8)",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Regência (8): português × espanhol",
+      "ctx": "Ontem <b>sonhei com</b> o mar e <b>liguei para</b> minha mãe; ela <b>riu do</b> meu sonho.",
+      "regra": "<p>Cada verbo escolhe a sua preposição, que se junta ao artigo (de + o = <b>do</b>, em + a = <b>na</b>, a + a = <b>à</b>, por + o = <b>pelo</b>). Aprenda o verbo <b>com</b> a preposição.</p>",
+      "tabela": "<table class='conj'><tr><th>português</th><th>espanhol</th><th>exemplo</th></tr><tr><td>sonhar <b>com</b></td><td>soñar con</td><td>Sonhei com você.</td></tr><tr><td>zangar-se <b>com</b></td><td>enojarse con</td><td>Zangou-se com o filho.</td></tr><tr><td>resistir <b>a</b></td><td>resistir (sin prep.) / a</td><td>Não resisti ao doce.</td></tr><tr><td>tocar <b>em</b></td><td>tocar (sin prep.)</td><td>Não toque na obra.</td></tr><tr><td>telefonar <b>para</b></td><td>llamar a</td><td>Telefonei para ela.</td></tr><tr><td>rir <b>de</b></td><td>reírse de</td><td>Riram da piada.</td></tr></table>",
+      "es": "Diferenças: <i>tocar algo</i> → tocar <b>em</b> algo; <i>llamar a alguien</i> → telefonar / ligar <b>para</b> alguém.",
+      "atencao": "<s>Liguei a ela</s> → liguei <b>para</b> ela."
+     }
+    ]
+   }
+  ]
+ },
+ "via1-unidade9": {
+  "inserir": [
+   {
+    "secao": "Meio, meia, metade",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Meio, meia, metade",
+      "ctx": "Comi <b>meia</b> pizza; ela estava <b>meio</b> fria. Já fiz <b>metade</b> do trabalho. São duas e <b>meia</b>.",
+      "regra": "<p><b>meio</b> advérbio (= um pouco), antes de adjetivo, <b>não varia</b>: ela está meio cansada.</p><p><b>meio / meia</b> numeral, antes de nome, <b>concorda</b>: meio quilo, meia hora, meia dúzia, duas e meia.</p><p><b>metade</b> é substantivo: a metade do bolo.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>medio cansada</td><td>meio cansada</td></tr><tr><td>media hora</td><td>meia hora</td></tr><tr><td>la mitad</td><td>a metade</td></tr><tr><td>las dos y media</td><td>duas e meia</td></tr></table>",
+      "es": "Igual ao espanhol na regra (<i>medio</i> advérbio não varia).",
+      "atencao": "<s>Ela está meia cansada</s> → ela está <b>meio</b> cansada."
+     }
+    ]
+   },
+   {
+    "secao": "Palavras curinga",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Tornar, já, mesmo",
+      "ctx": "Ele <b>tornou-se</b> médico e <b>tornou a</b> estudar. <b>Já</b> volto! Foi ele <b>mesmo</b> quem disse.",
+      "regra": "<p><b>tornar-se</b> = virar, transformar-se (tornou-se famoso). <b>tornar a</b> + inf. = fazer de novo (tornou a ligar).</p><p><b>já</b>: agora (já vou), antes (já fui lá), logo (já já).</p><p><b>mesmo</b>: próprio (ele mesmo), de verdade (é mesmo?), até (mesmo assim), igual (o mesmo livro).</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>se volvió famoso</td><td>tornou-se / ficou famoso</td></tr><tr><td>volvió a llamar</td><td>tornou a ligar / ligou de novo</td></tr><tr><td>ya vuelvo</td><td>já volto</td></tr><tr><td>¿de veras?</td><td>é mesmo?</td></tr></table>",
+      "es": "<i>volverse</i> → <b>tornar-se</b>; <i>volver a</i> + inf. → <b>tornar a</b> / <b>voltar a</b> + inf.",
+      "atencao": "<b>Já já</b> = daqui a pouquinho (bem brasileiro)."
+     }
+    ]
+   },
+   {
+    "secao": "Regência nominal (1)",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Regência (nominal 1): português × espanhol",
+      "ctx": "Sou <b>grato a</b> todos <b>pelo</b> apoio e estou <b>ansioso pela</b> próxima viagem.",
+      "regra": "<p>Cada verbo escolhe a sua preposição, que se junta ao artigo (de + o = <b>do</b>, em + a = <b>na</b>, a + a = <b>à</b>, por + o = <b>pelo</b>). Aprenda o verbo <b>com</b> a preposição.</p>",
+      "tabela": "<table class='conj'><tr><th>português</th><th>espanhol</th><th>exemplo</th></tr><tr><td>amor <b>a</b> / <b>por</b></td><td>amor a / por</td><td>amor à natureza</td></tr><tr><td>capaz <b>de</b></td><td>capaz de</td><td>capaz de tudo</td></tr><tr><td>ansioso <b>por</b></td><td>ansioso por</td><td>ansioso pelas férias</td></tr><tr><td>grato <b>a</b> alguém <b>por</b> algo</td><td>agradecido a … por</td><td>grato a você pela ajuda</td></tr></table>",
+      "es": "Nomes e adjetivos também pedem preposição, quase sempre a mesma do espanhol.",
+      "atencao": "<s>Grato com você</s> → grato <b>a</b> você."
+     }
+    ]
+   }
+  ]
+ },
+ "via1-unidade10": {
+  "inserir": [
+   {
+    "secao": "Conjunções coordenativas",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Conjunções coordenativas",
+      "ctx": "Choveu, <b>mas</b> fomos às Cataratas. <b>Ou</b> pegamos o barco, <b>ou</b> vamos a pé. Estava frio; <b>portanto</b>, levamos casaco.",
+      "regra": "<p><b>Aditivas</b>: e, nem, não só… mas também. <b>Adversativas</b>: mas, porém, contudo, todavia, no entanto. <b>Alternativas</b>: ou… ou, ora… ora, quer… quer. <b>Conclusivas</b>: logo, portanto, por isso, pois (depois do verbo). <b>Explicativas</b>: porque, pois (antes do verbo), que.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>pero / sin embargo</td><td>mas / porém, no entanto</td></tr><tr><td>ni… ni</td><td>nem… nem</td></tr><tr><td>por lo tanto</td><td>portanto</td></tr><tr><td>pues (conclusivo)</td><td>pois / logo</td></tr></table>",
+      "es": "<i>Todavía</i> ≠ <b>todavia</b>! Em português <b>todavia</b> = porém (adversativa); <i>todavía</i> = <b>ainda</b>.",
+      "atencao": "<s>Mais</s> (advérbio de quantidade) × <b>mas</b> (conjunção = pero)."
+     }
+    ]
+   },
+   {
+    "secao": "Causa, concessão e futuro",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Como, embora, logo que",
+      "ctx": "<b>Como</b> estava chovendo, ficamos no hotel. <b>Embora</b> estivesse cansado, fui. <b>Logo que</b> chegarmos, ligo.",
+      "regra": "<p><b>como</b> (causa) vem no início da frase + indicativo.</p><p><b>embora, ainda que, mesmo que</b> (concessão) + subjuntivo.</p><p><b>logo que, depois que, assim que</b> + futuro do subjuntivo (futuro) ou indicativo (fato).</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>como llovía</td><td>como chovia</td></tr><tr><td>aunque estuviera</td><td>embora estivesse</td></tr><tr><td>en cuanto lleguemos</td><td>logo que chegarmos</td></tr></table>",
+      "es": "<i>aunque</i> com indicativo (fato) → em português use <b>apesar de</b> / <b>mesmo</b>: <i>aunque llueve, salgo</i> → <b>embora chova</b>, saio (embora sempre com subjuntivo).",
+      "atencao": "<s>Embora está</s> → embora <b>esteja</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Regência nominal (2)",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Regência (nominal 2): português × espanhol",
+      "ctx": "Tenho <b>medo de</b> avião, mas tenho <b>orgulho de</b> ter ido a Foz do Iguaçu.",
+      "regra": "<p>Cada verbo escolhe a sua preposição, que se junta ao artigo (de + o = <b>do</b>, em + a = <b>na</b>, a + a = <b>à</b>, por + o = <b>pelo</b>). Aprenda o verbo <b>com</b> a preposição.</p>",
+      "tabela": "<table class='conj'><tr><th>português</th><th>espanhol</th><th>exemplo</th></tr><tr><td>medo <b>de</b></td><td>miedo a / de</td><td>medo de altura</td></tr><tr><td>orgulho <b>de</b></td><td>orgullo de</td><td>orgulho da filha</td></tr><tr><td>prejudicial <b>a</b></td><td>perjudicial para</td><td>prejudicial à saúde</td></tr><tr><td>preferência <b>por</b></td><td>preferencia por</td><td>preferência por praia</td></tr></table>",
+      "es": "<i>Miedo a las alturas</i> → medo <b>de</b> altura; <i>perjudicial para</i> → prejudicial <b>a</b> (à saúde).",
+      "atencao": "<s>Medo a</s> → medo <b>de</b>."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -736,6 +736,23 @@ const R = { cover: R_cover, img: R_img, html: R_html, mc: R_mc, photoquiz: R_pho
 Object.assign(R, window.TIPOS_EXTRA || {}); // tipos de um jogo específico (ex.: jogos-letras/letras.js)
 
 /* ---------- construção (preguiçosa) e navegação ---------- */
+const LSHORT = () => typeof LESSON !== "undefined" ? LESSON.short : (document.querySelector("#topbar .ttl, .brand, title") || {}).textContent || "";
+/* ============ CONTEÚDO EXTRA das aulas feitas à mão (../conteudo-extra.js, gerado por ferramentas/conteudo/maos.py) ============ */
+(function () {
+  const p = location.pathname.split("/").filter(Boolean); if (p.length && /\.html?$/.test(p[p.length - 1])) p.pop();
+  const X = (window.CONTEUDO_EXTRA || {})[p[p.length - 1] || ""]; if (!X) return;
+  const fimSec = k => { for (let i = k + 1; i < S.length; i++) if (["cover", "hangman", "credits"].includes(S[i].type)) return i; return S.length; };
+  const fecho = () => { let k = S.findIndex(x => /o que j[aá] consigo|passaporte de sa[ií]da|o que eu revisei|o que vou levar|jogo da forca da unidade|uma decis[aã]o, uma frase/i.test((x.title || "") + " " + (x.menu || "") + " " + (x.subj || ""))); if (k < 0) k = S.findIndex(x => x.type === "credits"); return k < 0 ? S.length : k; };
+  const tem = t => S.some(x => x.title && x.title === t);
+  (X.inserir || []).forEach(ins => {
+    const k = S.findIndex(x => x.type === "cover" && x.subj === ins.secao); if (k < 0) return;
+    const novos = ins.slides.filter(x => !tem(x.title)); if (!novos.length) return;
+    const pos = ins.onde === "fim" ? fimSec(k) : (S[k + 1] && S[k + 1].type === "html" ? k + 2 : k + 1);
+    S.splice(pos, 0, ...novos);
+  });
+  (X.novas || []).forEach(b => { const k = b.antes_de === "fim" ? fecho() : S.findIndex(x => x.type === "cover" && x.subj === b.antes_de); S.splice(k < 0 ? fecho() : k, 0, ...b.slides); });
+  (X.trocar_img || []).forEach(t => S.forEach((x, i) => { if (t.slide === x.title || t.slide === x.menu) S[i] = JSON.parse(JSON.stringify(x).split("img/" + t.de + ".jpg").join("img/" + t.para + ".jpg")); }));
+})();
 /* ============ LIVRO-BASE: em que página do livro está cada parte (../livros-refs.js) ============ */
 const AULA = (() => { const p = location.pathname.split("/").filter(Boolean); if (p.length && /\.html?$/.test(p[p.length - 1])) p.pop(); return p[p.length - 1] || ""; })();
 const LIVRO = (window.LIVRO_REFS || {})[AULA] || null;
@@ -754,7 +771,7 @@ function livroCapa(s) {
 }
 const livroPill = s => { const r = livroRef(s); return r ? ` <span class="livro-pill" title="${LIVRO.livro} · ${r.n} “${r.t}”">📘 ${r.n} · ${livroPg(r)}</span>` : ""; };
 function R_livro(s, el) {
-  el.appendChild(h("div", "kicker", `<span>Intercultura · Português do Brasil</span><span>${LESSON.short} · Para estudar em casa</span>`));
+  el.appendChild(h("div", "kicker", `<span>Intercultura · Português do Brasil</span><span>${LSHORT()} · Para estudar em casa</span>`));
   el.appendChild(h("h1", null, s.title));
   el.appendChild(h("p", "lead", `Tudo o que vimos nesta aula está no livro <b>${LIVRO.livro}</b>. Releia a explicação e faça os exercícios das páginas indicadas.`));
   const linhas = S.filter(x => x.type === "cover" && !x.main).map(c => { const r = LIVRO.capas[c.subj]; return `<tr><td><b>${c.subj}</b></td>${r ? `<td>${r.n}</td><td>${livroPg(r)}</td><td>${livroEx(r) || "—"}</td>` : `<td colspan="3" class="extra">➕ Conteúdo extra da aula (não está no livro)</td>`}</tr>`; }).join("");
@@ -787,7 +804,7 @@ function fitImgs(root) {
 new MutationObserver(ms => ms.forEach(m => m.addedNodes.forEach(n => { if (n.nodeType === 1) fitImgs(n.matches && n.matches("img") ? n.parentNode || n : n); }))).observe(document.getElementById("stage"), { childList: true, subtree: true });
 /* slide de explicação: contexto → regra → espanhol × português → atenção */
 function R_explica(s, el) {
-  el.appendChild(h("div", "kicker", `<span>Intercultura · Português do Brasil</span><span>${LESSON.short} · Explicação${livroPill(s)}</span>`));
+  el.appendChild(h("div", "kicker", `<span>Intercultura · Português do Brasil</span><span>${LSHORT()} · Explicação${livroPill(s)}</span>`));
   el.appendChild(h("h1", null, s.title));
   if (s.lead) el.appendChild(h("p", "lead", s.lead));
   const cols = h("div", "cols ex-cols");
