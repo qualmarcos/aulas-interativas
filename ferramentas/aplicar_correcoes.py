@@ -2,6 +2,7 @@
 Usado por gerar_aulas.py e também sozinho, sobre os content.js já gerados:
     python3 ferramentas/aplicar_correcoes.py"""
 import html
+import re
 import json
 from pathlib import Path
 
@@ -50,7 +51,9 @@ def corrigir(pasta, S, titulo):
         primeira = next((x for x in bloco["slides"] if x.get("type") == "cover"), None)
         if primeira and any(x.get("type") == "cover" and x.get("subj") == primeira["subj"] for x in S): continue
         k = next((i for i, x in enumerate(S) if x.get("type") == "cover" and x.get("subj") == bloco["antes_de"]), None)
-        if k is None: k = next((i for i, x in enumerate(S) if x.get("type") in ("hangman", "credits")), len(S))
+        if k is None:  # "fim": antes do fechamento da aula (O que já consigo fazer? / passaporte), senão antes da forca/créditos
+            k = next((i for i, x in enumerate(S) if re.search(r"(?i)o que j[aá] consigo|passaporte de sa[ií]da|o que eu revisei", (x.get("title") or "") + (x.get("menu") or ""))), None)
+            if k is None: k = next((i for i, x in enumerate(S) if x.get("type") in ("hangman", "credits")), len(S))
         S[k:k] = [dict(x) for x in bloco["slides"]]
     # inserir slides numa seção existente: "inicio" = depois da 1ª explicação (html) da seção; "fim" = antes da próxima capa
     for ins in c.get("inserir", []):

@@ -94,5 +94,35 @@ window.CREDITS={
   "author": "Mikhail Nilov",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/office-team-sitting-at-the-table-7988240/"
+ },
+ "turistas-fotos": {
+  "title": "Photo Shoot",
+  "author": "Waterford_Man",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/47121377@N00/38573821155"
+ },
+ "praia-camburi": {
+  "title": "File:Praia de Camburi - Vitória-ES - panoramio (1).jpg",
+  "author": "Vilamir Azevedo",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Praia_de_Camburi_-_Vit%C3%B3ria-ES_-_panoramio_(1).jpg"
+ },
+ "paneleira-goiabeiras": {
+  "title": "File:Ofício das paneleiras de goiabeiras Vitória 5.jpg",
+  "author": "Rafael Deminicis",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Of%C3%ADcio_das_paneleiras_de_goiabeiras_Vit%C3%B3ria_5.jpg"
+ },
+ "guia-grupo": {
+  "title": "Grand Canyon National Park Tusayan Ruins Tour",
+  "author": "Grand Canyon NPS",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/50693818@N08/5491672195"
+ },
+ "aula-ioga": {
+  "title": "Yoga Class",
+  "author": "Evan-Lovely",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/70797980@N00/2470547374"
  }
 };

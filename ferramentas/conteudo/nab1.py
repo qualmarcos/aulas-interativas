@@ -300,6 +300,11 @@ TROCAS = {
 for d, tr in TROCAS.items():
     C.setdefault(d, {})["trocar_img"] = [{"slide": a, "de": b, "para": c} for a, b, c in tr]
 
+C["nab1-unidade6"]["inserir"].append(ins("Rio Grande do Sul", "fim", reveal("Poesia e música: “Sinal fechado”", "No livro (Lição 6, p. 52) lemos a letra de “Sinal fechado”, de Paulinho da Viola: dois amigos se encontram no sinal e não têm tempo de conversar. Ouçam a música e conversem.",
+   [("Como os dois amigos se cumprimentam? Que perguntas fazem?", "Olá, como vai? Eu vou indo, e você, tudo bem? — Perguntas rápidas, sem tempo para respostas."),
+    ("Por que a conversa é tão rápida?", "O sinal vai abrir: a vida na cidade grande é corrida."),
+    ("Isso acontece com você? Com quem você sempre diz “vamos marcar” e nunca marca?", "Sim! Com um colega antigo: sempre dizemos “vamos tomar um café” e nunca tomamos.")])))
+
 out = Path(__file__).with_name("nab1.json")
 out.write_text(json.dumps({"_sobre": "Conteúdo PPP do NAB1 baseado no Novo Avenida Brasil 1 — gerado por nab1.py", **C}, ensure_ascii=False, indent=1) + "\n")
 print(out, sum(len(s["slides"]) for v in C.values() for s in v["inserir"]), "slides")

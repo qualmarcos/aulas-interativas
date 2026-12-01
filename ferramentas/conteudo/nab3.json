@@ -1,0 +1,675 @@
+{
+ "_sobre": "Conteúdo PPP do NAB3 baseado no Novo Avenida Brasil 3 — gerado por nab3.py",
+ "nab3-unidade1": {
+  "inserir": [
+   {
+    "secao": "Gostar de",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Gostos em comum",
+      "lead": "Encontre na turma uma pessoa com três gostos iguais aos seus.",
+      "cards": [
+       "Pergunte: Você gosta de… ? Você gosta mais do… ou da…?",
+       "Responda: Gosto muito! / Não gosto nada de… / Prefiro…",
+       "Apresente: Eu e a Ana gostamos de… e nenhum de nós gosta de…"
+      ],
+      "check": [
+       "Usei gostar de + do/da/dos/das.",
+       "Usei gostar de + infinitivo.",
+       "Comparei gostos."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "nab3-unidade2": {
+  "inserir": [
+   {
+    "secao": "Presente do subjuntivo: desejo",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "O presente do subjuntivo: desejos",
+      "ctx": "<b>Espero que</b> você <b>passe</b> no vestibular! — <b>Tomara que</b> as provas <b>sejam</b> fáceis.",
+      "regra": "<p>Depois de verbos e expressões de <b>desejo, esperança, pedido</b> + <b>que</b>, o verbo vai para o <b>subjuntivo</b>: espero que, quero que, prefiro que, peço que, tomara que.</p><p>Se o sujeito é o mesmo, usamos o infinitivo: <b>Quero passar</b> (eu) × <b>Quero que você passe</b> (outra pessoa).</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>Espero que vengas.</td><td>Espero que você venha.</td></tr><tr><td>Ojalá que llueva.</td><td>Tomara que chova.</td></tr><tr><td>Quiero que estudies.</td><td>Quero que você estude.</td></tr></table>",
+      "es": "A lógica é a mesma do espanhol! <i>Ojalá</i> → <b>Tomara que</b> (ou <b>Oxalá</b>, mais raro).",
+      "atencao": "<s>Espero que você vem</s> → Espero que você <b>venha</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Presente do subjuntivo: desejo",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Votos para a turma",
+      "lead": "Cada um escreve três desejos para um colega (estudos, trabalho, vida).",
+      "cards": [
+       "Espero que você… / Tomara que…",
+       "Desejo que… / Quero que…",
+       "Leia para o colega; ele responde: Obrigado! Espero que você também…"
+      ],
+      "check": [
+       "Usei espero que / tomara que + subjuntivo.",
+       "Diferenciei mesmo sujeito (infinitivo) e outro sujeito (subjuntivo).",
+       "Respondi aos votos."
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Formas regulares do subjuntivo",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Como formar o presente do subjuntivo",
+      "ctx": "Falo → que eu <b>fale</b> · como → que eu <b>coma</b> · faço → que eu <b>faça</b> · tenho → que eu <b>tenha</b>",
+      "regra": "<p>Parta da forma <b>eu</b> do presente do indicativo, tire o <b>-o</b> e troque a vogal: <b>-ar → -e</b>; <b>-er / -ir → -a</b>.</p><p>Por isso os irregulares do presente continuam irregulares: faço → faça; digo → diga; ponho → ponha; venho → venha; vejo → veja.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>falar</th><th>comer</th><th>partir</th><th>fazer</th></tr><tr><td>que eu</td><td>fale</td><td>coma</td><td>parta</td><td>faça</td></tr><tr><td>que você/ele</td><td>fale</td><td>coma</td><td>parta</td><td>faça</td></tr><tr><td>que nós</td><td>falemos</td><td>comamos</td><td>partamos</td><td>façamos</td></tr><tr><td>que eles</td><td>falem</td><td>comam</td><td>partam</td><td>façam</td></tr></table>",
+      "es": "Exatamente como o espanhol: <i>hable, coma, parta, haga, diga, ponga, venga</i> → <b>fale, coma, parta, faça, diga, ponha, venha</b>.",
+      "atencao": "Atenção à ortografia: fi<b>c</b>ar → fi<b>qu</b>e; pa<b>g</b>ar → pa<b>gu</b>e; come<b>ç</b>ar → come<b>c</b>e."
+     }
+    ]
+   },
+   {
+    "secao": "Formas regulares do subjuntivo",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "reveal",
+      "title": "O que o professor quer que vocês façam?",
+      "lead": "Transforme a ordem em desejo com quero que.",
+      "items": [
+       {
+        "q": "Estudem para a prova!",
+        "a": "O professor quer que nós estudemos para a prova."
+       },
+       {
+        "q": "Tragam o livro!",
+        "a": "Ele quer que a gente traga o livro."
+       },
+       {
+        "q": "Façam o exercício da página 4!",
+        "a": "Ele quer que façamos o exercício da página 4."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Formas irregulares",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Subjuntivo: os irregulares",
+      "ctx": "Espero que você <b>seja</b> feliz e que <b>esteja</b> bem. Tomara que <b>haja</b> vagas e que você <b>saiba</b> a resposta!",
+      "regra": "<p>Sete verbos não seguem a regra da forma <b>eu</b>: ser, estar, ir, dar, saber, querer, haver.</p>",
+      "tabela": "<table class='conj'><tr><th>verbo</th><th>que eu / ele</th><th>que nós</th><th>que eles</th><th>espanhol</th></tr><tr><td>ser</td><td>seja</td><td>sejamos</td><td>sejam</td><td>sea</td></tr><tr><td>estar</td><td>esteja</td><td>estejamos</td><td>estejam</td><td>esté</td></tr><tr><td>ir</td><td>vá</td><td>vamos</td><td>vão</td><td>vaya</td></tr><tr><td>dar</td><td>dê</td><td>demos</td><td>deem</td><td>dé</td></tr><tr><td>saber</td><td>saiba</td><td>saibamos</td><td>saibam</td><td>sepa</td></tr><tr><td>querer</td><td>queira</td><td>queiramos</td><td>queiram</td><td>quiera</td></tr><tr><td>haver</td><td>haja</td><td>—</td><td>—</td><td>haya</td></tr></table>",
+      "es": "Muito parecidos: <i>sea → seja</i>, <i>vaya → vá</i>, <i>sepa → saiba</i>, <i>haya → haja</i>.",
+      "atencao": "Tomara que <s>sea</s> → tomara que <b>seja</b>. “Que você <b>vá</b>” leva acento."
+     }
+    ]
+   },
+   {
+    "secao": "Formas irregulares",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Antes da viagem",
+      "lead": "Um amigo vai viajar para o Brasil. Dê conselhos e votos com os irregulares.",
+      "cards": [
+       "Espero que você seja… / que esteja…",
+       "Tomara que haja… / que você saiba…",
+       "É bom que você vá a… e que dê…"
+      ],
+      "check": [
+       "Usei seja, esteja, vá, haja, saiba.",
+       "Fiz votos e conselhos.",
+       "O colega respondeu com obrigado / tomara!"
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Certeza × dúvida",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Certeza ou dúvida?",
+      "ctx": "<b>Acho que</b> ele <b>vem</b> hoje. — Eu <b>duvido que</b> ele <b>venha</b>. — <b>Talvez</b> ele <b>venha</b> amanhã.",
+      "regra": "<p><b>Certeza</b> (indicativo): sei que, acho que, tenho certeza de que, é certo que.</p><p><b>Dúvida</b> (subjuntivo): duvido que, não acho que, não acredito que, talvez, é possível que.</p>",
+      "tabela": "<table class='conj'><tr><th>indicativo (certeza)</th><th>subjuntivo (dúvida)</th></tr><tr><td>Acho que ele está em casa.</td><td>Não acho que ele esteja em casa.</td></tr><tr><td>Tenho certeza de que vai chover.</td><td>Duvido que vá chover.</td></tr><tr><td>Ele vem amanhã.</td><td>Talvez ele venha amanhã.</td></tr></table>",
+      "es": "Igual ao espanhol: <i>creo que viene / no creo que venga / dudo que venga / quizás venga</i>.",
+      "atencao": "<b>Talvez</b> antes do verbo pede subjuntivo: talvez ele <s>vem</s> → talvez ele <b>venha</b>."
+     }
+    ]
+   }
+  ]
+ },
+ "nab3-unidade3": {
+  "inserir": [
+   {
+    "secao": "Estudos e carreira",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Orientação vocacional",
+      "lead": "Uma pessoa é orientadora profissional; a outra está escolhendo uma carreira.",
+      "cards": [
+       "Estudante: Gosto de…, sou bom em…, mas tenho dúvida entre…",
+       "Orientadora: Sugiro que você… / É importante que você…",
+       "Estudante decide e explica: Acho que vou fazer… porque…"
+      ],
+      "check": [
+       "Usei vocabulário de cursos e carreiras.",
+       "Usei sugiro que / é importante que + subjuntivo.",
+       "Expressei uma decisão."
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Conselhos com subjuntivo",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Dar conselhos",
+      "ctx": "<b>Sugiro que</b> você <b>faça</b> um estágio. <b>É melhor que</b> você <b>escolha</b> algo de que goste.",
+      "regra": "<p>Expressões de conselho e avaliação + <b>que</b> + subjuntivo: sugiro que, recomendo que, aconselho que, é melhor que, é bom que, é importante que, é necessário que.</p><p>Conselho geral, sem pessoa: infinitivo → <b>É bom estudar</b> todos os dias.</p>",
+      "tabela": "<table class='conj'><tr><th>geral (infinitivo)</th><th>para alguém (subjuntivo)</th></tr><tr><td>É bom descansar.</td><td>É bom que você descanse.</td></tr><tr><td>É melhor esperar.</td><td>É melhor que vocês esperem.</td></tr><tr><td>Recomendo ler o livro.</td><td>Recomendo que você leia o livro.</td></tr></table>",
+      "es": "Igual a <i>te recomiendo que leas, es mejor que esperes</i>.",
+      "atencao": "Sugiro que você <s>faz</s> → sugiro que você <b>faça</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Demonstrativos no texto",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "reveal",
+      "title": "Isso ou isto?",
+      "lead": "Responda e explique a que o demonstrativo se refere.",
+      "items": [
+       {
+        "q": "“O curso é gratuito. Isso é ótimo!” — Isso retoma o quê?",
+        "a": "Retoma a ideia anterior: o curso ser gratuito."
+       },
+       {
+        "q": "“Leia isto: as inscrições terminam amanhã.” — Isto apresenta o quê?",
+        "a": "Apresenta a informação que vem depois."
+       },
+       {
+        "q": "Naquela época / nesta semana: qual fala do passado distante?",
+        "a": "Naquela época: aquele = distância no tempo."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Indicativo × subjuntivo",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Fato ou expectativa?",
+      "ctx": "Tenho um amigo que <b>fala</b> japonês. × Procuro alguém que <b>fale</b> japonês.",
+      "regra": "<p><b>Indicativo</b>: falamos de um <b>fato</b>, algo que existe ou que conhecemos.</p><p><b>Subjuntivo</b>: falamos de uma <b>expectativa</b>, desejo, dúvida ou de algo que ainda não sabemos se existe.</p>",
+      "tabela": "<table class='conj'><tr><th>fato (indicativo)</th><th>expectativa (subjuntivo)</th></tr><tr><td>Sei que ele estuda.</td><td>Espero que ele estude.</td></tr><tr><td>Moro numa casa que tem jardim.</td><td>Quero uma casa que tenha jardim.</td></tr><tr><td>É verdade que ela vem.</td><td>É possível que ela venha.</td></tr></table>",
+      "es": "A mesma diferença do espanhol: <i>busco a alguien que hable japonés</i> → procuro alguém que <b>fale</b> japonês.",
+      "atencao": "Pense: isso existe/é certo? → indicativo. Desejo/dúvida? → subjuntivo."
+     }
+    ]
+   }
+  ]
+ },
+ "nab3-unidade6": {
+  "inserir": [
+   {
+    "secao": "Imaginário brasileiro",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Contadores de lendas",
+      "lead": "Cada grupo conta uma lenda do Brasil ou do seu país para a turma.",
+      "cards": [
+       "Apresente a personagem: O Saci é… / A Iara vive…",
+       "Conte o que acontecia com quem encontrava a personagem.",
+       "Pergunte à turma: Você acredita que…? Os colegas respondem: Não acredito que… / Acho que…"
+      ],
+      "check": [
+       "Usei o imperfeito para descrever.",
+       "Usei acredito que / não acredito que.",
+       "Comparei com lendas de outro país."
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Imperfeito do subjuntivo",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Imperfeito do subjuntivo: forma",
+      "ctx": "Minha avó queria que eu <b>usasse</b> roupa branca no Ano-Novo e que <b>pulasse</b> sete ondas.",
+      "regra": "<p>Parta da 3ª pessoa do plural do <b>pretérito perfeito</b>, tire <b>-ram</b> e acrescente <b>-sse</b>: falaram → fala<b>sse</b>; fizeram → fize<b>sse</b>; tiveram → tive<b>sse</b>; foram → fo<b>sse</b>.</p><p>Usamos quando o verbo principal está no passado: Ela <b>pediu</b> que eu <b>viesse</b>.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>falar</th><th>fazer</th><th>ser / ir</th><th>ter</th></tr><tr><td>que eu</td><td>falasse</td><td>fizesse</td><td>fosse</td><td>tivesse</td></tr><tr><td>que você / ele</td><td>falasse</td><td>fizesse</td><td>fosse</td><td>tivesse</td></tr><tr><td>que nós</td><td>falássemos</td><td>fizéssemos</td><td>fôssemos</td><td>tivéssemos</td></tr><tr><td>que eles</td><td>falassem</td><td>fizessem</td><td>fossem</td><td>tivessem</td></tr></table>",
+      "es": "Corresponde à forma em <b>-se</b> do espanhol: <i>hablase, hiciese, fuese</i>. Só existe <b>-sse</b>; a forma <i>hablara</i> em português é outro tempo (mais-que-perfeito).",
+      "atencao": "<s>Si tuviera</s> → <b>se tivesse</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Hipóteses",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Se + imperfeito do subjuntivo",
+      "ctx": "<b>Se</b> eu <b>encontrasse</b> o Saci, <b>pediria</b> três desejos.",
+      "regra": "<p>Hipótese pouco provável ou imaginária: <b>se</b> + imperfeito do subjuntivo → <b>futuro do pretérito</b> (-ia).</p><p>Hipótese possível no futuro: <b>se</b> + futuro do subjuntivo → futuro / presente: Se eu <b>tiver</b> tempo, <b>vou</b> (Lição 5).</p>",
+      "tabela": "<table class='conj'><tr><th>condição</th><th>consequência</th></tr><tr><td>Se eu tivesse dinheiro,</td><td>viajaria pelo Brasil.</td></tr><tr><td>Se ela soubesse a verdade,</td><td>ficaria triste.</td></tr><tr><td>Se nós morássemos no Piauí,</td><td>visitaríamos o Delta.</td></tr></table>",
+      "es": "Igual a <i>si tuviera dinero, viajaría</i>. Na fala do Brasil a segunda parte também aparece no imperfeito: <i>eu viajava</i>.",
+      "atencao": "Nunca use futuro do pretérito depois de <b>se</b>: <s>se eu teria</s> → se eu <b>tivesse</b>."
+     }
+    ]
+   }
+  ]
+ },
+ "nab3-unidade7": {
+  "inserir": [
+   {
+    "secao": "Futuro do subjuntivo",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Futuro do subjuntivo",
+      "ctx": "<b>Quando</b> o técnico <b>vier</b>, peça um orçamento. <b>Se</b> você <b>puder</b>, ligue para o SAC <b>assim que</b> <b>chegar</b> em casa.",
+      "regra": "<p>Usamos para um fato <b>futuro</b> e possível depois de <b>quando, se, assim que, logo que, enquanto, depois que, sempre que, como</b>, e em relativas: <i>Quem <b>quiser</b>, pode sair</i>.</p><p>Forma: 3ª do plural do <b>perfeito</b> sem <b>-ram</b> + terminações: fizeram → <b>fizer</b>; vieram → <b>vier</b>; puderam → <b>puder</b>. Nos regulares parece o infinitivo: quando eu <b>falar</b>.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>falar</th><th>fazer</th><th>vir</th><th>ser / ir</th></tr><tr><td>quando eu</td><td>falar</td><td>fizer</td><td>vier</td><td>for</td></tr><tr><td>quando você / ele</td><td>falar</td><td>fizer</td><td>vier</td><td>for</td></tr><tr><td>quando nós</td><td>falarmos</td><td>fizermos</td><td>viermos</td><td>formos</td></tr><tr><td>quando eles</td><td>falarem</td><td>fizerem</td><td>vierem</td><td>forem</td></tr></table>",
+      "es": "O espanhol atual usa o <b>presente do subjuntivo</b>: <i>cuando vengas</i> → quando você <b>vier</b>; <i>si puedes</i> → se você <b>puder</b>.",
+      "atencao": "<s>Quando você vem</s> (futuro) → quando você <b>vier</b>. <s>Se você pode</s> → se você <b>puder</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Futuro do subjuntivo",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Promessas do SAC",
+      "lead": "Uma pessoa reclama de um serviço; a outra, do SAC, faz promessas.",
+      "cards": [
+       "Cliente: A internet não funciona há três dias!",
+       "SAC: Assim que o técnico chegar, ele vai… Se o problema continuar, nós…",
+       "Cliente: Quando eu receber… / Se vocês não resolverem, vou reclamar no Procon."
+      ],
+      "check": [
+       "Usei quando / se / assim que + futuro do subjuntivo.",
+       "Fiz e cobrei uma promessa.",
+       "Usei vocabulário de serviços."
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Pretérito perfeito do subjuntivo",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Pretérito perfeito do subjuntivo",
+      "ctx": "Espero que o técnico <b>tenha consertado</b> a máquina. Não acredito que ele <b>tenha esquecido</b>!",
+      "regra": "<p><b>tenha</b> + particípio: ação passada (ou terminada) vista com desejo, dúvida, sentimento.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>tenha + particípio</th></tr><tr><td>que eu</td><td>tenha feito</td></tr><tr><td>que você / ele</td><td>tenha chegado</td></tr><tr><td>que nós</td><td>tenhamos resolvido</td></tr><tr><td>que eles</td><td>tenham pago</td></tr></table>",
+      "es": "Corresponde a <i>haya hecho</i>: <i>espero que haya llegado</i> → espero que <b>tenha chegado</b>.",
+      "atencao": "Em português usamos <b>ter</b> (tenha), não <s>haja feito</s> (formal e raro)."
+     }
+    ]
+   },
+   {
+    "secao": "Pretérito perfeito do subjuntivo",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "reveal",
+      "title": "Será que…?",
+      "lead": "Reaja com espero que / tomara que / duvido que + tenha + particípio.",
+      "items": [
+       {
+        "q": "Seu amigo não respondeu à mensagem.",
+        "a": "Tomara que ele não tenha perdido o celular!"
+       },
+       {
+        "q": "A encomenda devia chegar ontem.",
+        "a": "Espero que a transportadora tenha enviado."
+       },
+       {
+        "q": "O colega diz que leu o livro todo em uma hora.",
+        "a": "Duvido que ele tenha lido tudo!"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Mais-que-perfeito do subjuntivo",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Mais-que-perfeito do subjuntivo",
+      "ctx": "<b>Se</b> eu <b>tivesse lido</b> o contrato, <b>não teria pago</b> essa taxa.",
+      "regra": "<p><b>tivesse</b> + particípio: hipótese sobre o <b>passado</b>, algo que não aconteceu.</p><p>Na consequência: <b>teria</b> + particípio (futuro do pretérito composto).</p>",
+      "tabela": "<table class='conj'><tr><th>condição (não aconteceu)</th><th>consequência</th></tr><tr><td>Se eu tivesse estudado,</td><td>teria passado.</td></tr><tr><td>Se você tivesse ligado,</td><td>eu teria ido.</td></tr><tr><td>Se eles tivessem reclamado,</td><td>teriam recebido o dinheiro.</td></tr></table>",
+      "es": "Igual a <i>si hubiera estudiado, habría aprobado</i>, com <b>ter</b> no lugar de <i>haber</i>.",
+      "atencao": "<s>Se eu teria</s> → se eu <b>tivesse</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Mais-que-perfeito do subjuntivo",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Arrependimentos",
+      "lead": "Cada um conta um pequeno problema do passado e o grupo imagina outro final.",
+      "cards": [
+       "Conte: Comprei um celular pela internet e ele chegou quebrado.",
+       "O grupo: Se você tivesse comprado na loja, teria…",
+       "Conclua: Da próxima vez, quando eu comprar…"
+      ],
+      "check": [
+       "Usei se + tivesse + particípio.",
+       "Usei teria + particípio.",
+       "Terminei com futuro do subjuntivo."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "nab3-unidade8": {
+  "inserir": [
+   {
+    "secao": "Haver e fazer",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Haver e fazer impessoais",
+      "ctx": "<b>Há</b> carros demais nesta rua. Moro aqui <b>há</b> dez anos. <b>Faz</b> muito tempo que não chove.",
+      "regra": "<p><b>haver</b> = existir: há um problema, havia muitas pessoas, vai haver uma festa (sempre no singular).</p><p><b>há / faz</b> + tempo = tempo passado: Cheguei <b>há</b> dois dias. <b>Faz</b> dois anos que estudo português.</p><p>Na conversa, <b>tem</b> substitui <b>há</b>: <i>Tem</i> carros demais.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>Hay mucho tráfico.</td><td>Há / Tem muito trânsito.</td></tr><tr><td>Había mucha gente.</td><td>Havia muita gente.</td></tr><tr><td>Hace dos años.</td><td>Há / Faz dois anos.</td></tr></table>",
+      "es": "<i>hay → há</i>; <i>hace dos años → há / faz dois anos</i>. Não confunda <b>há</b> (verbo) com <b>a</b> (futuro, distância): daqui <b>a</b> dois dias.",
+      "atencao": "<s>Haviam</s> muitas pessoas → <b>havia</b> muitas pessoas (sempre singular)."
+     }
+    ]
+   },
+   {
+    "secao": "Infinitivo pessoal",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Infinitivo pessoal",
+      "ctx": "É importante <b>respeitarmos</b> a faixa de pedestres. O guarda fez sinal para <b>pararmos</b>.",
+      "regra": "<p>O infinitivo em português pode ter <b>pessoa</b>: falar, falar<b>es</b> (tu), falar, falar<b>mos</b>, falar<b>em</b>.</p><p>Usamos quando o infinitivo tem um <b>sujeito próprio</b>, diferente do verbo principal, depois de <b>para, sem, antes de, depois de, é importante…</b></p>",
+      "tabela": "<table class='conj'><tr><th></th><th>estacionar</th></tr><tr><td>(para) eu</td><td>estacionar</td></tr><tr><td>(para) você / ele</td><td>estacionar</td></tr><tr><td>(para) nós</td><td>estacionar<b>mos</b></td></tr><tr><td>(para) vocês / eles</td><td>estacionar<b>em</b></td></tr></table>",
+      "es": "Não existe em espanhol! O espanhol usa <i>para que</i> + subjuntivo: <i>para que estacionemos</i> → <b>para estacionarmos</b>.",
+      "atencao": "Com o mesmo sujeito não se flexiona: <i>Nós saímos para comprar</i> (não “comprarmos”)."
+     }
+    ]
+   },
+   {
+    "secao": "Infinitivo pessoal",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Campanha de trânsito",
+      "lead": "Em grupo, criem uma campanha educativa de trânsito para a cidade.",
+      "cards": [
+       "Escrevam 3 frases: É importante respeitarmos… / Para os motoristas pararem…",
+       "Criem um slogan: Antes de dirigirem, …",
+       "Apresentem para a turma."
+      ],
+      "check": [
+       "Usei o infinitivo pessoal (-mos, -em).",
+       "Usei para / antes de / é importante.",
+       "Usei vocabulário de trânsito."
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Para mim × para eu",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Para mim ou para eu?",
+      "ctx": "Este presente é <b>para mim</b>? — É! E esta lista é <b>para eu</b> comprar o quê?",
+      "regra": "<p>Depois de preposição, o pronome é <b>mim</b>: para mim, de mim, sem mim. Com <b>com</b>: comigo, contigo, conosco.</p><p>Quando o pronome é o <b>sujeito</b> de um infinitivo: <b>para eu fazer</b>, <b>para eu sair</b>.</p>",
+      "tabela": "<table class='conj'><tr><th>preposição + pronome</th><th>sujeito do infinitivo</th></tr><tr><td>É difícil para mim.</td><td>É difícil para eu entender.</td></tr><tr><td>Ele trouxe para mim.</td><td>Ele trouxe para eu ler.</td></tr><tr><td>Venha comigo!</td><td>—</td></tr></table>",
+      "es": "Como <i>para mí</i> × <i>para que yo…</i>: <i>es para que yo lo lea</i> → é para <b>eu</b> ler.",
+      "atencao": "<s>Para mim fazer</s> (muito ouvido) → <b>para eu fazer</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Para mim × para eu",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "reveal",
+      "title": "Mim ou eu?",
+      "lead": "Complete oralmente e explique.",
+      "items": [
+       {
+        "q": "Esse livro é para ___ ler nas férias.",
+        "a": "para eu ler (eu = sujeito de ler)."
+       },
+       {
+        "q": "Para ___, o melhor transporte é a bicicleta.",
+        "a": "para mim (opinião, depois de preposição)."
+       },
+       {
+        "q": "Você pode vir ___ ao centro?",
+        "a": "comigo."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "nab3-unidade9": {
+  "inserir": [
+   {
+    "secao": "Hipóteses sobre o passado",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Se tivesse feito, teria feito",
+      "ctx": "<b>Se</b> eu <b>tivesse saído</b> mais cedo, <b>teria chegado</b> antes do show.",
+      "regra": "<p>Imaginamos um passado diferente: <b>se</b> + <b>tivesse</b> + particípio → <b>teria</b> + particípio.</p><p>Na fala também: <i>Se eu tivesse saído cedo, <b>tinha chegado</b></i>.</p>",
+      "tabela": "<table class='conj'><tr><th>condição</th><th>resultado</th></tr><tr><td>Se tivéssemos comprado antes,</td><td>teríamos pago menos.</td></tr><tr><td>Se ela tivesse visto o jogo,</td><td>teria ficado feliz.</td></tr></table>",
+      "es": "<i>Si hubiera salido, habría llegado</i> → se <b>tivesse</b> saído, <b>teria</b> chegado.",
+      "atencao": "Particípio irregular: feito, visto, dito, posto, escrito, aberto, vindo."
+     }
+    ]
+   },
+   {
+    "secao": "Pronomes relativos",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Pronomes relativos",
+      "ctx": "O parque <b>onde</b> marcamos fica perto. A guia <b>com quem</b> conversei mora lá. O livro <b>de que</b> falei é ótimo.",
+      "regra": "<p><b>que</b>: pessoas e coisas (o mais usado). <b>quem</b>: pessoas, depois de preposição (com quem, para quem). <b>onde</b>: lugares. <b>o qual / a qual</b>: mais formal, depois de preposição longa.</p><p>A preposição do verbo vem <b>antes</b> do relativo: falar <b>de</b> → o livro <b>de que</b> falei; gostar <b>de</b> → a música <b>de que</b> gosto.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>la persona con quien hablé</td><td>a pessoa com quem falei</td></tr><tr><td>el lugar donde vivo</td><td>o lugar onde moro</td></tr><tr><td>el libro del que hablé</td><td>o livro de que falei</td></tr><tr><td>la cual</td><td>a qual</td></tr></table>",
+      "es": "Quase igual ao espanhol. Em português evitamos o artigo: <i>del que</i> → <b>de que</b>.",
+      "atencao": "Na fala se omite a preposição (<i>o livro que falei</i>), mas na escrita: o livro <b>de que</b> falei."
+     }
+    ]
+   },
+   {
+    "secao": "Pronomes relativos",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Quem é? Onde é?",
+      "lead": "Dê três pistas usando relativos; a turma adivinha.",
+      "cards": [
+       "Uma pessoa: É alguém que… / com quem… / de quem…",
+       "Um lugar: É um lugar onde… / que…",
+       "Um objeto: É uma coisa que… / com que…"
+      ],
+      "check": [
+       "Usei que, quem, onde.",
+       "Coloquei a preposição antes do relativo.",
+       "A turma adivinhou."
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Cujo e o qual",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Cujo, cuja",
+      "ctx": "Conheci um cantor <b>cujas</b> músicas tocam no rádio. A empresa <b>cujo</b> dono é brasileiro abriu uma loja aqui.",
+      "regra": "<p><b>cujo / cuja / cujos / cujas</b> = de quem, do qual (posse). Concorda com a coisa possuída, não com o dono: o cantor <b>cujas músicas</b>…</p><p>Nunca usamos artigo depois de cujo: <s>cujo o</s>.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>el cantante cuyas canciones…</td><td>o cantor cujas músicas…</td></tr><tr><td>la casa cuyo dueño…</td><td>a casa cujo dono…</td></tr></table>",
+      "es": "Igual a <i>cuyo, cuya</i>: <b>cujo, cuja</b> (com j).",
+      "atencao": "<s>Cujo o</s> dono → <b>cujo</b> dono."
+     }
+    ]
+   },
+   {
+    "secao": "Registro e variação",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Pedir a palavra e interromper",
+      "ctx": "— <b>Posso falar uma coisa?</b> — Claro. — <b>Desculpe interromper</b>, mas acho que… — <b>Deixa eu terminar</b>, por favor!",
+      "regra": "<p>Pedir a palavra: <b>Posso dizer uma coisa?</b> · <b>Só um minutinho…</b> · <b>Com licença…</b></p><p>Interromper com educação: <b>Desculpe interromper, mas…</b> · <b>Só para completar…</b> · <b>Posso acrescentar uma coisa?</b></p><p>Manter a palavra: <b>Deixa eu terminar…</b> · <b>Só mais uma coisa…</b> · Dar a palavra: <b>E você, o que acha?</b></p>",
+      "es": "<i>¿Puedo decir algo?</i> → <b>Posso dizer uma coisa?</b>; <i>déjame terminar</i> → <b>deixa eu terminar</b> (na fala; na escrita: deixe-me terminar).",
+      "atencao": "<b>Deixa eu</b> + infinitivo é o normal no Brasil falado (não “deixa-me”)."
+     }
+    ]
+   },
+   {
+    "secao": "Registro e variação",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Mesa-redonda: TV ou internet?",
+      "lead": "Debate em grupos de quatro. Cada um defende uma posição e usa as expressões para pedir a palavra e interromper.",
+      "cards": [
+       "Tema: a televisão ainda é importante ou a internet já ocupou o lugar dela?",
+       "Peça a palavra, interrompa com educação e mantenha a palavra pelo menos uma vez.",
+       "O mediador dá a palavra: E você, o que acha?"
+      ],
+      "check": [
+       "Pedi a palavra com educação.",
+       "Interrompi sem ser rude.",
+       "Usei se tivesse… teria para imaginar outro cenário."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "nab3-unidade11": {
+  "inserir": [
+   {
+    "secao": "O português no mundo",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "reveal",
+      "title": "A língua portuguesa no mundo",
+      "lead": "Responda e compare com o espanhol no mundo.",
+      "items": [
+       {
+        "q": "Em que países o português é língua oficial?",
+        "a": "Brasil, Portugal, Angola, Moçambique, Cabo Verde, Guiné-Bissau, São Tomé e Príncipe, Timor-Leste, Guiné Equatorial."
+       },
+       {
+        "q": "Quais palavras mudam entre Brasil e Portugal?",
+        "a": "ônibus × autocarro, celular × telemóvel, trem × comboio, café da manhã × pequeno-almoço."
+       },
+       {
+        "q": "E no espanhol? Dê exemplos de variação.",
+        "a": "En Costa Rica decimos… y en España…"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Discurso indireto",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Discurso indireto",
+      "ctx": "Ele disse: “<b>Vou</b> chegar amanhã.” → Ele disse que <b>ia</b> chegar <b>no dia seguinte</b>.",
+      "regra": "<p>Quando contamos depois o que alguém disse, os <b>tempos</b> e as <b>palavras de tempo e lugar</b> mudam.</p><p>Perguntas: Ela perguntou <b>se</b>… / perguntou <b>onde, quando</b>… · Ordens: Ele pediu <b>que</b> eu <b>fizesse</b>… / mandou <b>sair</b>.</p>",
+      "tabela": "<table class='conj'><tr><th>direto</th><th>indireto</th></tr><tr><td>vou / faço (presente)</td><td>ia / fazia</td></tr><tr><td>fiz (perfeito)</td><td>tinha feito</td></tr><tr><td>farei (futuro)</td><td>faria</td></tr><tr><td>Faça! (imperativo)</td><td>que eu fizesse</td></tr><tr><td>hoje / amanhã / aqui</td><td>naquele dia / no dia seguinte / lá</td></tr></table>",
+      "es": "As mudanças são as mesmas do espanhol: <i>dijo que iba a llegar al día siguiente</i>.",
+      "atencao": "Pergunta sim/não no indireto: perguntou <b>se</b> (não <s>perguntou que</s>)."
+     }
+    ]
+   },
+   {
+    "secao": "Discurso indireto",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Telefone sem fio",
+      "lead": "Uma pessoa diz uma frase em segredo; a próxima conta para a turma no discurso indireto.",
+      "cards": [
+       "A diz para B: “Amanhã vou levar um bolo para a aula.”",
+       "B conta: A disse que no dia seguinte ia levar um bolo…",
+       "C pergunta e D relata: C perguntou se…"
+      ],
+      "check": [
+       "Mudei os tempos verbais.",
+       "Mudei hoje/amanhã/aqui.",
+       "Usei disse que / perguntou se / pediu que."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

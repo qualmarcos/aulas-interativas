@@ -1,0 +1,1810 @@
+{
+ "_sobre": "Conteúdo PPP do VIA baseado no Português Via Brasil — partes que faltavam — gerado por via.py",
+ "via1-unidade3": {
+  "novas": [
+   {
+    "antes_de": "fim",
+    "slides": [
+     {
+      "type": "cover",
+      "num": "Parte",
+      "subj": "Verbos derivados de ver",
+      "gram": "prever · rever · antever · entrever · Venha quem vier",
+      "goal": "Conjugar os compostos de ver como o verbo ver.",
+      "icon": "👁️",
+      "menu": "Verbos derivados de ver",
+      "sec": true
+     },
+     {
+      "type": "explica",
+      "title": "Os compostos de ver",
+      "ctx": "A meteorologia <b>previu</b> chuva, mas ninguém <b>previa</b> uma tempestade assim. Vou <b>rever</b> meus planos.",
+      "regra": "<p><b>prever, rever, antever, entrever</b> conjugam-se como <b>ver</b>: prevejo, prevê, previ, previu, previsse, previr (futuro do subjuntivo: quando eu previr).</p><p>Expressão típica com o futuro do subjuntivo: <b>Venha quem vier</b> = não importa quem venha.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>ver</th><th>prever</th></tr><tr><td>presente (eu)</td><td>vejo</td><td>prevejo</td></tr><tr><td>perfeito (ele)</td><td>viu</td><td>previu</td></tr><tr><td>imperf. subj.</td><td>visse</td><td>previsse</td></tr><tr><td>futuro subj.</td><td>vir</td><td>previr</td></tr><tr><td>particípio</td><td>visto</td><td>previsto</td></tr></table>",
+      "es": "<i>prever</i> existe igual em espanhol, mas lá se conjuga como <i>ver</i> também: <i>previó</i> → <b>previu</b>.",
+      "atencao": "<s>Preveu</s>, <s>preví</s> (ele) → <b>previu</b>; <s>preveer</s> não existe."
+     },
+     {
+      "type": "fill",
+      "title": "Prever, rever, antever",
+      "lead": "Escolha a forma adequada e confira a explicação.",
+      "items": [
+       {
+        "t": "O economista ___ a crise no ano passado.",
+        "o": [
+         "preveu",
+         "previu",
+         "prevejou"
+        ],
+        "a": 1,
+        "c": "Como viu → previu."
+       },
+       {
+        "t": "Eu sempre ___ minhas anotações antes da prova.",
+        "o": [
+         "revejo",
+         "revo",
+         "revio"
+        ],
+        "a": 0,
+        "c": "Como vejo → revejo."
+       },
+       {
+        "t": "Se você ___ algum problema, me avise.",
+        "o": [
+         "prever",
+         "previr",
+         "prevê"
+        ],
+        "a": 1,
+        "c": "Futuro do subjuntivo de prever: previr (como vir de ver)."
+       },
+       {
+        "t": "O resultado já estava ___.",
+        "o": [
+         "prevido",
+         "previsto",
+         "prevejido"
+        ],
+        "a": 1,
+        "c": "Particípio: visto → previsto."
+       }
+      ]
+     },
+     {
+      "type": "role",
+      "title": "Previsões para a turma",
+      "lead": "Façam previsões (sérias ou divertidas) para o futuro de cada colega.",
+      "cards": [
+       "Prevejo que você vai… / A cartomante previu que…",
+       "Revejam juntos: Quem previu melhor?",
+       "Usem Venha quem vier / Aconteça o que acontecer."
+      ],
+      "check": [
+       "Conjuguei prever como ver.",
+       "Usei o futuro do subjuntivo em expressões.",
+       "Fiz pelo menos duas previsões."
+      ]
+     }
+    ]
+   },
+   {
+    "antes_de": "fim",
+    "slides": [
+     {
+      "type": "cover",
+      "num": "Parte",
+      "subj": "Pronomes oblíquos com valor possessivo",
+      "gram": "Roubaram-me a carteira · Doem-lhe os pés · Beijou-lhe a mão",
+      "goal": "Reconhecer o pronome no lugar do possessivo.",
+      "icon": "👜",
+      "menu": "Pronomes oblíquos com valor possessivo",
+      "sec": true
+     },
+     {
+      "type": "explica",
+      "title": "Me, lhe com valor de possessivo",
+      "ctx": "<b>Roubaram-me</b> a carteira no ônibus! (= Roubaram a <b>minha</b> carteira.)",
+      "regra": "<p>Na língua escrita e literária, o pronome oblíquo pode indicar <b>posse</b>, sobretudo com partes do corpo e objetos pessoais: <b>Doem-me</b> os pés. <b>Beijou-lhe</b> a mão. <b>Tomaram-nos</b> o lugar.</p><p>No português falado do Brasil, preferimos o possessivo: Roubaram <b>a minha</b> carteira. Meus pés estão doendo.</p>",
+      "tabela": "<table class='conj'><tr><th>literário</th><th>conversa no Brasil</th><th>espanhol</th></tr><tr><td>Roubaram-me a carteira.</td><td>Roubaram minha carteira.</td><td>Me robaron la cartera.</td></tr><tr><td>Doem-me as costas.</td><td>Minhas costas estão doendo.</td><td>Me duele la espalda.</td></tr><tr><td>Lavou-lhe o rosto.</td><td>Lavou o rosto dele.</td><td>Le lavó la cara.</td></tr></table>",
+      "es": "O espanhol usa essa construção o tempo todo (<i>me duele la cabeza</i>). Em português ela soa literária: no dia a dia diga <b>Estou com dor de cabeça</b>.",
+      "atencao": "<s>Me dói a cabeça</s> (calco do espanhol) → <b>Estou com dor de cabeça</b> / <b>Minha cabeça está doendo</b>."
+     },
+     {
+      "type": "mc",
+      "title": "Literário ou do dia a dia?",
+      "lead": "Escolha a opção adequada.",
+      "items": [
+       {
+        "q": "“Roubaram-me o celular.” Como um brasileiro diria numa conversa?",
+        "o": [
+         "Me roubaram o celular, eu.",
+         "Roubaram meu celular.",
+         "O celular roubaram-me."
+        ],
+        "a": 1,
+        "c": "Na conversa: possessivo."
+       },
+       {
+        "q": "“Me duele la espalda.” Em português natural:",
+        "o": [
+         "Me dói a costa.",
+         "Estou com dor nas costas.",
+         "Dói-me a espalda."
+        ],
+        "a": 1,
+        "c": "Estar com dor em…"
+       },
+       {
+        "q": "Em “Apertou-lhe a mão”, lhe indica:",
+        "o": [
+         "a quem pertence a mão",
+         "uma pessoa distante",
+         "um objeto direto"
+        ],
+        "a": 0,
+        "c": "Valor possessivo: a mão dele."
+       }
+      ]
+     },
+     {
+      "type": "reveal",
+      "title": "Reescreva para a conversa",
+      "lead": "Transforme as frases literárias em frases do dia a dia.",
+      "items": [
+       {
+        "q": "Doem-me os pés depois da caminhada.",
+        "a": "Meus pés estão doendo depois da caminhada."
+       },
+       {
+        "q": "Tomaram-nos o lugar na fila.",
+        "a": "Pegaram o nosso lugar na fila."
+       },
+       {
+        "q": "O vento desarrumou-lhe o cabelo.",
+        "a": "O vento desarrumou o cabelo dela."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "antes_de": "fim",
+    "slides": [
+     {
+      "type": "cover",
+      "num": "Parte",
+      "subj": "Infância e festas juninas",
+      "gram": "Criança ontem e hoje · Festa junina · imperfeito × presente",
+      "goal": "Comparar a infância de antes e de hoje.",
+      "icon": "🎈",
+      "menu": "Infância e festas juninas",
+      "sec": true
+     },
+     {
+      "type": "explica",
+      "title": "Criança ontem e hoje",
+      "ctx": "Antigamente as crianças <b>brincavam</b> na rua até escurecer. Hoje elas <b>ficam</b> mais em casa, com o celular.",
+      "regra": "<p>O texto inicial do livro (Otto Lara Resende) compara a infância de ontem e de hoje.</p><p>Para comparar: <b>antigamente / naquela época / quando eu era criança</b> + imperfeito × <b>hoje em dia / atualmente / hoje</b> + presente.</p><p>Festa junina: quadrilha, fogueira, bandeirinhas, pamonha, canjica, quentão, pescaria, roupa caipira.</p>",
+      "tabela": "<table class='conj'><tr><th>antigamente (imperfeito)</th><th>hoje (presente)</th></tr><tr><td>As crianças brincavam na rua.</td><td>As crianças ficam em casa.</td></tr><tr><td>A gente subia em árvores.</td><td>Elas jogam videogame.</td></tr><tr><td>Ia-se a pé para a escola.</td><td>Os pais levam de carro.</td></tr></table>",
+      "es": "<i>Antes jugábamos en la calle</i> → <b>Antes a gente brincava na rua</b>. Atenção: <i>jugar</i> (de criança) → <b>brincar</b>; <i>jugar fútbol</i> → <b>jogar</b> futebol.",
+      "atencao": "<b>Brincar</b> ≠ <i>brincar</i> (espanhol: pular). Criança <b>brinca</b>; time <b>joga</b>."
+     },
+     {
+      "type": "role",
+      "title": "Entrevista: infância",
+      "lead": "Entreviste um colega sobre a infância dele e compare com as crianças de hoje.",
+      "cards": [
+       "Do que você brincava? Onde? Com quem?",
+       "Que festas você comemorava? Havia festa junina ou parecida?",
+       "O que mudou nas crianças de hoje? Isso é bom ou ruim?"
+      ],
+      "check": [
+       "Usei o imperfeito para hábitos.",
+       "Comparei com hoje (presente).",
+       "Usei brincar e jogar corretamente."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "via1-unidade4": {
+  "novas": [
+   {
+    "antes_de": "fim",
+    "slides": [
+     {
+      "type": "cover",
+      "num": "Parte",
+      "subj": "Vir ou ver?",
+      "gram": "vier × vir · viesse × visse · vimos (ver) × vimos (vir)",
+      "goal": "Não confundir as formas de vir e ver.",
+      "icon": "🔀",
+      "menu": "Vir ou ver?",
+      "sec": true
+     },
+     {
+      "type": "explica",
+      "title": "Vir ou ver?",
+      "ctx": "Quando você <b>vier</b> a São Paulo, me ligue. Quando você <b>vir</b> a Ana, dê um abraço nela.",
+      "regra": "<p><b>vir</b> (venir) e <b>ver</b> (ver) têm formas muito parecidas, principalmente no subjuntivo.</p><p>Dica: no futuro do subjuntivo, <b>vir</b> (venir) fica <b>vier</b>; <b>ver</b> fica <b>vir</b>.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>vir (venir)</th><th>ver (ver)</th></tr><tr><td>presente (eles)</td><td>vêm</td><td>veem</td></tr><tr><td>perfeito (eu / nós)</td><td>vim / viemos</td><td>vi / vimos</td></tr><tr><td>imperfeito subj.</td><td>viesse</td><td>visse</td></tr><tr><td>futuro subj.</td><td>vier</td><td>vir</td></tr><tr><td>particípio</td><td>vindo</td><td>visto</td></tr></table>",
+      "es": "<i>Cuando vengas</i> → quando você <b>vier</b>; <i>cuando veas</i> → quando você <b>vir</b>.",
+      "atencao": "<s>Quando eu ver o filme</s> → quando eu <b>vir</b> o filme. <s>Se ele vir aqui</s> (venir) → se ele <b>vier</b> aqui."
+     },
+     {
+      "type": "fill",
+      "title": "Vier ou vir? Viesse ou visse?",
+      "lead": "Escolha a forma adequada e confira a explicação.",
+      "items": [
+       {
+        "t": "Se você ___ o Pedro, diga que estou esperando.",
+        "o": [
+         "vier",
+         "vir",
+         "ver"
+        ],
+        "a": 1,
+        "c": "Ver → futuro do subjuntivo vir."
+       },
+       {
+        "t": "Quando vocês ___ ao Brasil, fiquem em casa.",
+        "o": [
+         "virem",
+         "vierem",
+         "verem"
+        ],
+        "a": 1,
+        "c": "Vir → vierem."
+       },
+       {
+        "t": "Se ele ___ o resultado, ficaria feliz.",
+        "o": [
+         "visse",
+         "viesse",
+         "vesse"
+        ],
+        "a": 0,
+        "c": "Ver → visse."
+       },
+       {
+        "t": "Eles ___ aqui todos os domingos.",
+        "o": [
+         "veem",
+         "vêm",
+         "vem"
+        ],
+        "a": 1,
+        "c": "Vir, presente plural: vêm."
+       },
+       {
+        "t": "Ontem nós ___ um filme ótimo.",
+        "o": [
+         "viemos",
+         "vimos",
+         "vemos"
+        ],
+        "a": 1,
+        "c": "Ver, perfeito: vimos."
+       }
+      ]
+     },
+     {
+      "type": "reveal",
+      "title": "Frases-armadilha",
+      "lead": "Diga a frase completa e explique o verbo.",
+      "items": [
+       {
+        "q": "Quando eu ___ (ver) o mar, vou mergulhar.",
+        "a": "Quando eu vir o mar… (ver)."
+       },
+       {
+        "q": "Se você ___ (vir) cedo, a gente almoça junto.",
+        "a": "Se você vier cedo… (vir)."
+       },
+       {
+        "q": "Ela pediu que eu ___ (vir) logo.",
+        "a": "Pediu que eu viesse logo."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "antes_de": "fim",
+    "slides": [
+     {
+      "type": "cover",
+      "num": "Parte",
+      "subj": "Mais-que-perfeito",
+      "gram": "tinha feito · fizera · antes de outro passado",
+      "goal": "Ordenar ações no passado.",
+      "icon": "⏮️",
+      "menu": "Mais-que-perfeito",
+      "sec": true
+     },
+     {
+      "type": "explica",
+      "title": "Mais-que-perfeito (revisão)",
+      "ctx": "Quando o engenheiro anunciou que ia largar tudo, a família já <b>tinha percebido</b> a mudança.",
+      "regra": "<p><b>tinha</b> + particípio (composto: fala e escrita) ou forma simples em <b>-ra</b> (escrita literária): tinha feito = fizera; tinha dito = dissera.</p><p>Indica uma ação <b>anterior</b> a outra ação passada.</p>",
+      "tabela": "<table class='conj'><tr><th>composto</th><th>simples (literário)</th></tr><tr><td>eu tinha falado</td><td>falara</td></tr><tr><td>ele tinha visto</td><td>vira</td></tr><tr><td>nós tínhamos feito</td><td>fizéramos</td></tr><tr><td>eles tinham dito</td><td>disseram</td></tr></table>",
+      "es": "<i>Había visto</i> → <b>tinha visto</b>. A forma <b>vira</b> = <i>había visto</i>, não <i>viera</i>.",
+      "atencao": "Falso amigo: <b>fizera</b> (= tinha feito) não é o subjuntivo <i>hiciera</i>."
+     },
+     {
+      "type": "fill",
+      "title": "Antes de quê?",
+      "lead": "Escolha a forma adequada e confira a explicação.",
+      "items": [
+       {
+        "t": "Quando chegamos, o filme já ___.",
+        "o": [
+         "começou",
+         "tinha começado",
+         "começava"
+        ],
+        "a": 1,
+        "c": "Começou antes da chegada."
+       },
+       {
+        "t": "Ele nunca ___ o mar antes daquela viagem.",
+        "o": [
+         "tinha visto",
+         "viu",
+         "vê"
+        ],
+        "a": 0,
+        "c": "Experiência anterior."
+       },
+       {
+        "t": "Ela ___ tudo quando o chefe chegou. (literário)",
+        "o": [
+         "dissera",
+         "dirá",
+         "diga"
+        ],
+        "a": 0,
+        "c": "Dissera = tinha dito."
+       }
+      ]
+     },
+     {
+      "type": "role",
+      "title": "O que tinha acontecido?",
+      "lead": "Cada grupo recebe um final de história e inventa o que tinha acontecido antes.",
+      "cards": [
+       "Final: “Quando a polícia chegou, a loja estava vazia.”",
+       "Expliquem: Os ladrões já tinham… / O dono tinha…",
+       "Contem a história completa em ordem."
+      ],
+      "check": [
+       "Usei tinha + particípio.",
+       "Ordenei as ações.",
+       "Contei a história com conectores."
+      ]
+     }
+    ]
+   },
+   {
+    "antes_de": "fim",
+    "slides": [
+     {
+      "type": "cover",
+      "num": "Parte",
+      "subj": "Adjetivos eruditos (1)",
+      "gram": "boca → bucal · olho → ocular · cidade → urbano · chuva → pluvial",
+      "goal": "Reconhecer adjetivos de origem latina.",
+      "icon": "🎓",
+      "menu": "Adjetivos eruditos (1)",
+      "sec": true
+     },
+     {
+      "type": "explica",
+      "title": "Adjetivos eruditos",
+      "ctx": "Higiene <b>bucal</b> (da boca), doença <b>ocular</b> (dos olhos), transporte <b>fluvial</b> (de rio).",
+      "regra": "<p>Muitos substantivos comuns têm um adjetivo “erudito”, vindo do latim, usado em textos técnicos e formais: dor <b>abdominal</b>, área <b>rural</b>, impressão <b>digital</b>.</p>",
+      "tabela": "<table class='conj'><tr><th>substantivo</th><th>adjetivo erudito</th></tr><tr><td>boca</td><td>bucal / oral</td></tr><tr><td>olho</td><td>ocular</td></tr><tr><td>orelha</td><td>auricular</td></tr><tr><td>nariz</td><td>nasal</td></tr><tr><td>dedo</td><td>digital</td></tr><tr><td>cabelo</td><td>capilar</td></tr><tr><td>cidade</td><td>urbano</td></tr><tr><td>campo</td><td>rural</td></tr><tr><td>chuva</td><td>pluvial</td></tr><tr><td>rio</td><td>fluvial</td></tr></table>",
+      "es": "Quase sempre são iguais ao espanhol: <i>bucal, ocular, urbano, rural, pluvial</i>. A dificuldade é saber o substantivo popular correspondente.",
+      "atencao": "Em português: <b>impressão digital</b> (<i>huella dactilar</i>)."
+     },
+     {
+      "type": "match",
+      "title": "Popular ↔ erudito",
+      "lead": "Associe os pares.",
+      "pairs": [
+       [
+        "da boca",
+        "bucal"
+       ],
+       [
+        "dos olhos",
+        "ocular"
+       ],
+       [
+        "do cabelo",
+        "capilar"
+       ],
+       [
+        "da cidade",
+        "urbano"
+       ],
+       [
+        "da chuva",
+        "pluvial"
+       ],
+       [
+        "do rio",
+        "fluvial"
+       ]
+      ]
+     },
+     {
+      "type": "reveal",
+      "title": "Na farmácia e no jornal",
+      "lead": "Diga com o adjetivo erudito.",
+      "items": [
+       {
+        "q": "Um creme para o cabelo.",
+        "a": "Um creme capilar."
+       },
+       {
+        "q": "Água da chuva.",
+        "a": "Água pluvial."
+       },
+       {
+        "q": "Transporte pelos rios da Amazônia.",
+        "a": "Transporte fluvial."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "via1-unidade5": {
+  "novas": [
+   {
+    "antes_de": "fim",
+    "slides": [
+     {
+      "type": "cover",
+      "num": "Parte",
+      "subj": "Conjunções condicionais",
+      "gram": "se · caso · desde que · contanto que · a menos que · a não ser que",
+      "goal": "Expressar condições com o modo adequado.",
+      "icon": "🔑",
+      "menu": "Conjunções condicionais",
+      "sec": true
+     },
+     {
+      "type": "explica",
+      "title": "Condições",
+      "ctx": "Vou à festa <b>desde que</b> você <b>vá</b> comigo. <b>Caso</b> chova, a festa <b>será</b> no salão.",
+      "regra": "<p><b>se</b> + futuro do subjuntivo (se chover) ou imperfeito (se chovesse).</p><p><b>caso, desde que, contanto que, a menos que, a não ser que</b> + presente ou imperfeito do subjuntivo: caso <b>chova</b>; a menos que <b>chova</b>.</p>",
+      "tabela": "<table class='conj'><tr><th>conjunção</th><th>exemplo</th><th>espanhol</th></tr><tr><td>se</td><td>Se chover, fico.</td><td>Si llueve…</td></tr><tr><td>caso</td><td>Caso chova, fico.</td><td>En caso de que llueva…</td></tr><tr><td>desde que</td><td>Vou, desde que você vá.</td><td>siempre que vayas</td></tr><tr><td>a menos que</td><td>Vou, a menos que chova.</td><td>a menos que llueva</td></tr></table>",
+      "es": "Atenção a <b>se</b>: com futuro, o português usa o futuro do subjuntivo (<i>si llueve</i> → <b>se chover</b>). <b>Desde que</b> com subjuntivo = condição; com indicativo = tempo (<i>desde que</i>).",
+      "atencao": "<s>Caso chover</s> → caso <b>chova</b>. <s>Se chove amanhã</s> → se <b>chover</b> amanhã."
+     },
+     {
+      "type": "fill",
+      "title": "Que condição?",
+      "lead": "Escolha a forma adequada e confira a explicação.",
+      "items": [
+       {
+        "t": "Caso você ___ atrasado, me avise.",
+        "o": [
+         "está",
+         "esteja",
+         "estiver"
+        ],
+        "a": 1,
+        "c": "Caso + presente do subjuntivo."
+       },
+       {
+        "t": "Se ___ tempo, vamos ao Pantanal.",
+        "o": [
+         "tivermos",
+         "temos",
+         "tenhamos"
+        ],
+        "a": 0,
+        "c": "Se + futuro do subjuntivo."
+       },
+       {
+        "t": "Empresto o carro desde que você ___ cuidado.",
+        "o": [
+         "tem",
+         "tenha",
+         "tiver"
+        ],
+        "a": 1,
+        "c": "Desde que (condição) + subjuntivo."
+       },
+       {
+        "t": "Não vou, a menos que ela me ___.",
+        "o": [
+         "convida",
+         "convide",
+         "convidar"
+        ],
+        "a": 1,
+        "c": "A menos que + subjuntivo."
+       }
+      ]
+     },
+     {
+      "type": "role",
+      "title": "Negociação",
+      "lead": "Duas pessoas negociam uma viagem em grupo. Cada uma impõe condições.",
+      "cards": [
+       "Vou, desde que… / Topo, contanto que…",
+       "Caso…, a gente… / A menos que…",
+       "Fechem um acordo com três condições."
+      ],
+      "check": [
+       "Usei pelo menos três conjunções.",
+       "Usei o subjuntivo depois delas.",
+       "Chegamos a um acordo."
+      ]
+     }
+    ]
+   },
+   {
+    "antes_de": "fim",
+    "slides": [
+     {
+      "type": "cover",
+      "num": "Parte",
+      "subj": "Levar e trazer, ir e vir",
+      "gram": "o ponto de vista de quem fala",
+      "goal": "Escolher o verbo de movimento pelo lugar de quem fala.",
+      "icon": "🧳",
+      "menu": "Levar e trazer, ir e vir",
+      "sec": true
+     },
+     {
+      "type": "explica",
+      "title": "Levar, trazer, ir, vir",
+      "ctx": "(Em casa, ao telefone) — <b>Venha</b> jantar aqui e <b>traga</b> o vinho! — <b>Vou</b>, sim, e <b>levo</b> também a sobremesa.",
+      "regra": "<p><b>vir / trazer</b>: movimento <b>para o lugar de quem fala</b> (para cá).</p><p><b>ir / levar</b>: movimento <b>para outro lugar</b> (para lá).</p><p>Ao responder a um convite, quem fala está em outro lugar: <i>— Vem aqui? — <b>Vou</b>!</i> (e não “venho”).</p>",
+      "tabela": "<table class='conj'><tr><th>para cá</th><th>para lá</th></tr><tr><td>vir</td><td>ir</td></tr><tr><td>trazer</td><td>levar</td></tr><tr><td>Venha à minha casa!</td><td>Vou à sua casa.</td></tr><tr><td>Traga o livro.</td><td>Levo o livro.</td></tr></table>",
+      "es": "Em espanhol se diz <i>¡Ya voy!</i> e em português também <b>Já vou!</b>. Mas em espanhol se diz <i>te llevo el libro</i> e em português <b>levo</b> para você (não “trago”).",
+      "atencao": "Resposta a “Vem cá!”: <b>Já vou!</b> (<s>Já venho</s> = vou e volto)."
+     },
+     {
+      "type": "mc",
+      "title": "Qual verbo?",
+      "lead": "Escolha a opção adequada.",
+      "items": [
+       {
+        "q": "Você está em casa e liga para quem está no mercado: “Amor, ___ pão quando voltar!”",
+        "o": [
+         "traga",
+         "leve",
+         "vá"
+        ],
+        "a": 0,
+        "c": "O pão vem para onde você está (casa): traga."
+       },
+       {
+        "q": "O amigo convida: “Vem para a festa?” Você responde:",
+        "o": [
+         "Venho!",
+         "Vou!",
+         "Trago!"
+        ],
+        "a": 1,
+        "c": "Você vai para o lugar do outro: vou."
+       },
+       {
+        "q": "No restaurante, ao garçom: “Pode ___ a conta, por favor?”",
+        "o": [
+         "levar",
+         "trazer",
+         "ir"
+        ],
+        "a": 1,
+        "c": "A conta vem para você: trazer."
+       }
+      ]
+     },
+     {
+      "type": "reveal",
+      "title": "Para cá ou para lá?",
+      "lead": "Responda como na situação.",
+      "items": [
+       {
+        "q": "Seu chefe diz: “Venha à minha sala.” Você responde:",
+        "a": "Já vou!"
+       },
+       {
+        "q": "Você convida um amigo para sua casa: peça que ele traga algo.",
+        "a": "Vem jantar aqui e traz um refrigerante?"
+       },
+       {
+        "q": "O amigo pergunta o que você vai levar para a praia.",
+        "a": "Vou levar protetor, canga e guarda-sol."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "antes_de": "fim",
+    "slides": [
+     {
+      "type": "cover",
+      "num": "Parte",
+      "subj": "Relativos variáveis",
+      "gram": "o qual · a qual · os quais · cujo · quanto · onde × aonde",
+      "goal": "Usar relativos formais na escrita.",
+      "icon": "🔗",
+      "menu": "Relativos variáveis",
+      "sec": true
+     },
+     {
+      "type": "explica",
+      "title": "Relativos variáveis",
+      "ctx": "A reunião, <b>na qual</b> se discutiu o projeto, durou três horas. Tudo <b>quanto</b> disse era verdade.",
+      "regra": "<p><b>o qual / a qual / os quais / as quais</b>: concordam com o antecedente; usados depois de preposições longas ou para evitar ambiguidade: a empresa <b>para a qual</b> trabalho.</p><p><b>quanto(s)</b> depois de tudo, todos: tudo <b>quanto</b> sei. <b>onde</b> = em que (lugar fixo); <b>aonde</b> = para onde (movimento): o lugar <b>aonde</b> vou.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>la empresa para la cual trabajo</td><td>a empresa para a qual trabalho</td></tr><tr><td>todo cuanto sé</td><td>tudo quanto sei</td></tr><tr><td>¿Adónde vas?</td><td>Aonde você vai?</td></tr></table>",
+      "es": "Iguais a <i>el cual, cuanto, adonde</i>.",
+      "atencao": "<b>Onde</b> com movimento é comum na fala, mas na escrita: <b>aonde</b> você vai?"
+     },
+     {
+      "type": "fill",
+      "title": "O qual, a qual, aonde…",
+      "lead": "Escolha a forma adequada e confira a explicação.",
+      "items": [
+       {
+        "t": "A cidade ___ nasci fica no Pantanal.",
+        "o": [
+         "na qual",
+         "o qual",
+         "aonde"
+        ],
+        "a": 0,
+        "c": "Nascer em → em que / na qual."
+       },
+       {
+        "t": "Os amigos com ___ viajei são de Cuiabá.",
+        "o": [
+         "os quais",
+         "as quais",
+         "o qual"
+        ],
+        "a": 0,
+        "c": "Amigos: masculino plural."
+       },
+       {
+        "t": "___ vocês vão nas férias?",
+        "o": [
+         "Onde",
+         "Aonde",
+         "Donde"
+        ],
+        "a": 1,
+        "c": "Movimento: aonde."
+       },
+       {
+        "t": "Fiz tudo ___ pude.",
+        "o": [
+         "quanto",
+         "cujo",
+         "qual"
+        ],
+        "a": 0,
+        "c": "Tudo quanto."
+       }
+      ]
+     },
+     {
+      "type": "role",
+      "title": "Escrevendo com elegância",
+      "lead": "Em dupla, unam as frases com um relativo formal.",
+      "cards": [
+       "A empresa é brasileira. Trabalho para a empresa. → A empresa para a qual trabalho…",
+       "Visitei o museu. No museu há obras de Portinari.",
+       "Criem duas frases próprias e troquem com outra dupla."
+      ],
+      "check": [
+       "Usei o qual / a qual com preposição.",
+       "Usei aonde com movimento.",
+       "As frases ficaram claras."
+      ]
+     }
+    ]
+   },
+   {
+    "antes_de": "fim",
+    "slides": [
+     {
+      "type": "cover",
+      "num": "Parte",
+      "subj": "Adjetivos eruditos (2)",
+      "gram": "semanal · mensal · paterno · fraterno · bovino · canino",
+      "goal": "Ampliar o vocabulário formal.",
+      "icon": "📚",
+      "menu": "Adjetivos eruditos (2)",
+      "sec": true
+     },
+     {
+      "type": "match",
+      "title": "Popular ↔ erudito (2)",
+      "lead": "Associe. A maioria é igual ao espanhol: semanal, mensual→mensal, paterno, fraterno.",
+      "pairs": [
+       [
+        "da semana",
+        "semanal"
+       ],
+       [
+        "do mês",
+        "mensal"
+       ],
+       [
+        "do pai",
+        "paterno"
+       ],
+       [
+        "do irmão",
+        "fraterno"
+       ],
+       [
+        "do boi",
+        "bovino"
+       ],
+       [
+        "do cão",
+        "canino"
+       ]
+      ]
+     },
+     {
+      "type": "reveal",
+      "title": "Use o adjetivo",
+      "lead": "Diga de forma mais formal.",
+      "items": [
+       {
+        "q": "A reunião de todo mês.",
+        "a": "A reunião mensal."
+       },
+       {
+        "q": "O amor de irmão.",
+        "a": "O amor fraterno."
+       },
+       {
+        "q": "A carne de boi.",
+        "a": "A carne bovina."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "antes_de": "fim",
+    "slides": [
+     {
+      "type": "cover",
+      "num": "Parte",
+      "subj": "Política e sociedade",
+      "gram": "dar opinião · argumentar · discordar com respeito",
+      "goal": "Debater um tema social com argumentos.",
+      "icon": "🗳️",
+      "menu": "Política e sociedade",
+      "sec": true
+     },
+     {
+      "type": "role",
+      "title": "Debate: voto obrigatório",
+      "lead": "No Brasil o voto é obrigatório dos 18 aos 70 anos. A turma se divide em dois grupos.",
+      "cards": [
+       "Grupo A defende o voto obrigatório; grupo B, o voto facultativo.",
+       "Usem: Em primeiro lugar… Além disso… Por outro lado… Portanto…",
+       "Cada grupo responde a um argumento do outro: Concordo em parte, mas…"
+      ],
+      "check": [
+       "Usei organizadores do discurso.",
+       "Usei caso / desde que para condições.",
+       "Discordei com respeito."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "via1-unidade6": {
+  "novas": [
+   {
+    "antes_de": "fim",
+    "slides": [
+     {
+      "type": "cover",
+      "num": "Parte",
+      "subj": "Tempos compostos do subjuntivo",
+      "gram": "tenha feito · tivesse feito · tiver feito",
+      "goal": "Usar os tempos compostos do subjuntivo.",
+      "icon": "🧩",
+      "menu": "Tempos compostos do subjuntivo",
+      "sec": true
+     },
+     {
+      "type": "explica",
+      "title": "Tempos compostos do subjuntivo",
+      "ctx": "Espero que você <b>tenha recebido</b> o currículo. Se eu <b>tivesse sabido</b>, teria ajudado. Quando você <b>tiver terminado</b>, me avise.",
+      "regra": "<p><b>tenha</b> + particípio: passado com expectativa ou dúvida (Duvido que ele tenha saído).</p><p><b>tivesse</b> + particípio: hipótese no passado (Se tivesse…, teria…).</p><p><b>tiver</b> + particípio: ação futura terminada antes de outra (Quando tiver lido, devolva).</p>",
+      "tabela": "<table class='conj'><tr><th>tempo</th><th>forma</th><th>espanhol</th></tr><tr><td>perfeito do subj.</td><td>que eu tenha feito</td><td>que haya hecho</td></tr><tr><td>mais-que-perf. do subj.</td><td>se eu tivesse feito</td><td>si hubiera hecho</td></tr><tr><td>futuro composto do subj.</td><td>quando eu tiver feito</td><td>cuando haya hecho</td></tr></table>",
+      "es": "O espanhol usa <i>haber</i>; o português usa <b>ter</b>. <i>Cuando haya terminado</i> → quando <b>tiver</b> terminado (não existe correspondente com futuro no espanhol).",
+      "atencao": "<s>Quando eu ter terminado</s> → quando eu <b>tiver</b> terminado."
+     },
+     {
+      "type": "fill",
+      "title": "Tenha, tivesse ou tiver?",
+      "lead": "Escolha a forma adequada e confira a explicação.",
+      "items": [
+       {
+        "t": "Tomara que a entrevista ___ ido bem.",
+        "o": [
+         "tenha",
+         "tivesse",
+         "tiver"
+        ],
+        "a": 0,
+        "c": "Expectativa sobre o passado."
+       },
+       {
+        "t": "Se eu ___ estudado, teria passado.",
+        "o": [
+         "tenha",
+         "tivesse",
+         "tiver"
+        ],
+        "a": 1,
+        "c": "Hipótese sobre o passado."
+       },
+       {
+        "t": "Assim que vocês ___ acabado, podem sair.",
+        "o": [
+         "tenham",
+         "tivessem",
+         "tiverem"
+        ],
+        "a": 2,
+        "c": "Futuro terminado."
+       },
+       {
+        "t": "Duvido que ele ___ lido o contrato.",
+        "o": [
+         "tenha",
+         "tiver",
+         "teria"
+        ],
+        "a": 0,
+        "c": "Dúvida sobre o passado."
+       }
+      ]
+     },
+     {
+      "type": "role",
+      "title": "A entrevista de emprego",
+      "lead": "Um candidato acabou de fazer uma entrevista e conversa com um amigo.",
+      "cards": [
+       "Amigo: Espero que você tenha… / Tomara que eles tenham…",
+       "Candidato: Se eu tivesse… / Acho que deveria ter…",
+       "Planejem: Quando eu tiver recebido a resposta, vou…"
+      ],
+      "check": [
+       "Usei tenha + particípio.",
+       "Usei tivesse + particípio.",
+       "Usei tiver + particípio."
+      ]
+     }
+    ]
+   },
+   {
+    "antes_de": "fim",
+    "slides": [
+     {
+      "type": "cover",
+      "num": "Parte",
+      "subj": "Irregulares da 3ª conjugação",
+      "gram": "dormir: durmo · subir: sobe · fugir: foge · preferir: prefiro · sentir: sinto",
+      "goal": "Conjugar verbos em -ir com mudança de vogal.",
+      "icon": "🔄",
+      "menu": "Irregulares da 3ª conjugação",
+      "sec": true
+     },
+     {
+      "type": "explica",
+      "title": "Verbos em -ir que mudam a vogal",
+      "ctx": "Eu <b>durmo</b> cedo, mas meu irmão <b>dorme</b> tarde. Ele <b>sobe</b> de elevador; eu <b>subo</b> de escada.",
+      "regra": "<p><b>e → i</b> na forma <b>eu</b> (e em todo o presente do subjuntivo): preferir → prefiro; sentir → sinto; servir → sirvo; vestir → visto; seguir → sigo; mentir → minto.</p><p><b>o → u</b> na forma eu: dormir → durmo; cobrir → cubro; tossir → tusso.</p><p><b>u → o</b> nas formas ele/eles: subir → sobe, sobem; fugir → foge, fogem; sacudir → sacode.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>dormir</th><th>preferir</th><th>subir</th><th>fugir</th></tr><tr><td>eu</td><td>durmo</td><td>prefiro</td><td>subo</td><td>fujo</td></tr><tr><td>você / ele</td><td>dorme</td><td>prefere</td><td>sobe</td><td>foge</td></tr><tr><td>nós</td><td>dormimos</td><td>preferimos</td><td>subimos</td><td>fugimos</td></tr><tr><td>eles</td><td>dormem</td><td>preferem</td><td>sobem</td><td>fogem</td></tr></table>",
+      "es": "O espanhol faz ditongo (<i>duermo, prefiero, siento</i>); o português muda só a vogal: <b>durmo, prefiro, sinto</b>. E <i>sube</i> → <b>sobe</b>, <i>huye</i> → <b>foge</b>.",
+      "atencao": "<s>Ele sube</s> → ele <b>sobe</b>; <s>eu dormo</s> → eu <b>durmo</b>."
+     },
+     {
+      "type": "fill",
+      "title": "Conjugue",
+      "lead": "Escolha a forma adequada e confira a explicação.",
+      "items": [
+       {
+        "t": "Eu sempre ___ oito horas por noite. (dormir)",
+        "o": [
+         "dormo",
+         "durmo",
+         "duermo"
+        ],
+        "a": 1,
+        "c": "o → u: durmo."
+       },
+       {
+        "t": "O preço da gasolina ___ todo mês. (subir)",
+        "o": [
+         "sube",
+         "sobe",
+         "subi"
+        ],
+        "a": 1,
+        "c": "u → o: sobe."
+       },
+       {
+        "t": "Eu ___ café a chá. (preferir)",
+        "o": [
+         "prefero",
+         "prefiro",
+         "prefiero"
+        ],
+        "a": 1,
+        "c": "e → i: prefiro."
+       },
+       {
+        "t": "O gato ___ quando vê o cachorro. (fugir)",
+        "o": [
+         "fuge",
+         "foge",
+         "fuje"
+        ],
+        "a": 1,
+        "c": "u → o e g: foge."
+       }
+      ]
+     },
+     {
+      "type": "reveal",
+      "title": "Seus hábitos",
+      "lead": "Responda com os verbos da parte.",
+      "items": [
+       {
+        "q": "Quantas horas você dorme? E no fim de semana?",
+        "a": "Durmo sete horas; no fim de semana, durmo mais."
+       },
+       {
+        "q": "Você sobe de escada ou de elevador?",
+        "a": "Subo de escada: é exercício!"
+       },
+       {
+        "q": "O que você prefere: trabalhar de casa ou no escritório?",
+        "a": "Prefiro… porque…"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "antes_de": "fim",
+    "slides": [
+     {
+      "type": "cover",
+      "num": "Parte",
+      "subj": "Trabalho e emprego",
+      "gram": "A revolução que liquidou o emprego · trabalho e tecnologia",
+      "goal": "Discutir as mudanças no mundo do trabalho.",
+      "icon": "💼",
+      "menu": "Trabalho e emprego",
+      "sec": true
+     },
+     {
+      "type": "role",
+      "title": "O emprego do futuro",
+      "lead": "O livro (Unidade 6) discute como a tecnologia mudou o emprego. Debatam em grupo.",
+      "cards": [
+       "Que profissões desapareceram? Quais vão desaparecer?",
+       "Se você pudesse escolher hoje, que profissão teria? Por quê?",
+       "Quando vocês tiverem 60 anos, como será o trabalho?"
+      ],
+      "check": [
+       "Usei vocabulário de trabalho.",
+       "Usei hipóteses (se pudesse…).",
+       "Usei o futuro do subjuntivo (quando tiverem…)."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "via1-unidade7": {
+  "novas": [
+   {
+    "antes_de": "fim",
+    "slides": [
+     {
+      "type": "cover",
+      "num": "Parte",
+      "subj": "Discurso indireto",
+      "gram": "disse que · perguntou se · pediu que · tempos e advérbios",
+      "goal": "Relatar o que alguém disse.",
+      "icon": "🗨️",
+      "menu": "Discurso indireto",
+      "sec": true
+     },
+     {
+      "type": "explica",
+      "title": "Discurso indireto",
+      "ctx": "O médico disse: “<b>Volte</b> amanhã.” → O médico <b>pediu que</b> eu <b>voltasse</b> <b>no dia seguinte</b>.",
+      "regra": "<p>Ao relatar, mudam: o <b>tempo verbal</b> (presente → imperfeito; perfeito → mais-que-perfeito; futuro → futuro do pretérito; imperativo → imperfeito do subjuntivo), as <b>pessoas</b> e as marcas de <b>tempo e lugar</b> (hoje → naquele dia; aqui → lá; este → aquele).</p><p>Verbos introdutores: dizer, afirmar, contar, explicar, perguntar (se), pedir (que), mandar, sugerir.</p>",
+      "tabela": "<table class='conj'><tr><th>direto</th><th>indireto</th></tr><tr><td>“Estou cansado.”</td><td>Disse que estava cansado.</td></tr><tr><td>“Fiz o trabalho.”</td><td>Disse que tinha feito o trabalho.</td></tr><tr><td>“Vou amanhã.”</td><td>Disse que ia no dia seguinte.</td></tr><tr><td>“Feche a porta!”</td><td>Pediu que eu fechasse a porta.</td></tr></table>",
+      "es": "As regras são as mesmas do espanhol (<i>dijo que estaba cansado</i>).",
+      "atencao": "Pergunta sim/não: perguntou <b>se</b>… (<i>preguntó si…</i>)."
+     },
+     {
+      "type": "fill",
+      "title": "Passe para o indireto",
+      "lead": "Escolha a forma adequada e confira a explicação.",
+      "items": [
+       {
+        "t": "“Eu moro aqui.” → Ele disse que ___ lá.",
+        "o": [
+         "mora",
+         "morava",
+         "morasse"
+        ],
+        "a": 1,
+        "c": "Presente → imperfeito."
+       },
+       {
+        "t": "“Vou viajar.” → Ela contou que ___ viajar.",
+        "o": [
+         "ia",
+         "vai",
+         "foi"
+        ],
+        "a": 0,
+        "c": "Ir (presente) → ia."
+       },
+       {
+        "t": "“Escreva o relatório!” → O chefe pediu que eu ___ o relatório.",
+        "o": [
+         "escrevo",
+         "escrevesse",
+         "escrevi"
+        ],
+        "a": 1,
+        "c": "Imperativo → imperfeito do subjuntivo."
+       },
+       {
+        "t": "“Você já almoçou?” → Perguntou ___ eu já tinha almoçado.",
+        "o": [
+         "que",
+         "se",
+         "quando"
+        ],
+        "a": 1,
+        "c": "Pergunta sim/não: se."
+       }
+      ]
+     },
+     {
+      "type": "role",
+      "title": "Fofoca do escritório",
+      "lead": "Em trios: A diz uma frase a B; B conta para C o que A disse; C reage.",
+      "cards": [
+       "A: “Vou pedir demissão amanhã!”",
+       "B para C: Sabe o que o A me disse? Disse que ia pedir…",
+       "C: Não acredito! Ele disse mesmo que…?"
+      ],
+      "check": [
+       "Mudei o tempo verbal.",
+       "Mudei os advérbios (amanhã → no dia seguinte).",
+       "Usei verbos introdutores variados."
+      ]
+     }
+    ]
+   },
+   {
+    "antes_de": "fim",
+    "slides": [
+     {
+      "type": "cover",
+      "num": "Parte",
+      "subj": "Crase",
+      "gram": "a + a = à · às três horas · à direita · vou à Bahia × vou a Recife",
+      "goal": "Saber quando usar o acento grave.",
+      "icon": "à",
+      "menu": "Crase",
+      "sec": true
+     },
+     {
+      "type": "explica",
+      "title": "Crase: quando usar à",
+      "ctx": "Vou <b>à</b> praia <b>às</b> três horas. Depois, vou <b>a</b> Recife e <b>à</b> Bahia.",
+      "regra": "<p>A crase é a junção da preposição <b>a</b> + artigo <b>a</b>: vou a + a praia = vou <b>à</b> praia.</p><p>Use antes de palavra <b>feminina</b> que aceita artigo, nas <b>horas</b> (às 8h), em expressões (<b>à</b> direita, <b>à</b> noite, <b>às</b> vezes, <b>à</b> moda brasileira).</p><p>Não use antes de masculino (a pé), verbo (a partir de), pronomes pessoais (a ela), cidades sem artigo (a Recife).</p><p>Truque: troque por um masculino: vou <b>ao</b> mercado → vou <b>à</b> feira.</p>",
+      "tabela": "<table class='conj'><tr><th>com crase</th><th>sem crase</th></tr><tr><td>vou à praia</td><td>vou a pé</td></tr><tr><td>às duas horas</td><td>a partir de hoje</td></tr><tr><td>à direita</td><td>a ela</td></tr><tr><td>vou à Bahia (volto da Bahia)</td><td>vou a Recife (volto de Recife)</td></tr></table>",
+      "es": "É como o <i>al</i> do espanhol (<i>a + el</i>), mas no feminino: <i>voy a la playa</i> → vou <b>à</b> praia.",
+      "atencao": "<s>Às vezes</s> leva crase; <s>a vezes</s> não existe. Mas: <b>a</b> pé, <b>a</b> cavalo (masculino)."
+     },
+     {
+      "type": "fill",
+      "title": "À ou a?",
+      "lead": "Escolha a forma adequada e confira a explicação.",
+      "items": [
+       {
+        "t": "Vamos ___ festa no sábado?",
+        "o": [
+         "a",
+         "à",
+         "há"
+        ],
+        "a": 1,
+        "c": "a + a festa."
+       },
+       {
+        "t": "Cheguei ___ pé.",
+        "o": [
+         "a",
+         "à",
+         "há"
+        ],
+        "a": 0,
+        "c": "Pé é masculino."
+       },
+       {
+        "t": "A reunião começa ___ 14h.",
+        "o": [
+         "as",
+         "às",
+         "a"
+        ],
+        "a": 1,
+        "c": "Horas: às."
+       },
+       {
+        "t": "Ela foi ___ Salvador e depois ___ Bahia inteira.",
+        "o": [
+         "a / à",
+         "à / a",
+         "à / à"
+        ],
+        "a": 0,
+        "c": "Salvador sem artigo; a Bahia com artigo."
+       }
+      ]
+     },
+     {
+      "type": "reveal",
+      "title": "Explique a crase",
+      "lead": "Diga se tem crase e por quê (use o truque do masculino).",
+      "items": [
+       {
+        "q": "Fui ___ farmácia.",
+        "a": "à: fui ao mercado → fui à farmácia."
+       },
+       {
+        "q": "Comecei ___ estudar.",
+        "a": "a: antes de verbo não há artigo."
+       },
+       {
+        "q": "Dobre ___ esquerda.",
+        "a": "à: expressão feminina (à esquerda)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "antes_de": "fim",
+    "slides": [
+     {
+      "type": "cover",
+      "num": "Parte",
+      "subj": "Pintura e literatura brasileira",
+      "gram": "Tarsila do Amaral · Portinari · Lima Barreto · Machado de Assis",
+      "goal": "Falar de arte e interpretar uma obra.",
+      "icon": "🎨",
+      "menu": "Pintura e literatura brasileira",
+      "sec": true
+     },
+     {
+      "type": "role",
+      "title": "Uma obra, muitas leituras",
+      "lead": "O livro (Unidade 7) apresenta a pintura brasileira e um conto de Lima Barreto. Escolha uma obra (Abaporu, de Tarsila; Café, de Portinari…).",
+      "cards": [
+       "Descreva: Na pintura há… As cores são… A figura parece…",
+       "Interprete: Acho que a artista quis mostrar… / Isso me faz pensar em…",
+       "Compare com um artista do seu país."
+      ],
+      "check": [
+       "Descrevi a obra.",
+       "Dei uma interpretação pessoal.",
+       "Comparei culturas."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "via1-unidade8": {
+  "novas": [
+   {
+    "antes_de": "fim",
+    "slides": [
+     {
+      "type": "cover",
+      "num": "Parte",
+      "subj": "Verbos em -ear, -iar e -uir",
+      "gram": "passear: passeio · odiar: odeio · construir: constrói",
+      "goal": "Conjugar verbos com mudanças ortográficas.",
+      "icon": "🔤",
+      "menu": "Verbos em -ear, -iar e -uir",
+      "sec": true
+     },
+     {
+      "type": "explica",
+      "title": "Verbos em -ear, -iar e -uir",
+      "ctx": "No domingo eu <b>passeio</b> no parque. Eu <b>odeio</b> trânsito! A cidade <b>constrói</b> uma nova ciclovia.",
+      "regra": "<p><b>-ear</b> ganha <b>i</b> nas formas tônicas: passear → passe<b>i</b>o, passe<b>i</b>a, passeamos, passe<b>i</b>am (também: recear, frear, pentear).</p><p><b>-iar</b> são regulares (copio, estudo…), exceto <b>MARIO</b>: <b>M</b>ediar, <b>A</b>nsiar, <b>R</b>emediar, <b>I</b>ncendiar, <b>O</b>diar → odeio, medeia, anseia.</p><p><b>-uir</b>: construir → constr<b>ói</b>, constroem; incluir → inclui, incluem.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>passear</th><th>odiar</th><th>construir</th></tr><tr><td>eu</td><td>passeio</td><td>odeio</td><td>construo</td></tr><tr><td>você / ele</td><td>passeia</td><td>odeia</td><td>constrói</td></tr><tr><td>nós</td><td>passeamos</td><td>odiamos</td><td>construímos</td></tr><tr><td>eles</td><td>passeiam</td><td>odeiam</td><td>constroem</td></tr></table>",
+      "es": "<i>pasear → paseo</i>, mas em português <b>passeio</b> (com i). <i>Odio</i> → <b>odeio</b>.",
+      "atencao": "<s>Eu passeo</s> → eu <b>passeio</b>; <s>eu odio</s> → eu <b>odeio</b>."
+     },
+     {
+      "type": "fill",
+      "title": "Conjugue",
+      "lead": "Escolha a forma adequada e confira a explicação.",
+      "items": [
+       {
+        "t": "Todo sábado nós ___ na orla. (passear)",
+        "o": [
+         "passeamos",
+         "passeiamos",
+         "pasemos"
+        ],
+        "a": 0,
+        "c": "Nós não é tônico: passeamos."
+       },
+       {
+        "t": "Eu ___ acordar cedo. (odiar)",
+        "o": [
+         "odio",
+         "odeio",
+         "odeo"
+        ],
+        "a": 1,
+        "c": "MARIO: odeio."
+       },
+       {
+        "t": "O motorista ___ de repente. (frear)",
+        "o": [
+         "freia",
+         "frea",
+         "frena"
+        ],
+        "a": 0,
+        "c": "-ear: freia."
+       },
+       {
+        "t": "Eles ___ casas populares. (construir)",
+        "o": [
+         "construem",
+         "constroem",
+         "construyem"
+        ],
+        "a": 1,
+        "c": "constroem."
+       }
+      ]
+     },
+     {
+      "type": "reveal",
+      "title": "O que você…?",
+      "lead": "Responda com o verbo.",
+      "items": [
+       {
+        "q": "Onde você passeia no fim de semana?",
+        "a": "Passeio no parque / no shopping / na praia."
+       },
+       {
+        "q": "O que você odeia fazer?",
+        "a": "Odeio lavar louça."
+       },
+       {
+        "q": "O que você anseia para este ano?",
+        "a": "Anseio por uma viagem / um novo emprego."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "antes_de": "fim",
+    "slides": [
+     {
+      "type": "cover",
+      "num": "Parte",
+      "subj": "Infinitivo pessoal",
+      "gram": "para fazermos · sem saberem · ao chegarmos",
+      "goal": "Usar o infinitivo flexionado.",
+      "icon": "🧑‍🤝‍🧑",
+      "menu": "Infinitivo pessoal",
+      "sec": true
+     },
+     {
+      "type": "explica",
+      "title": "Infinitivo pessoal (revisão)",
+      "ctx": "Os tropeiros paravam nas pousadas <b>para descansarem</b>. <b>Ao chegarmos</b>, vimos a estrada antiga.",
+      "regra": "<p>O infinitivo recebe terminação de pessoa (-mos, -em) quando tem <b>sujeito próprio</b> ou quando queremos deixar o sujeito claro: para <b>eles</b> entenderem; antes de <b>sairmos</b>.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>falar</th><th>fazer</th></tr><tr><td>eu</td><td>falar</td><td>fazer</td></tr><tr><td>você / ele</td><td>falar</td><td>fazer</td></tr><tr><td>nós</td><td>falarmos</td><td>fazermos</td></tr><tr><td>eles</td><td>falarem</td><td>fazerem</td></tr></table>",
+      "es": "Sem equivalente no espanhol: <i>antes de que salgamos</i> → <b>antes de sairmos</b>; <i>al llegar nosotros</i> → <b>ao chegarmos</b>.",
+      "atencao": "Depois de verbos como querer, poder, dever não se flexiona: Eles <b>querem sair</b> (não “saírem”)."
+     },
+     {
+      "type": "fill",
+      "title": "Flexionar ou não?",
+      "lead": "Escolha a forma adequada e confira a explicação.",
+      "items": [
+       {
+        "t": "O professor explicou tudo para os alunos ___.",
+        "o": [
+         "entender",
+         "entenderem",
+         "entendam"
+        ],
+        "a": 1,
+        "c": "Sujeito próprio: os alunos."
+       },
+       {
+        "t": "Nós queremos ___ cedo.",
+        "o": [
+         "sair",
+         "sairmos",
+         "saímos"
+        ],
+        "a": 0,
+        "c": "Depois de querer: infinitivo simples."
+       },
+       {
+        "t": "Antes de ___, apaguem as luzes.",
+        "o": [
+         "sair",
+         "saírem",
+         "saiam"
+        ],
+        "a": 1,
+        "c": "Sujeito vocês: saírem."
+       },
+       {
+        "t": "É importante ___ a verdade. (nós)",
+        "o": [
+         "dizer",
+         "dizermos",
+         "digamos"
+        ],
+        "a": 1,
+        "c": "Sujeito nós explícito: dizermos."
+       }
+      ]
+     },
+     {
+      "type": "role",
+      "title": "Regras da casa",
+      "lead": "Em grupo, escrevam as regras de uma república de estudantes usando o infinitivo pessoal.",
+      "cards": [
+       "É proibido os moradores trazerem… / Para todos dormirem bem…",
+       "Antes de sairmos… / Depois de usarmos a cozinha…",
+       "Leiam para a turma; os colegas votam a regra mais justa."
+      ],
+      "check": [
+       "Usei o infinitivo pessoal.",
+       "Usei preposições (para, antes de, depois de).",
+       "Escrevi regras claras."
+      ]
+     }
+    ]
+   },
+   {
+    "antes_de": "fim",
+    "slides": [
+     {
+      "type": "cover",
+      "num": "Parte",
+      "subj": "Tu e você; do coloquial ao formal",
+      "gram": "tu vai × tu vais · a gente · tá · pra · cê",
+      "goal": "Reconhecer o registro informal e passar para o formal.",
+      "icon": "🎙️",
+      "menu": "Tu e você; do coloquial ao formal",
+      "sec": true
+     },
+     {
+      "type": "explica",
+      "title": "Tu, você e o registro",
+      "ctx": "(Sul) — <b>Tu</b> vai à festa? (formal: Tu vais…?) · (SP) — <b>Cê</b> vai? <b>Tá</b> bom, <b>a gente</b> se vê lá.",
+      "regra": "<p><b>Você</b> é o tratamento mais comum no Brasil. <b>Tu</b> se usa no Sul, no Norte e em partes do Nordeste, muitas vezes com o verbo da 3ª pessoa (tu vai).</p><p>Na fala é comum misturar: <i>Você sabe que eu <b>te</b> amo</i>.</p><p>Do coloquial ao formal: tá → está · pra → para · a gente → nós · cê → você · tô → estou · né → não é.</p>",
+      "tabela": "<table class='conj'><tr><th>coloquial</th><th>formal</th></tr><tr><td>Cê tá bem?</td><td>Você está bem?</td></tr><tr><td>A gente vai pra lá.</td><td>Nós vamos para lá.</td></tr><tr><td>Tô cansado, né?</td><td>Estou cansado, não é?</td></tr><tr><td>Tu vai?</td><td>Tu vais? / Você vai?</td></tr></table>",
+      "es": "<i>Tú</i> é informal em toda a América; no Brasil o informal geral é <b>você</b>. <i>Usted</i> → <b>o senhor / a senhora</b>.",
+      "atencao": "Na escrita formal, evite <i>pra, tá, a gente</i>."
+     },
+     {
+      "type": "reveal",
+      "title": "Reescreva no registro formal",
+      "lead": "Transforme as frases em um texto de jornal ou e-mail formal.",
+      "items": [
+       {
+        "q": "A gente tá preocupado com o trânsito.",
+        "a": "Nós estamos preocupados com o trânsito."
+       },
+       {
+        "q": "Cê pode mandar o arquivo pra mim?",
+        "a": "Você poderia enviar-me o arquivo? / Poderia enviar o arquivo para mim?"
+       },
+       {
+        "q": "Tô chegando, tá?",
+        "a": "Estou chegando, está bem?"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "via1-unidade9": {
+  "novas": [
+   {
+    "antes_de": "fim",
+    "slides": [
+     {
+      "type": "cover",
+      "num": "Parte",
+      "subj": "Para ou por?",
+      "gram": "para: destino, finalidade · por: causa, meio, lugar, troca",
+      "goal": "Escolher entre para e por.",
+      "icon": "🧭",
+      "menu": "Para ou por?",
+      "sec": true
+     },
+     {
+      "type": "explica",
+      "title": "Para ou por?",
+      "ctx": "Passei <b>pela</b> praia <b>para</b> ver os fogos. Fiz isso <b>por</b> você. Viajei <b>por</b> três dias.",
+      "regra": "<p><b>para</b>: destino (vou para o Rio), finalidade (estudo para passar), prazo (para segunda), opinião (para mim).</p><p><b>por</b>: causa (por amor), lugar de passagem (pela praia), meio (por e-mail), troca/preço (por R$ 10), agente da passiva (feito pelo autor), duração (por três dias).</p><p>por + o/a = <b>pelo / pela</b>.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>voy para Río</td><td>vou para o Rio</td></tr><tr><td>por la playa</td><td>pela praia</td></tr><tr><td>por correo</td><td>por e-mail</td></tr><tr><td>lo hice por ti</td><td>fiz por você</td></tr></table>",
+      "es": "A divisão é quase igual ao espanhol! Só lembre das contrações: <i>por el</i> → <b>pelo</b>, <i>por la</i> → <b>pela</b>.",
+      "atencao": "<s>Por o</s> → <b>pelo</b>; <s>por a</s> → <b>pela</b>."
+     },
+     {
+      "type": "fill",
+      "title": "Para, por, pelo ou pela?",
+      "lead": "Escolha a forma adequada e confira a explicação.",
+      "items": [
+       {
+        "t": "Comprei o vestido ___ cem reais.",
+        "o": [
+         "para",
+         "por",
+         "pelo"
+        ],
+        "a": 1,
+        "c": "Troca/preço."
+       },
+       {
+        "t": "O livro foi escrito ___ Machado de Assis.",
+        "o": [
+         "para",
+         "pelo",
+         "por o"
+        ],
+        "a": 1,
+        "c": "Agente da passiva: pelo."
+       },
+       {
+        "t": "Estou estudando ___ a prova de sexta.",
+        "o": [
+         "por",
+         "para",
+         "pela"
+        ],
+        "a": 1,
+        "c": "Finalidade."
+       },
+       {
+        "t": "Passamos ___ cidade sem parar.",
+        "o": [
+         "pela",
+         "para a",
+         "por a"
+        ],
+        "a": 0,
+        "c": "Lugar de passagem: pela."
+       }
+      ]
+     },
+     {
+      "type": "role",
+      "title": "Planejando o Réveillon",
+      "lead": "O livro (Unidade 9) mostra o Ano-Novo na praia, no Rio. Planejem a festa.",
+      "cards": [
+       "Para onde vamos? Para que levar…? ",
+       "Vamos passar por…? Pagamos por…?",
+       "Distribuam tarefas: Isto é para você…"
+      ],
+      "check": [
+       "Usei para com finalidade e destino.",
+       "Usei por/pelo/pela.",
+       "Organizei um plano."
+      ]
+     }
+    ]
+   },
+   {
+    "antes_de": "fim",
+    "slides": [
+     {
+      "type": "cover",
+      "num": "Parte",
+      "subj": "Voz passiva e orações reduzidas",
+      "gram": "foi feito · vendem-se · ao chegar · terminada a reunião",
+      "goal": "Variar a estrutura das frases.",
+      "icon": "✂️",
+      "menu": "Voz passiva e orações reduzidas",
+      "sec": true
+     },
+     {
+      "type": "explica",
+      "title": "Passiva e orações reduzidas",
+      "ctx": "<b>Ao chegar</b> à praia, vimos os fogos. <b>Terminada</b> a festa, <b>foram recolhidas</b> duas toneladas de lixo.",
+      "regra": "<p><b>Voz passiva</b>: ser + particípio (o lixo foi recolhido) ou verbo + se (recolheu-se o lixo). Verbos abundantes usam a forma curta: foi <b>aceito</b>, foi <b>entregue</b>, foi <b>preso</b>.</p><p><b>Orações reduzidas</b>: sem conjunção, com infinitivo, gerúndio ou particípio:</p><p>Quando cheguei → <b>Ao chegar</b> · Como estava cansado → <b>Estando cansado</b> · Depois que a reunião terminou → <b>Terminada a reunião</b>.</p>",
+      "tabela": "<table class='conj'><tr><th>desenvolvida</th><th>reduzida</th></tr><tr><td>Quando saí de casa, …</td><td>Ao sair de casa, …</td></tr><tr><td>Se estudar, você passa.</td><td>Estudando, você passa.</td></tr><tr><td>Depois que a aula terminou, …</td><td>Terminada a aula, …</td></tr></table>",
+      "es": "<i>Al llegar</i> → <b>ao chegar</b>: igual! O particípio no começo (<i>terminada la reunión</i>) também existe nas duas línguas.",
+      "atencao": "Particípio concorda: <b>terminadas</b> as aulas; <b>feito</b> o trabalho."
+     },
+     {
+      "type": "mc",
+      "title": "Qual é a reduzida?",
+      "lead": "Escolha a opção adequada.",
+      "items": [
+       {
+        "q": "Quando terminou o jogo, a torcida saiu.",
+        "o": [
+         "Terminado o jogo, a torcida saiu.",
+         "Terminando o jogo saiu.",
+         "Ao terminado o jogo…"
+        ],
+        "a": 0,
+        "c": "Particípio."
+       },
+       {
+        "q": "Como estava doente, faltou à aula.",
+        "o": [
+         "Estando doente, faltou à aula.",
+         "Ao doente, faltou.",
+         "Doente estando faltou-se."
+        ],
+        "a": 0,
+        "c": "Gerúndio."
+       },
+       {
+        "q": "O prêmio ___ ao vencedor. (entregar, passiva)",
+        "o": [
+         "foi entregado",
+         "foi entregue",
+         "foi entregando"
+        ],
+        "a": 1,
+        "c": "Com ser: forma curta."
+       }
+      ]
+     },
+     {
+      "type": "reveal",
+      "title": "Notícias curtas",
+      "lead": "Reescreva como manchete de jornal (passiva ou reduzida).",
+      "items": [
+       {
+        "q": "A polícia prendeu o suspeito ontem.",
+        "a": "Suspeito é preso pela polícia."
+       },
+       {
+        "q": "Quando a festa terminou, os garis limparam a praia.",
+        "a": "Terminada a festa, a praia foi limpa pelos garis."
+       },
+       {
+        "q": "Vendemos ingressos para o show.",
+        "a": "Vendem-se ingressos para o show."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "antes_de": "fim",
+    "slides": [
+     {
+      "type": "cover",
+      "num": "Parte",
+      "subj": "Provérbios",
+      "gram": "Quem tudo quer tudo perde · Em casa de ferreiro, espeto de pau",
+      "goal": "Entender e usar provérbios brasileiros.",
+      "icon": "🦉",
+      "menu": "Provérbios",
+      "sec": true
+     },
+     {
+      "type": "match",
+      "title": "Provérbio ↔ sentido",
+      "lead": "O texto inicial da Unidade 9 trabalha provérbios. Associe cada um ao sentido.",
+      "pairs": [
+       [
+        "Quem tudo quer tudo perde.",
+        "Quem é ambicioso demais acaba sem nada."
+       ],
+       [
+        "Em casa de ferreiro, espeto de pau.",
+        "Falta em casa o que a pessoa faz no trabalho."
+       ],
+       [
+        "Mais vale um pássaro na mão do que dois voando.",
+        "É melhor o certo do que o duvidoso."
+       ],
+       [
+        "De grão em grão, a galinha enche o papo.",
+        "Pouco a pouco se consegue muito."
+       ],
+       [
+        "Água mole em pedra dura, tanto bate até que fura.",
+        "Com persistência, tudo se consegue."
+       ]
+      ]
+     },
+     {
+      "type": "reveal",
+      "title": "E em espanhol?",
+      "lead": "Diga o provérbio equivalente em espanhol (e se há diferença).",
+      "items": [
+       {
+        "q": "Mais vale um pássaro na mão do que dois voando.",
+        "a": "Más vale pájaro en mano que cien volando (em português: dois voando)."
+       },
+       {
+        "q": "Em casa de ferreiro, espeto de pau.",
+        "a": "En casa de herrero, cuchillo de palo."
+       },
+       {
+        "q": "Quem não tem cão caça com gato.",
+        "a": "Si no hay pan, buenas son tortas / A falta de pan, buenas son tortas."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "via1-unidade10": {
+  "novas": [
+   {
+    "antes_de": "fim",
+    "slides": [
+     {
+      "type": "cover",
+      "num": "Parte",
+      "subj": "Transformar orações",
+      "gram": "embora + subj. ↔ apesar de + inf. · para que ↔ para + inf.",
+      "goal": "Reescrever frases com estruturas equivalentes.",
+      "icon": "🔁",
+      "menu": "Transformar orações",
+      "sec": true
+     },
+     {
+      "type": "explica",
+      "title": "Transformando orações",
+      "ctx": "<b>Embora</b> estivesse cansado, ele foi. = <b>Apesar de</b> estar cansado, ele foi.",
+      "regra": "<p>A mesma ideia pode ser dita de várias formas. Isso ajuda na redação e evita repetições.</p>",
+      "tabela": "<table class='conj'><tr><th>com conjunção (verbo conjugado)</th><th>com preposição (infinitivo)</th></tr><tr><td>Embora chova, vamos sair.</td><td>Apesar de chover, vamos sair.</td></tr><tr><td>Para que todos entendam, …</td><td>Para todos entenderem, …</td></tr><tr><td>Antes que você saia, …</td><td>Antes de você sair, …</td></tr><tr><td>Quando chegamos, …</td><td>Ao chegarmos, …</td></tr><tr><td>Porque estava doente, …</td><td>Por estar doente, …</td></tr></table>",
+      "es": "Funciona como no espanhol (<i>aunque llueva / a pesar de llover</i>), mas o português pode flexionar o infinitivo: <b>para todos entenderem</b>.",
+      "atencao": "<b>Embora</b> sempre com subjuntivo: <s>embora está</s> → embora <b>esteja</b>."
+     },
+     {
+      "type": "fill",
+      "title": "Reescreva mentalmente e escolha",
+      "lead": "Escolha a forma adequada e confira a explicação.",
+      "items": [
+       {
+        "t": "Apesar de ___ pouco tempo, terminamos. (ter, nós)",
+        "o": [
+         "termos",
+         "tenhamos",
+         "tivermos"
+        ],
+        "a": 0,
+        "c": "Apesar de + infinitivo pessoal."
+       },
+       {
+        "t": "Embora ___ cedo, o restaurante estava cheio.",
+        "o": [
+         "era",
+         "fosse",
+         "seja"
+        ],
+        "a": 1,
+        "c": "Embora + subjuntivo (passado)."
+       },
+       {
+        "t": "Falei devagar para vocês ___.",
+        "o": [
+         "entenderem",
+         "entendam",
+         "entendem"
+        ],
+        "a": 0,
+        "c": "Para + infinitivo pessoal."
+       },
+       {
+        "t": "___ chegar, ligue para mim.",
+        "o": [
+         "Ao",
+         "Embora",
+         "Para que"
+        ],
+        "a": 0,
+        "c": "Ao + infinitivo = quando."
+       }
+      ]
+     },
+     {
+      "type": "role",
+      "title": "Carta de leitor",
+      "lead": "O livro (Unidade 10) apresenta uma carta de leitor. Escrevam uma carta a um jornal sobre um problema da cidade.",
+      "cards": [
+       "Apresente o problema: Venho, por meio desta, manifestar…",
+       "Argumente: Embora… / Apesar de… / Além disso…",
+       "Proponha uma solução e feche: Portanto, solicito que… Atenciosamente,"
+      ],
+      "check": [
+       "Usei registro formal.",
+       "Transformei pelo menos uma oração (embora ↔ apesar de).",
+       "Organizei: problema, argumentos, solução."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "via1-unidade1": {
+  "inserir": [
+   {
+    "secao": "Argumentar",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "reveal",
+      "title": "Leituras do livro",
+      "lead": "Leia no livro (Unidade 1) os textos “Verso & Reverso” (p. 2), “Blitz”, de Fernando Sabino (p. 8), e “Em Minas, sinal aberto aos ladrões” (p. 17). Depois converse:",
+      "items": [
+       {
+        "q": "Em “Blitz”, o que acontece com o narrador? Como ele reage?",
+        "a": "Ele é parado numa blitz policial e se sente tratado como suspeito; reage com ironia e irritação."
+       },
+       {
+        "q": "Que problema do cotidiano urbano os textos mostram?",
+        "a": "Violência, insegurança, burocracia e a relação entre cidadão e autoridade."
+       },
+       {
+        "q": "Isso acontece no seu país? Dê sua opinião com organizadores: em primeiro lugar, além disso, portanto…",
+        "a": "Em primeiro lugar, … Além disso, … Portanto, …"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -84,28 +84,36 @@ P = {
    (r"formando verbos|formacao de palavras", 29, None), (r"como e que e|pausa|expresso", 31, None), (r"superlativ", 32, None),
    (r"pronuncia|\bx\b", 32, None), (r"regencia", 32, None), (r"mensage|interjei", 28, None)],
   "Unidade 3": [
+   (r"derivados de ver|prever", 51, None), (r"valor possessivo|possessivo", 51, None), (r"infancia|junina", 40, None), 
    (r"futuro do subjuntivo", 44, None), (r"contrac|todo|tudo", 44, None), (r"numer", 44, None), (r"transporte|locomoc", 44, None),
    (r"ter e derivados|derivados|compostos", 51, None), (r"sentido figurado|figurado", 54, None), (r"coletiv", 55, None),
    (r"regencia", 55, None), (r"simpatia|fe popular", 57, None)],
   "Unidade 4": [
+   (r"vir ou ver", 67, None), (r"mais-que-perfeito", 67, None), (r"erudito", 79, None), 
    (r"perfeito composto", 67, None), (r"lamentar|criticar|deveria ter", 67, None), (r"ir e vir|gerundio|vem vindo", 62, None),
    (r"expresso|giria|meme", 73, None), (r"indefinid|acabar", 75, None), (r"estilo|gradac|repetic", 62, None),
    (r"regencia", 79, None), (r"redac|dissertativ|temas de conversa|opini", 80, None)],
   "Unidade 5": [
+   (r"levar e trazer", 89, None), (r"relativos variaveis", 89, None), (r"erudito", 100, None), (r"politica", 84, None), 
    (r"se e caso|condicion", 89, None), (r"reclamar|gesto|comportamento", 102, None), (r"vir", 100, None), (r"\bpor\b|pôr", 100, None),
    (r"haver|fazer|impesso", 103, None), (r"regencia", 103, None)],
   "Unidade 6": [
+   (r"tempos compostos", 113, None), (r"3a conjugacao|irregulares da 3", 113, None), (r"trabalho e emprego", 126, None), 
    (r"situar no tempo|daqui a|\bha\b|o tempo", 113, None), (r"expresso|familiares|dia a dia", 120, None), (r"progredir", 121, None),
    (r"adverbio", 123, None), (r"regencia", 123, None)],
   "Unidade 7": [
+   (r"discurso indireto", 134, None), (r"crase", 134, None), (r"pintura|literatura", 142, None), 
    (r"ocio|cuidado", 151, None), (r"dizer|pedir", 141, None), (r"pronomina|consigo|\bsi\b", 146, None), (r"regencia", 146, None),
    (r"mao|pe\b|expresso", 140, None), (r"jeitinho", 140, None)],
   "Unidade 8": [
+   (r"-ear|-iar|-uir", 160, None), (r"infinitivo pessoal", 160, None), (r"tu e voce|coloquial", 171, None), 
    (r"aumentativ|diminutiv", 166, None), (r"pronomes com preposic|para mim|comigo", 171, None), (r"regencia", 171, None)],
   "Unidade 9": [
+   (r"para ou por", 182, None), (r"passiva|reduzid", 182, None), (r"proverbio", 178, None), 
    (r"meio|metade", 189, None), (r"curinga|tornar|\bja\b|mesmo", 189, None), (r"regencia nominal|regencia", 194, None),
    (r"emoc|produtividade|estresse", 189, None), (r"para × por|para - por|voz passiva|reduzid", 182, None)],
   "Unidade 10": [
+   (r"transformar", 206, None), 
    (r"conjuncoes coordenativas|coordenativ|pois", 210, None), (r"causa|concess|logo que|depois que", 214, None),
    (r"regencia", 214, None), (r"animais|expresso", 208, None), (r"conclusiv|explicativ", 210, None)],
  },

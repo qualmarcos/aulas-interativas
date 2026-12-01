@@ -6,10 +6,10 @@ window.CREDITS={
   "page": "https://www.pexels.com/photo/group-of-friends-hanging-out-933964/"
  },
  "bumba-boi": {
-  "title": "Apresentação de bumba-meu-boi no Maranhão.",
-  "author": "Mauricioalexandre55",
+  "title": "File:BOI DA MAIOBA - SÃO LUÍS MA.jpg",
+  "author": "Clarycepb",
   "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Bumba_Boi_Maranhao_(cropped).jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:BOI_DA_MAIOBA_-_S%C3%83O_LU%C3%8DS_MA.jpg"
  },
  "cooking": {
   "title": "Pessoa cozinhando e consultando o celular",
@@ -64,5 +64,23 @@ window.CREDITS={
   "author": "Mikhail Nilov",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/office-team-sitting-at-the-table-7988240/"
+ },
+ "debate-grupo": {
+  "title": "Green MEPs listen to David Peña, lawyer of the families of Bety Cariño and Jyri Jaakkola.",
+  "author": "greensefa",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/21733269@N06/8049991228"
+ },
+ "avo-neto": {
+  "title": "grandmother and grandson",
+  "author": "Rennett Stowe",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/10393601@N08/2595362165"
+ },
+ "jantar-familia": {
+  "title": "Bbq steak dinner",
+  "author": "Lars Plougmann",
+  "license": "CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/75062596@N00/6027975310"
  }
 };

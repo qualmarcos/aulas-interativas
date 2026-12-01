@@ -76,5 +76,29 @@ window.CREDITS={
   "author": "Hachikou",
   "license": "CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Guampa_horn.jpg"
+ },
+ "gruta-lago-azul": {
+  "title": "File:Gruta do Lago Azul - Bonito, MS.JPG",
+  "author": "Sidney Michaluate",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gruta_do_Lago_Azul_-_Bonito,_MS.JPG"
+ },
+ "flutuacao": {
+  "title": "File:Flutuando com a Vida Marinha.jpg",
+  "author": "Rodrigo Almeida Fernandes",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Flutuando_com_a_Vida_Marinha.jpg"
+ },
+ "pantanal": {
+  "title": "File:Pantanal, Mato Grosso, Brasil.jpg",
+  "author": "Filipefrazao",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pantanal,_Mato_Grosso,_Brasil.jpg"
+ },
+ "bonito-rio": {
+  "title": "File:Rio Sucuriú 2026 25.jpg",
+  "author": "Otávio Nogueira",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rio_Sucuri%C3%BA_2026_25.jpg"
  }
 };

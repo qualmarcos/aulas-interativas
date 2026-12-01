@@ -1,0 +1,897 @@
+{
+ "_sobre": "Conteúdo PPP do NAB2 baseado no Novo Avenida Brasil 2 — gerado por nab2.py",
+ "nab2-unidade1": {
+  "inserir": [
+   {
+    "secao": "Ter que e precisar",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Ter que, precisar de",
+      "ctx": "— O que o médico disse? — Que eu <b>tenho que</b> parar de fumar e <b>preciso de</b> uma dieta.",
+      "regra": "<p><b>ter que</b> + infinitivo: obrigação ou necessidade forte (tenho que fazer regime).</p><p><b>precisar de</b> + nome: preciso <b>de</b> um remédio, <b>do</b> seu telefone.</p><p><b>precisar</b> + infinitivo, sem <b>de</b>: preciso descansar.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>tengo que ir</td><td>tenho que ir</td></tr><tr><td>necesito un médico</td><td>preciso <b>de</b> um médico</td></tr><tr><td>necesito dormir</td><td>preciso dormir</td></tr></table>",
+      "es": "<i>necesitar</i> → <b>precisar</b>; diante de um nome entra <b>de</b>: <i>necesito ayuda</i> → preciso <b>de</b> ajuda.",
+      "atencao": "Preciso <s>de</s> dormir → preciso dormir (sem de antes de verbo). Mas: preciso <b>de</b> férias."
+     }
+    ]
+   },
+   {
+    "secao": "O verbo ver no passado",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "O verbo ver",
+      "ctx": "— <b>Viu</b> o jogo ontem? — <b>Vi</b>! E você? — Não <b>vi</b>, estava no médico.",
+      "regra": "<p>No presente, <b>ver</b> é irregular só na forma <b>eu</b>: vejo. No pretérito perfeito ele se conjuga como os verbos em -ir (partir, sair): <b>vi, viu, vimos, viram</b>.</p><p>Não confunda com <b>vir</b> (venir): vim, veio, viemos, vieram.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>presente</th><th>pretérito perfeito</th></tr><tr><td>eu</td><td>vejo</td><td><b>vi</b></td></tr><tr><td>você / ele / ela</td><td>vê</td><td><b>viu</b></td></tr><tr><td>nós</td><td>vemos</td><td><b>vimos</b></td></tr><tr><td>vocês / eles / elas</td><td>veem</td><td><b>viram</b></td></tr></table>",
+      "es": "<i>veo, ve / vi, vio, vieron</i> → vejo, vê / vi, <b>viu</b>, <b>viram</b>.",
+      "atencao": "<s>Vio</s> → <b>viu</b>; <s>vieron</s> → <b>viram</b>. “Eles <b>veem</b>” (ver) ≠ “eles <b>vêm</b>” (vir)."
+     }
+    ]
+   },
+   {
+    "secao": "O verbo ver no passado",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "reveal",
+      "title": "Você viu?",
+      "lead": "Responda com o verbo ver no passado e dê um detalhe.",
+      "items": [
+       {
+        "q": "Qual foi o último filme que você viu?",
+        "a": "Vi … no fim de semana. Foi muito bom / chato."
+       },
+       {
+        "q": "Você já viu uma obra de arte brasileira ao vivo?",
+        "a": "Vi uma escultura do Aleijadinho em Minas. / Ainda não vi."
+       },
+       {
+        "q": "O que vocês viram na última viagem?",
+        "a": "Vimos praias, museus e…"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Pronomes lhe e lhes",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Lhe e lhes",
+      "ctx": "Liguei para a médica e <b>lhe</b> expliquei o problema. Depois, ela <b>lhes</b> deu as recomendações.",
+      "regra": "<p><b>lhe / lhes</b> substituem o objeto indireto (a ele, a ela, a você, a eles): dei o livro <b>à Ana</b> → dei<b>-lhe</b> o livro.</p><p>No Brasil, <b>lhe</b> aparece mais na escrita e em frases formais (Posso <b>lhe</b> ajudar?). Na conversa preferimos <b>para ele / para você</b>: Dei o livro para ela.</p>",
+      "tabela": "<table class='conj'><tr><th>objeto indireto</th><th>pronome</th><th>na conversa</th></tr><tr><td>a ele / a ela / a você</td><td>lhe</td><td>para ele, para ela, para você</td></tr><tr><td>a eles / a elas / a vocês</td><td>lhes</td><td>para eles, para vocês</td></tr></table>",
+      "es": "<i>le / les</i> → <b>lhe / lhes</b>. <i>Le di el libro</i> → <b>Dei-lhe</b> o livro / <b>Dei o livro para ele</b>.",
+      "atencao": "No Brasil, a frase pode começar com o pronome na conversa: <i>Lhe disse a verdade</i> é comum na fala, mas na escrita formal: <b>Disse-lhe</b> a verdade."
+     }
+    ]
+   },
+   {
+    "secao": "Pronomes lhe e lhes",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "No consultório",
+      "lead": "Uma pessoa é médica, outra é paciente, e a terceira conta depois o que aconteceu.",
+      "cards": [
+       "Paciente explica o problema: Estou com dor de cabeça há três dias.",
+       "Médica recomenda: Tome… Não coma…",
+       "A terceira pessoa relata: O paciente explicou-lhe o problema e ela lhe deu um remédio."
+      ],
+      "check": [
+       "Usei lhe / lhes ou para ele / para ela.",
+       "Usei o imperativo nas recomendações.",
+       "Relatei a conversa para a turma."
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Superlativo",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Superlativo absoluto",
+      "ctx": "— Esse restaurante é muito caro? — É <b>caríssimo</b>! — Mas a comida é <b>ótima</b>.",
+      "regra": "<p>Para intensificar uma qualidade: <b>muito</b> + adjetivo ou adjetivo + <b>-íssimo</b>: caro → caríssimo; lindo → lindíssimo; fácil → facílimo/facilíssimo; difícil → dificílimo.</p><p>Formas especiais: bom → <b>ótimo</b>; mau/ruim → <b>péssimo</b>. Na conversa também: <b>super</b>caro, <b>muito, muito</b> caro.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>+++</th></tr><tr><td>caro</td><td>caríssimo</td></tr><tr><td>lindo</td><td>lindíssimo</td></tr><tr><td>agradável</td><td>agradabilíssimo</td></tr><tr><td>bom</td><td>ótimo</td></tr><tr><td>ruim</td><td>péssimo</td></tr></table>",
+      "es": "Igual ao espanhol <i>carísimo, lindísimo</i>, mas com <b>ss</b>: lind<b>íss</b>imo. <i>Buenísimo</i> → <b>ótimo</b> (ou boníssimo).",
+      "atencao": "<s>Muito ótimo</s> não: ótimo já é o máximo."
+     }
+    ]
+   },
+   {
+    "secao": "Plural",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Plural: casos especiais",
+      "ctx": "Comprei dois <b>pães</b>, três <b>limões</b> e lavei as <b>mãos</b>. Os <b>animais</b> do parque são lindos.",
+      "regra": "<p><b>-ão</b> tem três plurais: <b>-ões</b> (limão → limões, a maioria), <b>-ães</b> (pão → pães, alemão → alemães), <b>-ãos</b> (mão → mãos, irmão → irmãos).</p><p><b>-al, -el, -ol, -ul</b> → <b>-ais, -éis, -óis, -uis</b>: animal → animais, papel → papéis, sol → sóis.</p><p><b>-il</b>: fácil → fáceis; funil → funis. <b>-m</b> → <b>-ns</b>: homem → homens. O lápis → os lápis (não muda).</p>",
+      "tabela": "<table class='conj'><tr><th>singular</th><th>plural</th><th>espanhol</th></tr><tr><td>o limão</td><td>os limões</td><td>limones</td></tr><tr><td>o pão</td><td>os pães</td><td>panes</td></tr><tr><td>a mão</td><td>as mãos</td><td>manos</td></tr><tr><td>o animal</td><td>os animais</td><td>animales</td></tr><tr><td>o papel</td><td>os papéis</td><td>papeles</td></tr></table>",
+      "es": "Onde o espanhol diz <i>-ales, -eles</i>, o português diz <b>-ais, -éis</b>: <i>hoteles</i> → hot<b>éis</b>, <i>fáciles</i> → fác<b>eis</b>.",
+      "atencao": "<s>Animales</s> → animais; <s>hoteles</s> → hotéis; <s>alemões</s> → alemães."
+     }
+    ]
+   },
+   {
+    "secao": "Plural",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Inventário",
+      "lead": "Conte e diga quantos há na sala ou na sua casa, usando os plurais especiais.",
+      "cards": [
+       "Na sala: Há quantos… papéis, lápis, mãos levantadas?",
+       "Na cozinha da sua casa: limões, pães, animais de estimação?",
+       "O colega confere: São três limões? / Não, são dois."
+      ],
+      "check": [
+       "Usei -ões, -ães, -ãos.",
+       "Usei -ais, -éis.",
+       "Usei os números com concordância (duas mãos)."
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Descrever pessoas",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "reveal",
+      "title": "Arte brasileira: o que você acha?",
+      "lead": "No livro (Lição 1), observamos esculturas de artistas brasileiros. Dê sua opinião.",
+      "items": [
+       {
+        "q": "Você conhece Oscar Niemeyer? O que ele fez?",
+        "a": "Niemeyer foi um arquiteto. Ele fez os prédios de Brasília, com muitas curvas."
+       },
+       {
+        "q": "O Aleijadinho foi um escultor de Minas Gerais. Como são as obras dele?",
+        "a": "São esculturas religiosas, em pedra-sabão e madeira, do século XVIII."
+       },
+       {
+        "q": "Escolha uma obra de arte de que você gosta e descreva.",
+        "a": "É uma pintura muito colorida… Eu acho lindíssima / estranha."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "trocar_img": [
+   {
+    "slide": "Cuidar, orientar e conhecer",
+    "de": "retrato",
+    "para": "paneleira-goiabeiras"
+   },
+   {
+    "slide": "O corpo entra na conversa",
+    "de": "maos",
+    "para": "aula-ioga"
+   },
+   {
+    "slide": "Meu fim de semana em cinco palavras",
+    "de": "amigos",
+    "para": "praia-camburi"
+   },
+   {
+    "slide": "Você é o fotógrafo",
+    "de": "workteam",
+    "para": "turistas-fotos"
+   },
+   {
+    "slide": "Uma equipe para acolher visitantes",
+    "de": "workteam",
+    "para": "guia-grupo"
+   }
+  ]
+ },
+ "nab2-unidade2": {
+  "inserir": [
+   {
+    "secao": "Pronúncia: qu e v",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "reveal",
+      "title": "Diga e compare",
+      "lead": "Leia em voz alta. Depois revele a dica.",
+      "items": [
+       {
+        "q": "vida · bebida · vovó · bolo",
+        "a": "O V do português é com os dentes no lábio (como em inglês): vida ≠ bida. O B é com os dois lábios."
+       },
+       {
+        "q": "quatro · quando · qual × queijo · quinta · quero",
+        "a": "Antes de A e O, o U soa: /kwa/. Antes de E e I, normalmente não soa: /ke/, /ki/."
+       },
+       {
+        "q": "Vou votar na Valéria.",
+        "a": "Três V diferentes de B. Repita devagar e depois rápido."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Profissões e trabalho",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Dar opinião",
+      "ctx": "— <b>Na minha opinião</b>, pintor não trabalha, se diverte. — <b>Não concordo</b>! <b>Acho que</b> é um trabalho como outro qualquer.",
+      "regra": "<p>Dar opinião: <b>Acho que…</b> · <b>Na minha opinião,…</b> · <b>Para mim,…</b></p><p>Concordar: <b>Concordo (com você).</b> · <b>É isso mesmo.</b> · <b>Exatamente!</b></p><p>Discordar com educação: <b>Não concordo.</b> · <b>Desculpe, mas não é bem assim.</b> · <b>Acho que não.</b></p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>Creo que…</td><td>Acho que…</td></tr><tr><td>Estoy de acuerdo.</td><td>Concordo.</td></tr><tr><td>No estoy de acuerdo.</td><td>Não concordo.</td></tr><tr><td>Para mí…</td><td>Para mim…</td></tr></table>",
+      "es": "<i>Estar de acuerdo</i> → em português dizemos <b>concordar</b>: <i>estoy de acuerdo contigo</i> → <b>concordo com você</b>.",
+      "atencao": "<s>Creio que</s> existe, mas soa formal; o natural é <b>acho que</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Profissões e trabalho",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "O que é trabalho?",
+      "lead": "Debate em grupo, como no livro (Lição 2, “O que é trabalho? O que não é?”).",
+      "cards": [
+       "Um pintor, uma dona de casa, um estudante e um jogador de futebol trabalham? Deem sua opinião.",
+       "Concordem ou discordem com educação: Concordo em parte, mas…",
+       "No fim, cada grupo apresenta uma definição de trabalho."
+      ],
+      "check": [
+       "Usei acho que / na minha opinião.",
+       "Concordei e discordei com educação.",
+       "Justifiquei com porque."
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "São Paulo",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "reveal",
+      "title": "A mulher no mercado de trabalho",
+      "lead": "O livro (Lição 2) discute a situação das mulheres no trabalho. E no seu país?",
+      "items": [
+       {
+        "q": "Que profissões eram só de homens no passado e hoje não são mais?",
+        "a": "Antigamente, poucas mulheres eram engenheiras; hoje há muitas."
+       },
+       {
+        "q": "O que mudou na rotina das mulheres?",
+        "a": "Antes, muitas mulheres não trabalhavam fora; hoje trabalham e ainda fazem muito em casa."
+       },
+       {
+        "q": "O que ainda precisa mudar?",
+        "a": "Acho que os salários ainda não são iguais…"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Pretérito imperfeito",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Pretérito imperfeito",
+      "ctx": "Quando eu <b>era</b> criança, <b>morava</b> no interior. Todos os dias <b>ia</b> a pé para a escola e <b>tinha</b> muitos amigos.",
+      "regra": "<p>Usamos o imperfeito para: <b>hábitos</b> no passado (todos os dias eu ia…), <b>descrições</b> (a casa era grande) e <b>situações</b> em andamento (estava chovendo).</p><p>Só quatro verbos são irregulares: <b>ser</b> (era), <b>ter</b> (tinha), <b>vir</b> (vinha), <b>pôr</b> (punha).</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>-ar</th><th>-er / -ir</th><th>ser</th><th>ter</th></tr><tr><td>eu</td><td>falava</td><td>comia / abria</td><td>era</td><td>tinha</td></tr><tr><td>você / ele / ela</td><td>falava</td><td>comia / abria</td><td>era</td><td>tinha</td></tr><tr><td>nós</td><td>falávamos</td><td>comíamos</td><td>éramos</td><td>tínhamos</td></tr><tr><td>vocês / eles / elas</td><td>falavam</td><td>comiam</td><td>eram</td><td>tinham</td></tr></table>",
+      "es": "Quase igual: <i>hablaba, comía, era, tenía</i> → <b>falava, comia, era, tinha</b>. O <b>ir</b>: <i>iba</i> → <b>ia</b>.",
+      "atencao": "<s>Tenía</s> → <b>tinha</b>; <s>iba</s> → <b>ia</b>; <s>hablaba</s> → fal<b>ava</b> (com v)."
+     }
+    ]
+   },
+   {
+    "secao": "Perfeito × imperfeito",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Perfeito ou imperfeito?",
+      "ctx": "Eu <b>estava</b> no escritório quando o telefone <b>tocou</b>. <b>Era</b> o meu chefe: ele <b>pediu</b> um relatório.",
+      "regra": "<p><b>Imperfeito</b> = o cenário, a descrição, o hábito (o “fundo” da história).</p><p><b>Perfeito</b> = o fato que aconteceu e terminou (a “ação” da história).</p><p>Pista: <b>todos os dias, sempre, antigamente</b> → imperfeito; <b>ontem, de repente, um dia</b> → perfeito.</p>",
+      "tabela": "<table class='conj'><tr><th>imperfeito (cenário)</th><th>perfeito (fato)</th></tr><tr><td>Fazia sol…</td><td>…quando começou a chover.</td></tr><tr><td>Eu morava em Lima…</td><td>…e em 2020 mudei para São Paulo.</td></tr><tr><td>Todos os dias eu trabalhava até as 6.</td><td>Ontem trabalhei até as 9.</td></tr></table>",
+      "es": "A lógica é a mesma do espanhol (<i>imperfecto × indefinido</i>): <i>Llovía cuando salí</i> → <b>Chovia quando saí</b>.",
+      "atencao": "Português do Brasil usa o perfeito simples para o passado recente: <i>Hoy he trabajado</i> → <b>Hoje trabalhei</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Perfeito × imperfeito",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Uma história de trabalho",
+      "lead": "Conte uma história real ou inventada do seu primeiro emprego.",
+      "cards": [
+       "Descreva o cenário: Eu tinha … anos, trabalhava em…, o chefe era…",
+       "Conte um fato: Um dia, aconteceu… / o cliente pediu…",
+       "O colega pergunta: E depois? O que você fez?"
+      ],
+      "check": [
+       "Usei imperfeito para o cenário.",
+       "Usei perfeito para os fatos.",
+       "Usei quando / um dia / de repente."
+      ]
+     }
+    ]
+   }
+  ],
+  "trocar_img": [
+   {
+    "slide": "Lugares, trabalho e histórias de vida",
+    "de": "workteam",
+    "para": "feira-sp"
+   },
+   {
+    "slide": "Trabalho: pergunte, compare, respeite",
+    "de": "workteam",
+    "para": "barraca-frutas"
+   },
+   {
+    "slide": "Missão final: feira de oportunidades",
+    "de": "workteam",
+    "para": "feira-empregos"
+   }
+  ]
+ },
+ "nab2-unidade4": {
+  "inserir": [
+   {
+    "secao": "Hipóteses",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Se eu fosse você…: expressões prontas",
+      "ctx": "— Estou cansada do trabalho. — <b>Se eu fosse você</b>, <b>tiraria</b> férias. — <b>Se eu pudesse</b>, <b>iria</b> para a praia amanhã!",
+      "regra": "<p>No NAB2 usamos estas frases como <b>expressões prontas</b> para dar conselhos e imaginar: <b>Se eu fosse você…</b> · <b>Se eu pudesse…</b> · <b>Se eu tivesse tempo…</b> · <b>Se eu tivesse dinheiro…</b></p><p>A segunda parte vai no <b>futuro do pretérito</b> (o tempo da Lição 4): -ia → viajaria, compraria, faria, diria, traria.</p><p>A forma <i>fosse, pudesse, tivesse</i> (imperfeito do subjuntivo) será estudada no NAB3.</p>",
+      "tabela": "<table class='conj'><tr><th>expressão pronta</th><th>+ futuro do pretérito</th></tr><tr><td>Se eu fosse você,</td><td>falaria com ele.</td></tr><tr><td>Se eu pudesse,</td><td>moraria na praia.</td></tr><tr><td>Se eu tivesse tempo,</td><td>faria um curso.</td></tr></table>",
+      "es": "Igual ao espanhol: <i>Si yo fuera tú, hablaría con él</i> → <b>Se eu fosse você, falaria com ele</b>. <i>Yo que tú…</i> → Se eu fosse você…",
+      "atencao": "Futuro do pretérito irregular: fazer → <b>faria</b>, dizer → <b>diria</b>, trazer → <b>traria</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Hipóteses",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Conselheiros",
+      "lead": "Um colega conta um problema; os outros dão conselhos com Se eu fosse você…",
+      "cards": [
+       "Problema: Minha sogra vai morar comigo. / Meu irmão não fala comigo.",
+       "Conselhos: Se eu fosse você, conversaria… / Eu faria…",
+       "Quem tem o problema escolhe o melhor conselho."
+      ],
+      "check": [
+       "Usei Se eu fosse você / Se eu pudesse.",
+       "Usei o futuro do pretérito (-ia).",
+       "Escolhi e expliquei o melhor conselho."
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Família e relações",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Desejar felicidade e sorte",
+      "ctx": "— Amanhã é o casamento da minha irmã! — Que bom! <b>Felicidades</b> para os noivos! — E na segunda tenho uma entrevista. — <b>Boa sorte!</b>",
+      "regra": "<p>Aniversário: <b>Parabéns!</b> · <b>Feliz aniversário!</b> · <b>Muitas felicidades!</b></p><p>Casamento, nascimento: <b>Felicidades!</b> · <b>Parabéns aos pais!</b></p><p>Prova, viagem, entrevista: <b>Boa sorte!</b> · <b>Boa viagem!</b> · <b>Tudo de bom!</b> · <b>Vai dar tudo certo!</b></p><p>Morte: <b>Meus sentimentos.</b> · <b>Meus pêsames.</b></p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>¡Felicidades! / ¡Feliz cumpleaños!</td><td>Parabéns! / Feliz aniversário!</td></tr><tr><td>¡Buena suerte!</td><td>Boa sorte!</td></tr><tr><td>Mi más sentido pésame</td><td>Meus sentimentos</td></tr></table>",
+      "es": "<i>¡Felicidades!</i> no aniversário → em português dizemos <b>Parabéns!</b>",
+      "atencao": "<i>Cumpleaños</i> → <b>aniversário</b>; e <i>aniversario</i> (de casamento) também é <b>aniversário</b> de casamento."
+     }
+    ]
+   },
+   {
+    "secao": "Família e relações",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "reveal",
+      "title": "Imigração para o Brasil",
+      "lead": "No livro (Lição 4), Dona Yoshiko conta a história da família dela, imigrante japonesa. Converse:",
+      "items": [
+       {
+        "q": "De que países vieram muitos imigrantes para o Brasil?",
+        "a": "Portugal, Itália, Japão, Alemanha, Espanha, Líbano, Síria…"
+       },
+       {
+        "q": "Há imigrantes na sua família? De onde vieram?",
+        "a": "Meus avós vieram de… em… porque…"
+       },
+       {
+        "q": "Que costumes a sua família mantém?",
+        "a": "Ainda comemos… / falamos… / festejamos…"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Trazer e levar",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Trazer ou levar?",
+      "ctx": "(Ao telefone, da festa) — <b>Traga</b> refrigerante! — Tá bom, <b>levo</b> duas garrafas. Eu também <b>trouxe</b> um bolo na última festa.",
+      "regra": "<p><b>trazer</b> = para o lugar onde está quem fala (para cá). <b>levar</b> = para outro lugar (para lá).</p><p><b>trazer</b> é irregular: trago, traz, trazemos, trazem · perfeito: <b>trouxe</b>, trouxe, trouxemos, trouxeram · futuro: <b>trarei</b>.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>presente</th><th>perfeito</th></tr><tr><td>eu</td><td>trago</td><td>trouxe</td></tr><tr><td>você / ele / ela</td><td>traz</td><td>trouxe</td></tr><tr><td>nós</td><td>trazemos</td><td>trouxemos</td></tr><tr><td>vocês / eles / elas</td><td>trazem</td><td>trouxeram</td></tr></table>",
+      "es": "Como <i>traer / llevar</i>. Formas: <i>traigo</i> → <b>trago</b>; <i>traje</i> → <b>trouxe</b> (o x soa /s/: “trousse”).",
+      "atencao": "<s>Traje</s> → <b>trouxe</b>. Ele <b>traz</b> (com z)."
+     }
+    ]
+   },
+   {
+    "secao": "Saber e conhecer",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Saber ou conhecer?",
+      "ctx": "— Você <b>sabe</b> onde a Ana mora? — <b>Sei</b>, mas não <b>conheço</b> a família dela. — Eu a <b>conheci</b> ontem!",
+      "regra": "<p><b>saber</b>: informação (sei o endereço) e habilidade (sei nadar).</p><p><b>conhecer</b>: pessoas, lugares, coisas que experimentamos (conheço Salvador).</p><p>No perfeito: <b>soube</b> = ficou sabendo; <b>conheci</b> = vi pela primeira vez.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>saber</th><th>conhecer</th></tr><tr><td>eu</td><td><b>sei</b></td><td><b>conheço</b></td></tr><tr><td>você / ele / ela</td><td>sabe</td><td>conhece</td></tr><tr><td>nós</td><td>sabemos</td><td>conhecemos</td></tr><tr><td>eles</td><td>sabem</td><td>conhecem</td></tr><tr><td>perfeito (eu)</td><td>soube</td><td>conheci</td></tr></table>",
+      "es": "Igual a <i>saber / conocer</i>: <i>sé</i> → <b>sei</b>; <i>conozco</i> → <b>conheço</b>; <i>supe</i> → <b>soube</b>.",
+      "atencao": "Saber + infinitivo, sem <b>a</b>: sei <s>a</s> nadar → sei nadar."
+     }
+    ]
+   },
+   {
+    "secao": "Saber e conhecer",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Encontre alguém que…",
+      "lead": "Circule pela sala com a lista. Ache uma pessoa para cada item.",
+      "cards": [
+       "… sabe cozinhar um prato brasileiro.",
+       "… conhece alguma cidade do Brasil.",
+       "… sabe tocar um instrumento / conhece um artista brasileiro."
+      ],
+      "check": [
+       "Perguntei com Você sabe…? / Você conhece…?",
+       "Respondi com sei / conheço.",
+       "Contei o resultado para a turma."
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "O verbo dizer",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "O verbo dizer",
+      "ctx": "— O que ele <b>disse</b>? — <b>Disse</b> que vem amanhã. — Ele sempre <b>diz</b> isso!",
+      "regra": "<p><b>dizer</b> é irregular em quase todos os tempos.</p><p>Usos: dizer <b>que</b>… (Ela disse que vem.) · dizer alguma coisa <b>a/para</b> alguém.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>presente</th><th>perfeito</th><th>futuro</th></tr><tr><td>eu</td><td>digo</td><td>disse</td><td>direi</td></tr><tr><td>você / ele / ela</td><td>diz</td><td>disse</td><td>dirá</td></tr><tr><td>nós</td><td>dizemos</td><td>dissemos</td><td>diremos</td></tr><tr><td>eles</td><td>dizem</td><td>disseram</td><td>dirão</td></tr></table>",
+      "es": "<i>digo, dice, dije, diré</i> → <b>digo, diz, disse, direi</b>. O particípio é <b>dito</b> (<i>dicho</i>).",
+      "atencao": "<s>Dijo</s> → <b>disse</b> (com ss)."
+     }
+    ]
+   },
+   {
+    "secao": "Maranhão",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "reveal",
+      "title": "Festas de família",
+      "lead": "O tema da Lição 4 é família e festas. Compare o Brasil com o seu país.",
+      "items": [
+       {
+        "q": "Qual é a festa mais importante da sua família?",
+        "a": "É o Natal: a família toda se reúne na casa da minha avó."
+       },
+       {
+        "q": "O que vocês levam e trazem para essas festas?",
+        "a": "Cada um leva um prato. Minha tia sempre traz…"
+       },
+       {
+        "q": "Você conhece alguma festa do Maranhão?",
+        "a": "Conheço o bumba-meu-boi, uma festa de junho com música e dança."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Mais-que-perfeito",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Mais-que-perfeito",
+      "ctx": "Quando chegamos à festa, os músicos já <b>tinham começado</b> a tocar.",
+      "regra": "<p>Para uma ação passada <b>anterior</b> a outra ação passada.</p><p><b>Composto</b> (fala e escrita): <b>tinha</b> + particípio → tinha falado, tinha comido, tinha feito.</p><p><b>Simples</b> (literatura, jornal): falara, comera, fizera.</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>composto</th><th>simples</th></tr><tr><td>eu</td><td>tinha falado</td><td>falara</td></tr><tr><td>você / ele / ela</td><td>tinha comido</td><td>comera</td></tr><tr><td>nós</td><td>tínhamos saído</td><td>saíramos</td></tr><tr><td>eles</td><td>tinham feito</td><td>fizeram (= forma do perfeito)</td></tr></table>",
+      "es": "<i>Había hablado</i> → <b>tinha falado</b> (com <b>ter</b>, não com haver).",
+      "atencao": "Falso amigo! <b>falara</b> = <i>había hablado</i>, e não <i>hablara</i> (subjuntivo)."
+     }
+    ]
+   }
+  ],
+  "trocar_img": [
+   {
+    "slide": "Famílias, festas e gerações",
+    "de": "familia",
+    "para": "bumba-boi"
+   },
+   {
+    "slide": "Uma família fictícia para conversar",
+    "de": "familia",
+    "para": "avo-neto"
+   },
+   {
+    "slide": "Convivência, lembranças e escolhas",
+    "de": "amigos",
+    "para": "jantar-familia"
+   },
+   {
+    "slide": "Concordar sem apagar as diferenças",
+    "de": "amigos",
+    "para": "debate-grupo"
+   }
+  ]
+ },
+ "nab2-unidade5": {
+  "inserir": [
+   {
+    "secao": "Viagens e expressões",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Que tipo de viajante você é?",
+      "lead": "Como no livro (Lição 5): o esperado, o chato, o boa-vida… Descreva o seu estilo.",
+      "cards": [
+       "Diga o que você sempre leva na mala e o que nunca leva.",
+       "Diga se prefere praia, cidade ou natureza e por quê.",
+       "O colega diz que tipo de viajante você é: Acho que você é…"
+      ],
+      "check": [
+       "Usei sempre / nunca / às vezes.",
+       "Expressei preferência.",
+       "Dei e ouvi uma opinião."
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Perfeito composto",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Pretérito perfeito composto",
+      "ctx": "Ela está emagrecendo porque <b>tem comido</b> pouco ultimamente. <b>Tenho trabalhado</b> muito este mês.",
+      "regra": "<p><b>ter</b> (presente) + particípio = ação que <b>se repete</b> ou continua do passado até agora: tenho estudado, temos viajado.</p><p>Palavras típicas: <b>ultimamente, nos últimos dias, este ano, desde…</b></p>",
+      "tabela": "<table class='conj'><tr><th></th><th>perfeito composto</th></tr><tr><td>eu</td><td>tenho trabalhado</td></tr><tr><td>você / ele / ela</td><td>tem comido</td></tr><tr><td>nós</td><td>temos viajado</td></tr><tr><td>eles</td><td>têm saído</td></tr></table>",
+      "es": "Atenção: <b>não</b> é o <i>pretérito perfecto</i> do espanhol! <i>He comido</i> (uma vez) → <b>comi</b>. <i>He estado comiendo</i> (repetidamente) → <b>tenho comido</b>.",
+      "atencao": "<s>Hoje tenho comido arroz</s> → Hoje <b>comi</b> arroz. Use o composto só para ações repetidas."
+     }
+    ]
+   },
+   {
+    "secao": "Advérbios",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Advérbios em -mente",
+      "ctx": "O guia falou <b>calmamente</b> e explicou tudo <b>claramente</b>. <b>Felizmente</b>, ninguém se perdeu.",
+      "regra": "<p>Formamos com o <b>feminino</b> do adjetivo + <b>-mente</b>: calmo → calma → calmamente; rápido → rapidamente; fácil → facilmente.</p><p>Outros advérbios: <b>bem, mal, depressa, devagar, cedo, tarde, já, ainda, logo</b>.</p>",
+      "tabela": "<table class='conj'><tr><th>adjetivo</th><th>advérbio</th></tr><tr><td>rápido</td><td>rapidamente</td></tr><tr><td>tranquilo</td><td>tranquilamente</td></tr><tr><td>feliz</td><td>felizmente</td></tr><tr><td>fácil</td><td>facilmente</td></tr></table>",
+      "es": "Igual ao espanhol (<i>rápidamente</i>), mas <b>sem acento</b>: rapidamente, facilmente.",
+      "atencao": "<s>Rápidamente</s> → <b>rapidamente</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Pronomes indefinidos",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Alguém, ninguém, nada",
+      "ctx": "— <b>Alguém</b> viu meu passaporte? — <b>Ninguém</b> viu. — Você não esqueceu <b>nada</b> no hotel?",
+      "regra": "<p>Pessoas: <b>alguém</b> × <b>ninguém</b>. Coisas: <b>algo / alguma coisa</b> × <b>nada</b>.</p><p>Com nome: <b>algum, alguma</b> × <b>nenhum, nenhuma</b>.</p><p><b>Dupla negação</b>: depois do verbo, a frase fica com <b>não</b> + negativo: <b>Não</b> vi <b>ninguém</b>. Antes do verbo, sem não: <b>Ninguém</b> veio.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>alguien / nadie</td><td>alguém / ninguém</td></tr><tr><td>algo / nada</td><td>algo, alguma coisa / nada</td></tr><tr><td>algún / ningún</td><td>algum / nenhum</td></tr><tr><td>No vi a nadie.</td><td>Não vi ninguém.</td></tr></table>",
+      "es": "<i>nadie</i> → <b>ninguém</b>; <i>ningún</i> → <b>nenhum</b>. <i>No vi a nadie</i> → Não vi ninguém (sem <b>a</b>).",
+      "atencao": "Ninguém e alguém levam acento e terminam em <b>-m</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Diminutivo",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Diminutivo",
+      "ctx": "— Vamos tomar um <b>cafezinho</b>? — Só um <b>pouquinho</b>, tenho que sair <b>agorinha</b>.",
+      "regra": "<p><b>-inho / -inha</b>: casa → casinha; livro → livrinho. <b>-zinho / -zinha</b> com palavras terminadas em vogal tônica, ditongo ou consoante: café → cafezinho; pão → pãozinho; flor → florzinha.</p><p>O diminutivo expressa tamanho, mas também <b>carinho</b> (filhinho), <b>cortesia</b> (um minutinho) ou <b>ironia</b> (que jeitinho!).</p>",
+      "tabela": "<table class='conj'><tr><th></th><th>diminutivo</th><th>espanhol</th></tr><tr><td>café</td><td>cafezinho</td><td>cafecito</td></tr><tr><td>pouco</td><td>pouquinho</td><td>poquito</td></tr><tr><td>agora</td><td>agorinha</td><td>ahorita</td></tr><tr><td>mãe</td><td>mãezinha</td><td>mamita</td></tr></table>",
+      "es": "<i>-ito / -cito</i> → <b>-inho / -zinho</b>. Na Costa Rica se diz muito <i>-tico</i>; no Brasil, <b>-inho</b>.",
+      "atencao": "Plural de -zinho: pão → pães → pã<b>e</b>zinhos; flor → flores → flor<b>e</b>zinhas."
+     }
+    ]
+   },
+   {
+    "secao": "Diminutivo",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Na barraca da praia",
+      "lead": "Um vendedor muito simpático e um cliente. Usem muitos diminutivos.",
+      "cards": [
+       "Vendedor: Olha o queijinho! Uma aguinha geladinha?",
+       "Cliente pede: Me vê dois pasteizinhos e um suquinho.",
+       "Vendedor: É rapidinho! São só cinco reaizinhos…"
+      ],
+      "check": [
+       "Usei -inho / -zinho.",
+       "Usei o diminutivo para ser simpático.",
+       "Fiz um pedido completo."
+      ]
+     }
+    ]
+   }
+  ],
+  "trocar_img": [
+   {
+    "slide": "Da ideia ao relato de viagem",
+    "de": "agenda",
+    "para": "bonito-rio"
+   },
+   {
+    "slide": "Entrevista: novidades da semana",
+    "de": "amigos",
+    "para": "gruta-lago-azul"
+   },
+   {
+    "slide": "O passeio que mudou de planos",
+    "de": "bus",
+    "para": "flutuacao"
+   },
+   {
+    "slide": "O que já conseguimos fazer?",
+    "de": "amigos",
+    "para": "pantanal"
+   }
+  ]
+ },
+ "nab2-unidade6": {
+  "inserir": [
+   {
+    "secao": "Variedades do português",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "reveal",
+      "title": "Estereótipos",
+      "lead": "No livro (Lição 6): “O carioca é boa-vida”, “O paulista só trabalha”, “O mineiro fala pouco”… O que você acha?",
+      "items": [
+       {
+        "q": "Que estereótipos existem sobre as regiões do seu país?",
+        "a": "Dizem que as pessoas de … são … Mas eu conheço pessoas…"
+       },
+       {
+        "q": "Por que estereótipos podem ser perigosos?",
+        "a": "Porque generalizam: nem todos os … são assim."
+       },
+       {
+        "q": "Que imagem os estrangeiros têm do seu país?",
+        "a": "Acham que todo mundo… / que sempre faz calor…"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Voz passiva",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Voz passiva com ser",
+      "ctx": "O avião <b>foi inventado</b> por Santos Dumont. As praias do Brasil <b>são procuradas</b> por turistas do mundo todo.",
+      "regra": "<p><b>ser</b> + particípio (+ <b>por</b> quem fez): o particípio concorda com o sujeito.</p><p>A casa <b>foi construída</b> · Os livros <b>foram vendidos</b> · O prêmio <b>será entregue</b>.</p>",
+      "tabela": "<table class='conj'><tr><th>ativa</th><th>passiva</th></tr><tr><td>Cabral descobriu o Brasil.</td><td>O Brasil foi descoberto por Cabral.</td></tr><tr><td>Milhões falam português.</td><td>O português é falado por milhões.</td></tr></table>",
+      "es": "Igual ao espanhol (<i>fue inventado por</i>). Por + o = <b>pelo</b>, por + a = <b>pela</b>: escrito <b>pelo</b> autor.",
+      "atencao": "<s>Por el</s> → <b>pelo</b>; <s>por la</s> → <b>pela</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Voz passiva",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Particípios duplos",
+      "ctx": "O ladrão já <b>tinha sido preso</b>. A polícia <b>tinha prendido</b> o ladrão. A conta <b>está paga</b>.",
+      "regra": "<p>Alguns verbos têm dois particípios: um regular (-ado/-ido) e um curto.</p><p>Com <b>ter</b>: o regular (tinha aceitado, tinha entregado). Com <b>ser</b> e <b>estar</b>: o curto (foi aceito, está entregue).</p><p>Na conversa: <b>pago, ganho, gasto</b> aparecem também com ter (tinha pago).</p>",
+      "tabela": "<table class='conj'><tr><th>verbo</th><th>com ter</th><th>com ser / estar</th></tr><tr><td>aceitar</td><td>aceitado</td><td>aceito</td></tr><tr><td>entregar</td><td>entregado</td><td>entregue</td></tr><tr><td>prender</td><td>prendido</td><td>preso</td></tr><tr><td>matar</td><td>matado</td><td>morto</td></tr><tr><td>limpar</td><td>limpado</td><td>limpo</td></tr><tr><td>pagar</td><td>pagado / pago</td><td>pago</td></tr></table>",
+      "es": "Como <i>freído / frito</i>, <i>imprimido / impreso</i> no espanhol: dois particípios para usos diferentes.",
+      "atencao": "<s>Foi entregado</s> → foi <b>entregue</b>; <s>está limpado</s> → está <b>limpo</b>."
+     }
+    ]
+   },
+   {
+    "secao": "Ser × estar + particípio",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "reveal",
+      "title": "Ação ou resultado?",
+      "lead": "Olhe ao redor ou imagine a cena e descreva.",
+      "items": [
+       {
+        "q": "A sala de aula agora: como estão a porta, as janelas e as luzes?",
+        "a": "A porta está fechada, as janelas estão abertas e as luzes estão acesas."
+       },
+       {
+        "q": "Quem fez isso? Use ser + particípio.",
+        "a": "A porta foi fechada pelo professor."
+       },
+       {
+        "q": "Descreva sua casa quando você saiu hoje.",
+        "a": "A cama estava arrumada? A louça estava lavada?"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Anúncios",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Voz passiva com se",
+      "ctx": "<b>Vende-se</b> casa com vista para o mar. <b>Alugam-se</b> quartos. <b>Precisa-se de</b> vendedor.",
+      "regra": "<p>verbo + <b>se</b>, sem dizer quem faz. O verbo concorda com a coisa: vende-<b>se</b> uma casa / vende<b>m</b>-se casas.</p><p>Com preposição o verbo fica no singular: <b>Precisa-se de</b> vendedores.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>Se vende casa</td><td>Vende-se casa</td></tr><tr><td>Se alquilan cuartos</td><td>Alugam-se quartos</td></tr><tr><td>Se necesita vendedor</td><td>Precisa-se de vendedor</td></tr></table>",
+      "es": "Igual ao espanhol, mas o <b>se</b> vem depois do verbo, com hífen: <i>Se vende</i> → <b>Vende-se</b>.",
+      "atencao": "Na rua você verá <i>Vende-se casas</i>, mas o correto (escrito) é <b>Vendem-se</b> casas."
+     }
+    ]
+   },
+   {
+    "secao": "Rio Grande do Norte",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "reveal",
+      "title": "O Nordeste à mesa",
+      "lead": "Converse sobre as comidas e os produtos da região.",
+      "items": [
+       {
+        "q": "O que é carne de sol? E queijo coalho?",
+        "a": "Carne de sol é carne salgada e seca; queijo coalho é assado no espeto."
+       },
+       {
+        "q": "Que produto artesanal é típico da sua região?",
+        "a": "Na minha região são feitos…"
+       },
+       {
+        "q": "Você prefere comida salgada ou doce? E no café da manhã?",
+        "a": "Prefiro… No café da manhã como…"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Pedidos e quantidades",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "role",
+      "title": "Na feira",
+      "lead": "Uma pessoa é feirante, a outra faz as compras da semana.",
+      "cards": [
+       "Cliente: Me vê um quilo de tomate e meia dúzia de ovos, por favor.",
+       "Feirante: Mais alguma coisa? Hoje a manga está ótima!",
+       "Cliente pergunta o preço total e paga."
+      ],
+      "check": [
+       "Usei um quilo de / meia dúzia de / uma caixa de.",
+       "Usei Me vê… / Eu queria…",
+       "Perguntei e entendi o preço."
+      ]
+     }
+    ]
+   },
+   {
+    "secao": "Todo e tudo",
+    "onde": "inicio",
+    "slides": [
+     {
+      "type": "explica",
+      "title": "Todo ou tudo?",
+      "ctx": "<b>Todos os</b> dias ela trabalha. Hoje ela trabalhou <b>o dia todo</b>. Comprou <b>tudo</b> para a festa.",
+      "regra": "<p><b>tudo</b> (invariável) = todas as coisas: Tudo bem? Comprei tudo.</p><p><b>todo / toda / todos / todas</b> + nome: todo dia, toda semana, todos os dias, todas as semanas.</p><p><b>todo o dia / o dia todo</b> = o dia inteiro; <b>todo dia</b> = cada dia.</p>",
+      "tabela": "<table class='conj'><tr><th>espanhol</th><th>português</th></tr><tr><td>Lo compré todo.</td><td>Comprei tudo.</td></tr><tr><td>¿Todo bien?</td><td>Tudo bem?</td></tr><tr><td>todos los días</td><td>todos os dias / todo dia</td></tr><tr><td>todo el día</td><td>o dia todo</td></tr></table>",
+      "es": "Quando o <i>todo</i> espanhol é pronome (<i>todo está listo</i>), use <b>tudo</b>: <b>Tudo</b> está pronto.",
+      "atencao": "<s>Todo bem?</s> → <b>Tudo</b> bem?"
+     }
+    ]
+   },
+   {
+    "secao": "Todo e tudo",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "reveal",
+      "title": "Tudo ou todo?",
+      "lead": "Complete oralmente e revele.",
+      "items": [
+       {
+        "q": "Você estudou ___ para a prova? (tudo / todo)",
+        "a": "Estudei tudo."
+       },
+       {
+        "q": "Ela trabalha ___ os dias, ___ o dia.",
+        "a": "Ela trabalha todos os dias, o dia todo."
+       },
+       {
+        "q": "___ bem com você?",
+        "a": "Tudo bem!"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "trocar_img": [
+   {
+    "slide": "Nossa missão de comunicação",
+    "de": "workteam",
+    "para": "ponta-negra"
+   },
+   {
+    "slide": "Da conversa ao boletim",
+    "de": "workteam",
+    "para": "estudio-radio"
+   },
+   {
+    "slide": "O pedido tem nome e quantidade",
+    "de": "cooking",
+    "para": "frutas-feira"
+   }
+  ]
+ }
+}

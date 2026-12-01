@@ -160,5 +160,23 @@ window.CREDITS={
   "author": "Mikhail Nilov",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/office-team-sitting-at-the-table-7988240/"
+ },
+ "feira-sp": {
+  "title": "File:Families shopping at a Sunday feira livre, São Paulo.jpg",
+  "author": "Wilfredor",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Families_shopping_at_a_Sunday_feira_livre,_S%C3%A3o_Paulo.jpg"
+ },
+ "feira-empregos": {
+  "title": "ACS Job Fair, USAG Humphreys, 110930",
+  "author": "USAG-Humphreys",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/31687107@N07/6206338245"
+ },
+ "barraca-frutas": {
+  "title": "India - Chennai - banana vendors",
+  "author": "mckaysavage",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/56796376@N00/2279204706"
  }
 };

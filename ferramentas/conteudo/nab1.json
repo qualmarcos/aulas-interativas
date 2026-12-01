@@ -1021,6 +1021,31 @@
       ]
      }
     ]
+   },
+   {
+    "secao": "Rio Grande do Sul",
+    "onde": "fim",
+    "slides": [
+     {
+      "type": "reveal",
+      "title": "Poesia e música: “Sinal fechado”",
+      "lead": "No livro (Lição 6, p. 52) lemos a letra de “Sinal fechado”, de Paulinho da Viola: dois amigos se encontram no sinal e não têm tempo de conversar. Ouçam a música e conversem.",
+      "items": [
+       {
+        "q": "Como os dois amigos se cumprimentam? Que perguntas fazem?",
+        "a": "Olá, como vai? Eu vou indo, e você, tudo bem? — Perguntas rápidas, sem tempo para respostas."
+       },
+       {
+        "q": "Por que a conversa é tão rápida?",
+        "a": "O sinal vai abrir: a vida na cidade grande é corrida."
+       },
+       {
+        "q": "Isso acontece com você? Com quem você sempre diz “vamos marcar” e nunca marca?",
+        "a": "Sim! Com um colega antigo: sempre dizemos “vamos tomar um café” e nunca tomamos."
+       }
+      ]
+     }
+    ]
    }
   ],
   "trocar_img": [

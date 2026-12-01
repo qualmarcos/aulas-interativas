@@ -82,5 +82,23 @@ window.CREDITS={
   "author": "Mikhail Nilov",
   "license": "Pexels License",
   "page": "https://www.pexels.com/photo/office-team-sitting-at-the-table-7988240/"
+ },
+ "estudio-radio": {
+  "title": "Voices of Diversity, April 25th, 2007",
+  "author": "joaquinuy",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/81989974@N00/1297825468"
+ },
+ "frutas-feira": {
+  "title": "File:Municipal Market of São Paulo city.jpg",
+  "author": "Wilfredor",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Municipal_Market_of_S%C3%A3o_Paulo_city.jpg"
+ },
+ "ponta-negra": {
+  "title": "File:Praia da Ponta Negra 20150814-DSC05653.JPG",
+  "author": "Matti Blume",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Praia_da_Ponta_Negra_20150814-DSC05653.JPG"
  }
 };

@@ -32,3 +32,11 @@ capa principal com a lição e as páginas, capa de cada parte com a página, et
 - Conteúdo novo baseado no livro: seções em `"novas"` dentro de `ferramentas/correcoes.json` (entram antes da capa indicada; as capas são renumeradas).
 - Ordem ao mudar algo: `aplicar_correcoes.py` → `livros_gerar.py` (se mudar livros_mapa.py) → `node gerar_sumario.js` → `livros_refs.py`.
 - O texto dos livros (OCR) fica só em `~/Documents/livros-base/` (direitos autorais: não publicar).
+
+## 🎓 Método PPP e conteúdo dos livros
+- Cada slide mostra a etapa: **1 · Apresentação → 2 · Prática → 3 · Produção** (o motor decide pelo tipo; `"ppp": n` força).
+- Explicações completas usam o tipo `explica` (contexto, regra, tabela, 🇪🇸 espanhol, ⚠️ atenção), tiradas dos livros-base.
+- Conteúdo por nível em `ferramentas/conteudo/{nab1,nab2,nab3,via}.py` (geram `.json`; aplicados por `aplicar_correcoes.py`):
+  `inserir` (slides numa parte existente: `inicio`/`fim`), `novas` (partes novas antes do fechamento) e `trocar_img` (foto do tema).
+- Fotos livres em `ferramentas/imagens/` (Openverse/Flickr e Wikimedia, CC0/CC BY/CC BY-SA) com `creditos.json`; o aplicador copia para a aula e junta os créditos.
+- As imagens aparecem inteiras (sem corte) sobre um fundo desfocado da própria foto.
