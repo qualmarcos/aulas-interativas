@@ -84,6 +84,10 @@ table.mapa{width:100%;border-collapse:separate;border-spacing:0;background:var(-
 .box p,.box li{font-size:15px;line-height:1.5}
 .box ul{margin:6px 0 0;padding-left:20px}
 .legenda{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;font-weight:700;color:var(--muted);margin:0 0 12px}
+ul.cob{list-style:none;margin:6px 0 0;padding:0}
+ul.cob li{font-size:13.5px;padding:2px 0;line-height:1.35}
+ul.cob li.falta b{color:#b3261e}
+html[data-theme="dark"] ul.cob li.falta b{color:#ff8a80}
 /* estados */
 .estados{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
 .est{background:var(--card);border-radius:14px;box-shadow:var(--sombra);padding:12px 14px}
@@ -116,7 +120,7 @@ html[data-theme="dark"] .rep span.mesmo{border-color:#6b5520}
 </header>
 <nav class="abas" id="abas"></nav>
 <main id="main"></main>
-<script src="dados.js?v=2"></script>
+<script src="dados.js?v=3"></script>
 <script>
 const D = window.SUMARIO, $ = id => document.getElementById(id), main = $("main");
 const NV = D.niveis, L = D.lessons;
@@ -131,7 +135,7 @@ const partes = L.reduce((n, l) => n + l.parts.length, 0), ativ = L.reduce((n, l)
 const st = (n, t) => `<div class="stat"><b>${n}</b><small>${t}</small></div>`;
 $("stats").innerHTML = st(L.length, "aulas") + st(partes, "partes com capa") + st(ativ, "atividades") + st(Object.keys(D.estados).length, "estados") + st(D.mapa.length, "temas mapeados");
 
-const ABAS = [["sumario", "📖 Sumário"], ["temas", "🔁 Temas e repetições"], ["estados", "🗺️ Estados"], ["revisao", "✅ Revisão"]];
+const ABAS = [["sumario", "📖 Sumário"], ["livros", "📚 Livros"], ["temas", "🔁 Temas e repetições"], ["estados", "🗺️ Estados"], ["revisao", "✅ Revisão"]];
 let aba = ABAS.some(a => a[0] === location.hash.slice(1)) ? location.hash.slice(1) : "sumario";
 let nivel = store("sumario-nivel") || "todos", q = "", soMesmo = false;
 document.body.classList.toggle("ver-ativ", store("sumario-ativ") === "1");
@@ -224,7 +228,40 @@ function revisao() {
     ${PENDENTES.map(([t, d]) => `<div class="box pend"><h3 style="margin:0 0 4px;font-size:16px">${esc(t)}</h3><p style="margin:0">${esc(d)}</p></div>`).join("")}
     <p class="vazio" style="font-size:13px">Dados gerados em ${esc(D.gerado)} por ferramentas/gerar_sumario.js</p>`;
 }
-function paint() { ({ sumario, temas, estados, revisao })[aba](); }
+/* ---------- Livros-base ---------- */
+let livroSel = store("sumario-livro") || "nab1", soFalta = false;
+const ICO = { ok: "✅", parcial: "◐", falta: "❌" };
+function livros() {
+  const LV = D.livros || [];
+  if (!LV.length) { main.innerHTML = `<p class="vazio">Mapa dos livros ainda não gerado.</p>`; return; }
+  const B = LV.find(b => b.id === livroSel) || LV[0];
+  const conta = b => { const c = { ok: 0, parcial: 0, falta: 0 }; b.licoes.forEach(l => l.cob.forEach(x => c[x[1]]++)); return c; };
+  let html = `<div class="box"><h2>Livros-base</h2><p>Os módulos seguem estes livros. Para cada lição: temas, comunicação e gramática do livro, as páginas no PDF, a aula do site que a trabalha e a <b>cobertura</b> de cada item: ✅ está na aula · ◐ aparece só em parte ou em outra aula · ❌ ainda falta. “Só no site” lista o que a aula tem a mais que o livro.</p></div>
+    <div class="ferr">${LV.map(b => { const c = conta(b); return `<button class="chip${b.id === B.id ? " on" : ""}" data-l="${b.id}" style="--c:var(--${b.nivel})">${esc(b.nome)} <small style="opacity:.8">❌ ${c.falta}</small></button>`; }).join("")}
+    <label class="tg"><input type="checkbox" id="tgF"${soFalta ? " checked" : ""}> Só o que falta</label></div>`;
+  const c = conta(B), tot = c.ok + c.parcial + c.falta;
+  html += `<div class="box" style="border-left:6px solid var(--${B.nivel})"><h2>${esc(B.nome)}</h2><p style="margin:0">${esc(B.autores)}</p>
+    ${B.nota ? `<p style="margin:6px 0 0"><b>⚠ ${esc(B.nota)}</b></p>` : ""}
+    <p style="margin:6px 0 0">Cobertura: <b>✅ ${c.ok}</b> · <b>◐ ${c.parcial}</b> · <b>❌ ${c.falta}</b> de ${tot} itens (${Math.round(c.ok / tot * 100)}% completos).</p>
+    ${(B.fora || []).map(([d, t]) => `<p style="margin:6px 0 0">${byDir[d] ? uChip({ dir: d, level: byDir[d].level, short: byDir[d].short, rev: byDir[d].rev }) : esc(d)} ${esc(t)}</p>`).join("")}</div>`;
+  B.licoes.forEach(li => {
+    const cob = li.cob.filter(x => !soFalta || x[1] !== "ok");
+    if (soFalta && !cob.length) return;
+    const pg = li.pg ? `Livro-texto p. ${li.pg[0]}–${li.pg[1]}${li.ex ? ` · Exercícios p. ${li.ex[0]}–${li.ex[1]}` : ""} · PDF p. ${li.pdf[0]}–${li.pdf[1]}${li.pdfEx ? ` e ${li.pdfEx[0]}–${li.pdfEx[1]}` : ""}` : "";
+    const sites = li.site.map(d => byDir[d] ? uChip({ dir: d, level: byDir[d].level, short: byDir[d].short, rev: byDir[d].rev }) : "").join("");
+    html += `<article class="aula" style="--c:var(--${B.nivel})"><div class="a-top"><div class="a-num"><small>${esc(li.n.replace(/\s*\d+$/, ""))}</small>${esc((li.n.match(/\d+$/) || ["↺"])[0])}</div>
+      <div><h3 class="a-tit">${esc(li.titulo)}</h3><div class="a-sub">${esc(pg)}</div></div><div>${sites}</div></div>
+      <div style="padding:0 18px 14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px">
+        <div class="parte">${li.temas ? `<b>Temas:</b> ${esc(li.temas)}<br>` : ""}${li.com ? `<b>Comunicação:</b> ${esc(li.com)}<br>` : ""}${li.gram.length ? `<b>Gramática:</b> ${esc(li.gram.join(" · "))}` : ""}${!li.temas && !li.gram.length ? "Revisão das lições anteriores." : ""}</div>
+        ${cob.length ? `<div class="parte"><b>Cobertura no site</b><ul class="cob">${cob.map(([it, st, onde]) => `<li class="${st}">${ICO[st]} <b>${esc(it)}</b>${onde ? ` <span class="g" style="display:inline">· ${esc(onde)}</span>` : ""}</li>`).join("")}</ul></div>` : ""}
+        ${li.extra.length && !soFalta ? `<div class="parte"><b>Só no site</b><ul class="cob">${li.extra.map(x => `<li>➕ ${esc(x)}</li>`).join("")}</ul></div>` : ""}
+      </div></article>`;
+  });
+  main.innerHTML = html;
+  main.querySelectorAll("[data-l]").forEach(b => b.onclick = () => { livroSel = b.dataset.l; store("sumario-livro", livroSel); livros(); });
+  $("tgF").onchange = e => { soFalta = e.target.checked; livros(); };
+}
+function paint() { ({ sumario, livros, temas, estados, revisao })[aba](); }
 abas(); paint();
 </script>
 </body>

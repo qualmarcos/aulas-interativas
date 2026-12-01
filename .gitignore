@@ -1,3 +1,6 @@
 ._*
 .DS_Store
 __pycache__/
+# texto dos livros (OCR) é de uso interno: nunca versionar
+livros-base/
+*.ocr.txt

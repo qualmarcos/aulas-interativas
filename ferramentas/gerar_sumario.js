@@ -126,7 +126,11 @@ lessons.forEach(l => { if (!/📍/.test(l.sub) && ESTADO_MAO[l.dir]) l.sub = "�
 lessons.forEach(l => { const m = l.sub.match(/📍\s*([^·]+?)\s*(·|$)/); if (m) (estados[m[1].trim()] = estados[m[1].trim()] || []).push({ dir: l.dir, level: l.level, short: l.short, rev: l.rev, foco: l.sub.split(" · ").slice(1).join(" · ") }); });
 lessons.forEach(l => { const m = l.sub.match(/📍\s*([^·]+?)\s*(·|$)/); l.estado = m ? m[1].trim() : ""; });
 
-const out = { gerado: new Date().toISOString().slice(0, 10), niveis: NIVEIS, lessons, mapa, capasIguais, feitas, estados };
+/* livros-base (ferramentas/livros.json, de livros_gerar.py) */
+const livrosArq = path.join(REPO, "ferramentas/livros.json");
+const livros = fs.existsSync(livrosArq) ? JSON.parse(fs.readFileSync(livrosArq, "utf8")) : [];
+
+const out = { gerado: new Date().toISOString().slice(0, 10), niveis: NIVEIS, lessons, mapa, capasIguais, feitas, estados, livros };
 fs.mkdirSync(path.join(REPO, "sumario"), { recursive: true });
 fs.writeFileSync(path.join(REPO, "sumario/dados.js"), "/* Gerado por ferramentas/gerar_sumario.js — não edite à mão. */\nwindow.SUMARIO = " + JSON.stringify(out) + ";\n");
 console.log(`${lessons.length} aulas · ${mapa.length} temas · ${capasIguais.length} capas com nome repetido · ${feitas.length} aulas corrigidas`);
