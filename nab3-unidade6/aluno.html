@@ -124,6 +124,7 @@ input[type=text]:focus{border-color:var(--blue)}
     if (act.kind === "choice") return renderChoice();
     if (act.kind === "letters") return renderLetters();
     if (act.kind === "spin") return renderSpin();
+    if (act.kind === "vote") return renderVote();
     app.innerHTML = `<div class="card center"><p class="lead">Atividade em andamento na tela. 👀</p></div>${footer()}`; bindFooter();
   }
   let tick = null;
@@ -155,6 +156,25 @@ input[type=text]:focus{border-color:var(--blue)}
     bindFooter();
   }
   /* roda com força: segure o botão, a barra sobe e desce; solte para girar */
+  /* votação da turma: todos os celulares votam; dá para mudar o voto até fechar */
+  const myVote = {};
+  function renderVote() {
+    const a = act, ja = myVote[a.id];
+    app.innerHTML = `<h1>${esc(a.title)}</h1><div class="card"><div class="myturn" style="background:#8a4be0;color:#fff">🗳️ Votação da turma</div>
+      <p class="qt">${esc(a.q)}</p><div id="opts"></div><div id="fb">${ja != null ? `<div class="msg ok">✔ Voto enviado! Você pode mudar até a votação fechar.</div>` : ""}</div></div>${footer()}`;
+    const box = document.getElementById("opts"), fb = document.getElementById("fb");
+    a.o.forEach((x, i) => {
+      const b = document.createElement("button"); b.className = "opt" + (x.off ? " off" : "") + (ja === i ? " sel" : ""); b.textContent = x.t; b.disabled = !!x.off;
+      b.onclick = () => {
+        if (!conn || !conn.open) return noConn(fb);
+        myVote[a.id] = i; conn.send({ t: "vote", id: a.id, i });
+        box.querySelectorAll(".opt").forEach(y => y.classList.remove("sel")); b.classList.add("sel");
+        fb.innerHTML = `<div class="msg ok">✔ Voto enviado! Você pode mudar até a votação fechar.</div>`; if (navigator.vibrate) navigator.vibrate(40);
+      };
+      box.appendChild(b);
+    });
+    bindFooter();
+  }
   const spinDraft = {};
   function renderSpin() {
     const a = act;
