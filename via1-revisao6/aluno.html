@@ -60,6 +60,12 @@ input[type=text]:focus{border-color:var(--blue)}
 .abc button.hit{background:#e3f4ea}
 .abc button.miss{background:#fbe9e7}
 .abc button.off{opacity:.18}
+.spin-pad{position:relative;margin:14px auto 6px;width:220px;height:220px;border-radius:50%;border:0;font:inherit;font-size:22px;font-weight:900;color:#1d3557;background:radial-gradient(circle at 50% 35%,#fff6c2,#f2b705 60%,#c26a00);box-shadow:0 8px 0 #8a4b00,0 14px 26px rgba(0,0,0,.25);touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.spin-pad.hold{transform:translateY(5px);box-shadow:0 3px 0 #8a4b00,0 8px 16px rgba(0,0,0,.25)}
+.spin-pad small{display:block;font-size:14px;font-weight:800;margin-top:4px}
+.power{height:26px;border-radius:999px;background:#e6ebf2;overflow:hidden;margin:10px 0 4px;position:relative}
+.power i{position:absolute;inset:0 auto 0 0;width:0;background:linear-gradient(90deg,#2e8b57,#f2b705 55%,#c0392b)}
+.power b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900;color:#1d3557}
 </style>
 <link rel="stylesheet" href="../tema-aluno.css?v=1">
 <script src="../tema.js?v=1"></script>
@@ -117,6 +123,7 @@ input[type=text]:focus{border-color:var(--blue)}
     if (act.kind === "wait") return renderWait();
     if (act.kind === "choice") return renderChoice();
     if (act.kind === "letters") return renderLetters();
+    if (act.kind === "spin") return renderSpin();
     app.innerHTML = `<div class="card center"><p class="lead">Atividade em andamento na tela. 👀</p></div>${footer()}`; bindFooter();
   }
   let tick = null;
@@ -144,6 +151,28 @@ input[type=text]:focus{border-color:var(--blue)}
       };
       box.appendChild(b);
     });
+    if (a.secs) { let n = a.secs; tick = setInterval(() => { n--; const l = document.getElementById("left"); if (l) l.textContent = Math.max(0, n); if (n <= 0) clearInterval(tick); }, 1000); }
+    bindFooter();
+  }
+  /* roda com força: segure o botão, a barra sobe e desce; solte para girar */
+  function renderSpin() {
+    const a = act;
+    app.innerHTML = `<h1>${esc(a.title)}</h1><div class="card center">${yourTurn}<div class="qn">${esc(a.cat || "")}</div>
+      ${a.mask ? `<div class="mask">${a.mask.map(c => c === " " ? `<i class="gap"></i>` : `<span class="${c === "_" ? "blank" : ""}">${c === "_" ? "&nbsp;" : esc(c)}</span>`).join("")}</div>` : ""}
+      ${a.secs ? `<div class="qn">⏱ <b id="left">${a.secs}</b> s</div>` : ""}
+      <div class="power"><i id="pw"></i><b id="pwt">Força</b></div>
+      <button class="spin-pad" id="pad">🎡 SEGURE<small>e solte para girar</small></button>
+      ${a.vowel ? `<button class="btn ghost" id="vog">🔤 Comprar vogal (−200)</button>` : ""}${a.solve ? `<button class="btn ghost" id="res">🗣️ Vou resolver!</button>` : ""}
+      <div id="fb"></div></div>${footer()}`;
+    const pad = document.getElementById("pad"), pw = document.getElementById("pw"), pwt = document.getElementById("pwt"), fb = document.getElementById("fb");
+    let t0 = 0, raf = 0, f = 0, done = false;
+    const send = i => { if (!conn || !conn.open) return noConn(fb); done = true; app.querySelectorAll("button").forEach(y => y.disabled = true); conn.send({ t: "choice", id: a.id, i }); fb.innerHTML = `<div class="msg">Olhe para a tela! 👀</div>`; };
+    const loop = now => { const k = ((now - t0) / 1100) % 2; f = k < 1 ? k : 2 - k; pw.style.width = (f * 100) + "%"; pwt.textContent = "Força " + Math.round(f * 100) + "%"; raf = requestAnimationFrame(loop); };
+    const down = e => { e.preventDefault(); if (done || t0) return; t0 = performance.now(); pad.classList.add("hold"); if (navigator.vibrate) navigator.vibrate(30); raf = requestAnimationFrame(loop); };
+    const up = e => { e.preventDefault(); if (done || !t0) return; cancelAnimationFrame(raf); pad.classList.remove("hold"); if (navigator.vibrate) navigator.vibrate([40, 30, 80]); send("GIRAR:" + Math.max(.05, f).toFixed(2)); };
+    pad.addEventListener("pointerdown", down); pad.addEventListener("pointerup", up); pad.addEventListener("pointercancel", up); pad.addEventListener("pointerleave", e => { if (t0 && !done) up(e); });
+    const v = document.getElementById("vog"), r = document.getElementById("res");
+    if (v) v.onclick = () => send("VOGAL"); if (r) r.onclick = () => send("RESOLVER");
     if (a.secs) { let n = a.secs; tick = setInterval(() => { n--; const l = document.getElementById("left"); if (l) l.textContent = Math.max(0, n); if (n <= 0) clearInterval(tick); }, 1000); }
     bindFooter();
   }

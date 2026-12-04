@@ -35,8 +35,9 @@ S.push({ type: "html", menu: "Como jogar", html: `
     <p>★★★ <b>Difícil</b> · bônus 1000 · ${nDif(3)} palavras</p>
     <p style="font-size:.85em;color:var(--muted)">A dificuldade vem da própria palavra: o nível do vocabulário (NAB1 → VIA), o tamanho e as letras raras (J, Q, X, Z, K, W, Y, H).</p>
     <p style="margin-top:10px"><b>🏁 Partida</b>: 3, 5, 7 ou 10 rodadas, uma palavra por rodada. As equipes se alternam para começar. Vence quem somar mais pontos.</p>
-    <p style="margin-top:10px"><b>⏱ Ritmo de auditório</b>: cada jogada tem relógio (10, 15 ou 20 s). Acabou o tempo, <b>buzina</b> e passa a vez. Ao resolver, o <b>tambor</b> rufa antes do veredito e a plateia aplaude!</p>
-    <p style="margin-top:10px">📱 Com a <b>Sala</b>, o aluno da vez escolhe a letra pelo celular.</p>
+    <p style="margin-top:10px"><b>🎡 A roda gira sozinha</b> no começo de cada vez. Se o aluno da vez estiver na 📱 Sala, ele gira pelo celular: segura o botão, escolhe a força e solta.</p>
+    <p style="margin-top:10px"><b>⏱ Ritmo de auditório</b>: cada jogada tem relógio (30 s; dá para mudar). Acabou o tempo, <b>buzina</b> e passa a vez. Ao resolver, o <b>tambor</b> rufa antes do veredito e a plateia aplaude!</p>
+    <p style="margin-top:10px">📱 Com a <b>Sala</b>, o aluno da vez gira a roda, escolhe a letra, compra vogal ou avisa que vai resolver pelo celular.</p>
   </div>
 </div>` });
 

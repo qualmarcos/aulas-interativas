@@ -13,7 +13,10 @@
    • Resolver: a equipe diz a palavra inteira. Acertou: leva o que juntou na rodada + bônus da dificuldade
      (fácil 300 · médio 600 · difícil 1000). A outra equipe perde o que juntou nesta rodada. Errou: passa a vez.
    • A dificuldade vem da palavra: nível do vocabulário + tamanho + letras raras (J, Q, X, Z, K, W, Y, H).
-   • RITMO DE PROGRAMA DE AUDITÓRIO: relógio por jogada (10, 15 ou 20 s; ou sem tempo). Acabou o tempo: buzina e passa a vez.
+   • A RODA GIRA SOZINHA no começo de cada vez (dá para desligar: "🎡 Roda automática"). Se o aluno da vez
+     estiver na 📱 Sala, quem gira é ele: segura o botão no celular, escolhe a força e solta.
+     Depois de acertar uma letra, a equipe decide (girar, vogal ou resolver) dentro do tempo.
+   • RITMO DE PROGRAMA DE AUDITÓRIO: relógio por jogada (15, 30 ou 45 s; ou sem tempo; padrão 30 s). Acabou o tempo: buzina e passa a vez.
      Ao resolver, o tambor rufa antes do veredito; a plateia (sons em sons/, créditos no slide "Créditos dos sons")
      aplaude, vibra, faz "ohhh" e a buzina toca nos erros. O botão 🔊/🔇 do topo desliga tudo.
    • A partida tem rodadas (uma palavra por rodada; as equipes se alternam para começar).
@@ -98,6 +101,80 @@
 .dic-e .m{float:right;font-size:12px;font-weight:800;color:var(--c)}
 .dic-e .c{display:block;font-size:12px;font-weight:800;color:var(--muted);margin-top:1px}
 .dic-e p{margin:3px 0 0;font-size:14px;line-height:1.4}
+/* palco de auditório: azul profundo, dourado e luzes */
+.slide:has(.gl-stage){background:radial-gradient(ellipse 80% 55% at 50% -8%,rgba(122,92,255,.55),transparent 70%),radial-gradient(ellipse 60% 50% at 50% 110%,rgba(30,120,255,.35),transparent 70%),linear-gradient(180deg,#0b0a3a,#120c55 45%,#070627);position:relative;overflow:hidden}
+.slide:has(.gl-stage)::before{content:"";position:absolute;inset:-20% -10% auto;height:120%;pointer-events:none;background:conic-gradient(from 200deg at 15% -5%,transparent 0 8deg,rgba(255,255,255,.07) 10deg 16deg,transparent 18deg 360deg),conic-gradient(from 130deg at 85% -5%,transparent 0 8deg,rgba(255,255,255,.07) 10deg 16deg,transparent 18deg 360deg);animation:glBeams 9s ease-in-out infinite alternate}
+@keyframes glBeams{to{transform:translateX(3%) rotate(1.5deg)}}
+.gl-stage{position:relative;color:#eef1ff}
+.gl-stage h1{color:#ffd75e;text-shadow:0 0 18px rgba(255,200,60,.45),0 3px 0 rgba(0,0,0,.35)}
+.gl-stage .kicker,.gl-stage .kicker span{color:#b9c2ff;border-color:rgba(255,215,94,.35)}
+.gl-stage .lead,.gl-stage .tip,.gl-stage .gl-note,.gl-stage .gl-hint,.gl-stage .gl-def,.gl-stage small{color:#c9cffc!important}
+.gl-stage .tag,.gl-stage .round-badge,.gl-stage .rounds-sel b{background:rgba(255,255,255,.08);color:#ffe7a3;border:1px solid rgba(255,215,94,.4)}
+.gl-stage .rounds-sel b{background:none;border:0}
+.gl-stage .chip,.gl-stage select.chip{background:rgba(8,12,70,.75);color:#e8ebff;border:2px solid rgba(255,215,94,.55)}
+.gl-stage .chip.sel{background:linear-gradient(180deg,#ffe48a,#d9a520);color:#1a1150;border-color:#ffe48a}
+.gl-stage .card.gl-card{background:linear-gradient(180deg,rgba(25,22,110,.92),rgba(10,9,55,.95));border:2px solid rgba(255,215,94,.6);box-shadow:0 0 0 6px rgba(255,215,94,.08),0 0 40px rgba(90,70,255,.35),inset 0 1px 0 rgba(255,255,255,.12);color:#eef1ff}
+.gl-stage .btn{--hx:14px;clip-path:polygon(var(--hx) 0,calc(100% - var(--hx)) 0,100% 50%,calc(100% - var(--hx)) 100%,var(--hx) 100%,0 50%);padding:11px 30px;border:2px solid transparent;border-radius:0;background:linear-gradient(180deg,#2a4fd6,#0d1d7a) padding-box,linear-gradient(180deg,#ffe48a,#b9790f) border-box;color:#fff;font-weight:900;box-shadow:none;text-shadow:0 1px 0 rgba(0,0,0,.4)}
+.gl-stage .btn:hover:not(:disabled){filter:brightness(1.18)}
+.gl-stage .btn.green{background:linear-gradient(180deg,#ffe48a,#d9a520) padding-box,linear-gradient(180deg,#fff3c4,#9a6200) border-box;color:#1a1150;text-shadow:none}
+.gl-stage .btn.red{background:linear-gradient(180deg,#e5534b,#8e1b14) padding-box,linear-gradient(180deg,#ffe48a,#b9790f) border-box}
+.gl-stage .btn.ghost{background:linear-gradient(180deg,#1b2a8f,#0a1150) padding-box,linear-gradient(180deg,rgba(255,228,138,.8),rgba(185,121,15,.8)) border-box;color:#e8ebff}
+.gl-stage .btn:disabled{opacity:.35}
+.gl-stage .team-panel{background:linear-gradient(180deg,rgba(30,26,120,.9),rgba(12,10,60,.92));border:2px solid rgba(255,215,94,.35);color:#eef1ff}
+.gl-stage .team-panel.turn{border-color:#ffd75e;box-shadow:0 0 0 4px rgba(255,215,94,.25),0 0 30px rgba(255,215,94,.35)}
+.gl-stage .tp-name{color:#fff}.gl-stage .tp-score{background:linear-gradient(180deg,#ffe48a,#d9a520);color:#1a1150}
+.gl-stage .tp-turn,.gl-stage .tp-count,.gl-stage .tp-empty{color:#c9cffc}
+.gl-stage .team-panel.turn .tp-turn{color:#ffd75e}
+.gl-stage .tp-member{background:rgba(255,255,255,.08);color:#eef1ff}.gl-stage .tp-member.now{background:rgba(255,215,94,.2);border-color:#ffd75e}
+.gl-stage .turn-badge{background:linear-gradient(180deg,#ffe48a,#d9a520);color:#1a1150}
+.gl-stage .gl-board{background:radial-gradient(ellipse at 50% 0,#22309e,#0b1050 70%);box-shadow:inset 0 0 0 3px #d9a520,inset 0 0 0 7px #0b1050,inset 0 0 0 9px rgba(255,215,94,.5),0 0 34px rgba(80,110,255,.45)}
+.gl-stage .gl-tile{background:linear-gradient(180deg,#ffffff,#e6e9ff);color:#120c55;box-shadow:inset 0 -4px 0 rgba(0,0,0,.15),0 0 0 2px #d9a520}
+.gl-stage .gl-tile.h{background:linear-gradient(180deg,#2f55e0,#13238f);box-shadow:inset 0 -4px 0 rgba(0,0,0,.3),0 0 0 2px #d9a520,inset 0 0 12px rgba(120,160,255,.6)}
+.gl-stage .gl-tile.sym{background:transparent;box-shadow:none;color:#ffd75e}
+.gl-stage .gl-tile.new{background:linear-gradient(180deg,#fff7cf,#ffd75e)}
+.gl-stage .gl-keys button{clip-path:polygon(8px 0,calc(100% - 8px) 0,100% 50%,calc(100% - 8px) 100%,8px 100%,0 50%);width:46px;border:0;border-radius:0;background:linear-gradient(180deg,#2a4fd6,#0d1d7a);color:#fff}
+.gl-stage .gl-keys button.v{background:linear-gradient(180deg,#8a4be0,#3d1a8a)}
+.gl-stage .gl-keys button.hit{background:linear-gradient(180deg,#3fcf86,#13713f);color:#fff}
+.gl-stage .gl-keys button.miss{background:linear-gradient(180deg,#e5534b,#7a1510);color:#fff}
+.gl-stage .gl-pots span{background:linear-gradient(180deg,rgba(255,255,255,.1),rgba(255,255,255,.03));border:1px solid rgba(255,215,94,.45);color:#eef1ff}
+.gl-stage .gl-pots b{color:#ffd75e}
+.gl-stage .gl-status{color:#fff}.gl-stage .gl-status .v{color:#ffd75e}
+.gl-stage .gl-hubval{background:radial-gradient(circle at 50% 35%,#fff6c2,#ffd75e 60%,#c8901a);border-color:#fff3c4;color:#1a1150}
+.gl-stage .gl-pointer{border-top-color:#ffd75e;filter:drop-shadow(0 0 6px rgba(255,215,94,.8))}
+.gl-stage .gl-wheel canvas{filter:drop-shadow(0 0 22px rgba(255,215,94,.35)) drop-shadow(0 10px 18px rgba(0,0,0,.5))}
+.gl-stage .gl-solve{background:rgba(255,215,94,.12);border-color:#ffd75e}
+.gl-stage .gl-solve input{background:#0b1050;color:#fff;border-color:#d9a520}
+.gl-stage .fb{color:#fff}
+.gl-stage .gl-clock{height:20px;background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 2px rgba(255,215,94,.5)}
+.gl-stage .gl-clock i{background:linear-gradient(90deg,#ffe48a,#d9a520)}
+.gl-stage .gl-clock b{color:#1a1150;font-size:13px}
+.gl-stage .gl-clock.mid i{background:linear-gradient(90deg,#ffb347,#e07b00)}
+.gl-stage .gl-clock.low i{background:linear-gradient(90deg,#ff6b6b,#b3261e)}
+.gl-stage .gl-clock.low b,.gl-stage .gl-clock.mid b{color:#fff}
+.gl-stage .gl-auto{font-weight:900;color:#ffd75e;min-height:1.3em;text-align:center;font-size:17px}
+.gl-stage .gl-power{width:100%;max-width:330px;height:12px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden;box-shadow:inset 0 0 0 1px rgba(255,215,94,.5)}
+.gl-stage .gl-power i{display:block;height:100%;width:0;background:linear-gradient(90deg,#3fcf86,#ffd75e 55%,#e5534b);transition:width .4s}
+/* barra de cima, progresso e navegação seguem o palco quando o jogo está na tela */
+body:has(.slide.on .gl-stage) #stage{background:#070627}
+body:has(.slide.on .gl-stage) #topbar{background:linear-gradient(180deg,#1a1468,#0b0a3a);border-bottom:2px solid #d9a520;box-shadow:0 2px 18px rgba(255,215,94,.25)}
+body:has(.slide.on .gl-stage) #topbar .brand{color:#ffd75e;text-shadow:0 0 10px rgba(255,215,94,.4)}
+body:has(.slide.on .gl-stage) #topbar button,body:has(.slide.on .gl-stage) #topbar .home{--hx:8px;clip-path:polygon(var(--hx) 0,calc(100% - var(--hx)) 0,100% 50%,calc(100% - var(--hx)) 100%,var(--hx) 100%,0 50%);border:1.5px solid transparent;border-radius:0;padding:5px 14px;background:linear-gradient(180deg,#2a4fd6,#0d1d7a) padding-box,linear-gradient(180deg,#ffe48a,#b9790f) border-box;color:#fff;font-weight:800}
+body:has(.slide.on .gl-stage) #topbar .score button{padding:3px 10px}
+body:has(.slide.on .gl-stage) #topbar button:hover,body:has(.slide.on .gl-stage) #topbar .home:hover{filter:brightness(1.2);transform:translateY(-1px)}
+body:has(.slide.on .gl-stage) #topbar button.on{background:linear-gradient(180deg,#ffe48a,#d9a520) padding-box,linear-gradient(180deg,#fff3c4,#9a6200) border-box;color:#1a1150}
+body:has(.slide.on .gl-stage) #topbar .score b{color:#ffd75e}
+body:has(.slide.on .gl-stage) #topbar .tname{color:#e8ebff}
+body:has(.slide.on .gl-stage) #progress{background:#0b0a3a}
+body:has(.slide.on .gl-stage) #progress div{background:linear-gradient(90deg,#d9a520,#ffe48a);box-shadow:0 0 10px rgba(255,215,94,.6)}
+body:has(.slide.on .gl-stage) #nav{background:linear-gradient(0deg,#1a1468,#0b0a3a);border-top:2px solid #d9a520;color:#e8ebff}
+body:has(.slide.on .gl-stage) #nav .btn{--hx:12px;clip-path:polygon(var(--hx) 0,calc(100% - var(--hx)) 0,100% 50%,calc(100% - var(--hx)) 100%,var(--hx) 100%,0 50%);border:2px solid transparent;border-radius:0;padding:9px 28px;box-shadow:none;background:linear-gradient(180deg,#2a4fd6,#0d1d7a) padding-box,linear-gradient(180deg,#ffe48a,#b9790f) border-box;color:#fff;font-weight:900}
+body:has(.slide.on .gl-stage) #nav #bNext{background:linear-gradient(180deg,#ffe48a,#d9a520) padding-box,linear-gradient(180deg,#fff3c4,#9a6200) border-box;color:#1a1150}
+body:has(.slide.on .gl-stage) #count{color:#ffd75e;font-weight:800}
+.gl-stage .btn.gold{background:linear-gradient(180deg,#ffe48a,#d9a520) padding-box,linear-gradient(180deg,#fff3c4,#9a6200) border-box;color:#1a1150;text-shadow:none}
+.gl-stage .turnbar{background:linear-gradient(180deg,rgba(30,26,120,.9),rgba(12,10,60,.92));border:1px solid rgba(255,215,94,.4);border-left:6px solid #ffd75e;color:#eef1ff}
+.gl-stage .turnbar .tb-tally,.gl-stage .turnbar .tb-rule,.gl-stage .turnbar small{color:#c9cffc}
+.gl-stage .turnbar .tb-tally b{color:#ffd75e}
+.gl-stage select.chip option{background:#0b1050;color:#fff}
 /* ritmo de auditório */
 .gl-clock{position:relative;height:16px;border-radius:999px;background:rgba(0,0,0,.08);overflow:hidden;margin:2px 0 8px;max-width:640px}
 .gl-clock i{position:absolute;inset:0 auto 0 0;width:100%;background:linear-gradient(90deg,#2e8b57,#4cc38a);border-radius:999px;transition:width .1s linear}
@@ -172,16 +249,17 @@
 
   /* ---------- a roda ---------- */
   const SEG = [500, 200, "PASSA", 300, 800, 150, 400, "PERDE", 250, 600, 100, "PASSA", 350, 1000, 450, 700];
-  const CORES = ["#1f8f4e", "#145da1", "#c26a00", "#6b4598", "#a6462d", "#0d7c8c", "#b8860b", "#c2185b"];
-  const segCor = (v, i) => v === "PERDE" ? "#151515" : v === "PASSA" ? "#eef2f4" : CORES[i % CORES.length];
+  const CORES = ["#2747c9", "#6a2fb8", "#c8901a", "#0e7f9a", "#b8326a", "#1d63d6", "#8a4be0", "#b97a12"];
+  const segCor = (v, i) => v === "PERDE" ? "#0a0a14" : v === "PASSA" ? "#f3f1ff" : CORES[i % CORES.length];
   const segTxt = v => v === "PERDE" ? ["PERDE", "TUDO"] : ["PASSA", "A VEZ"];
 
   function R_letras(s, el) {
     header(s, el, "Jogo");
     const keyR = PFX + "rodadas", keyD = PFX + "dif";
-    const keyT = PFX + "tempo";
-    let ROUNDS = 5, dif = 0, cat = "Todas", TEMPO = 15;
-    try { ROUNDS = +localStorage.getItem(keyR) || 5; dif = +localStorage.getItem(keyD) || 0; const t = localStorage.getItem(keyT); if (t !== null) TEMPO = +t; } catch (e) {}
+    const keyT = PFX + "tempo30", keyA = PFX + "auto";
+    let ROUNDS = 5, dif = 0, cat = "Todas", TEMPO = 30, AUTO = true;
+    try { ROUNDS = +localStorage.getItem(keyR) || 5; dif = +localStorage.getItem(keyD) || 0; const t = localStorage.getItem(keyT); if (t !== null) TEMPO = +t; AUTO = localStorage.getItem(keyA) !== "0"; } catch (e) {}
+    el.classList.add("gl-stage");
     Plateia.preload();
     const cats = (window.DICIONARIO || []).map(c => c.c);
     const match = { played: 0, pts: [0, 0], done: false, start: 0 };
@@ -206,24 +284,26 @@
     }
     const tsel = h("span", "rounds-sel");
     function paintTempo() {
-      tsel.innerHTML = `<b>⏱ Tempo por jogada:</b> ` + [[0, "Sem"], [10, "10 s"], [15, "15 s"], [20, "20 s"]].map(([n, t]) => `<button class="chip${n === TEMPO ? " sel" : ""}" data-n="${n}">${t}</button>`).join("");
+      tsel.innerHTML = `<b>⏱ Tempo por jogada:</b> ` + [[0, "Sem"], [15, "15 s"], [30, "30 s"], [45, "45 s"]].map(([n, t]) => `<button class="chip${n === TEMPO ? " sel" : ""}" data-n="${n}">${t}</button>`).join("");
       tsel.querySelectorAll("button").forEach(b => b.onclick = () => { TEMPO = +b.dataset.n; try { localStorage.setItem(keyT, TEMPO); } catch (e) {} Sound.tock(); paintTempo(); if (cur) startClock(); });
     }
+    const bAuto = h("button", "chip"); const paintAuto = () => { bAuto.className = "chip" + (AUTO ? " sel" : ""); bAuto.textContent = AUTO ? "🎡 Roda automática: sim" : "🎡 Roda automática: não"; };
+    bAuto.onclick = () => { AUTO = !AUTO; try { localStorage.setItem(keyA, AUTO ? "1" : "0"); } catch (e) {} Sound.tock(); paintAuto(); if (AUTO) scheduleAuto(); else cancelAuto(); };
     const bNew = h("button", "btn ghost", "🔄 Nova partida"); bNew.onclick = () => { Sound.whoosh(); newMatch(); };
-    paintRounds(); paintDif(); paintCount(); paintTempo(); tools.append(rsel, tsel, bNew); el.appendChild(tools);
+    paintRounds(); paintDif(); paintCount(); paintTempo(); paintAuto(); tools.append(rsel, tsel, bAuto, bNew); el.appendChild(tools);
 
     const arena = h("div", "hang-arena"), box = h("div", "card gl-card");
     const opt = { turn: true, score: t => match.pts[t], label: "pontos na partida" };
     arena.append(Teams.panel(0, opt), box, Teams.panel(1, opt)); el.appendChild(arena);
     box.innerHTML = `<div class="gl-head"><div class="gl-round"></div><span class="tag gl-cat"></span><span class="tag gl-dif"></span><span class="tag gl-len"></span></div>
       <div class="gl-board"></div><div class="gl-hint"></div>
-      <div class="gl-play"><div class="gl-wheelbox"><div class="gl-wheel"><div class="gl-pointer"></div><canvas width="660" height="660"></canvas><div class="gl-hubval"></div></div><button class="btn green gl-spin">🎡 Girar a roda</button></div>
+      <div class="gl-play"><div class="gl-wheelbox"><div class="gl-wheel"><div class="gl-pointer"></div><canvas width="660" height="660"></canvas><div class="gl-hubval"></div></div><div class="gl-power"><i></i></div><div class="gl-auto"></div><button class="btn green gl-spin">🎡 Girar a roda</button></div>
       <div class="gl-ctrl"><div class="gl-turn"></div><div class="gl-clock off"><i></i><b></b></div><div class="gl-pots"></div><div class="gl-status"></div><div class="gl-note"></div><div class="gl-keys"></div>
       <div class="row gl-actions"></div><div class="gl-solve"></div><div class="fb"></div><div class="gl-def"></div><div class="tans"></div></div></div>
       <div class="match-end"></div><div class="gl-flash"></div>`;
     const $ = q => box.querySelector(q), cv = $("canvas"), ctx = cv.getContext("2d"), keys = $(".gl-keys");
     ABC.forEach(L => { const b = h("button", VOG.has(L) ? "v" : null, L); b.dataset.l = L; b.onclick = () => guess(L); keys.appendChild(b); });
-    const bSpin = $(".gl-spin"); bSpin.onclick = spin;
+    const bSpin = $(".gl-spin"); bSpin.onclick = () => spin();
     const bVow = h("button", "btn ghost", "🔤 Comprar vogal (−200)"), bSolve = h("button", "btn", "🗣️ Resolver"),
       bHint = h("button", "btn ghost", "💡 Definição (−200)"), bPass = h("button", "btn ghost", "⇄ Passar a vez"),
       bSwap = h("button", "btn ghost", "⤼ Trocar palavra"), bNext = h("button", "btn green", "Próxima rodada ›");
@@ -235,12 +315,32 @@
     bSwap.onclick = () => { if (started()) return; Sound.whoosh(); next(true); };
     bNext.onclick = () => { Sound.whoosh(); next(); };
     const T = () => Teams.turn;
-    let judging = false;
+    let judging = false, fresh = true, autoT = null, autoN = 0;
+    /* o aluno da vez está conectado pela Sala? então ele gira pelo celular */
+    const celular = () => { const p = phoneTurn(); return p && (Sala.students || []).some(x => x.online && x.name === p) ? p : null; };
+    function cancelAuto() { clearTimeout(autoT); autoT = null; const a = $(".gl-auto"); if (a) a.textContent = ""; }
+    function scheduleAuto() {
+      cancelAuto();
+      if (!cur || over || match.done || spinning || judging || phase !== "acao" || !fresh) return;
+      const quem = celular();
+      if (quem) { $(".gl-auto").textContent = `📱 ${quem} gira pelo celular`; return; }
+      if (!AUTO || !faltam(x => !VOG.has(x))) return;
+      autoN = 3;
+      const passo = () => {
+        if (!cur || over || spinning || judging || phase !== "acao" || !fresh) return cancelAuto();
+        if (!visivel() || document.hidden) { autoT = setTimeout(passo, 400); return; }
+        if (celular()) return scheduleAuto();
+        if (autoN > 0) { $(".gl-auto").textContent = `A roda gira sozinha em ${autoN}…`; Sound.tock(); autoN--; autoT = setTimeout(passo, 700); }
+        else { $(".gl-auto").textContent = ""; autoT = null; spin(.35 + Math.random() * .6); }
+      };
+      autoT = setTimeout(passo, 600);
+    }
     function flash(txt, cls = "") { const f = $(".gl-flash"); f.className = "gl-flash"; f.innerHTML = txt; void f.offsetWidth; f.className = "gl-flash go " + cls; }
     /* relógio por jogada (pausa quando o slide não está à vista) */
     const clock = { end: 0, t: null, last: -1, prev: 0 };
     const visivel = () => { const sl = el.closest(".slide"); return !sl || sl.classList.contains("on"); };
     function stopClock() { clearInterval(clock.t); clock.t = null; paintClock(); }
+    window.addEventListener("sala-mudou", () => { if (cur && fresh && phase === "acao" && !spinning) scheduleAuto(); });
     function startClock() {
       clearInterval(clock.t); clock.t = null; clock.last = -1;
       if (TEMPO && cur && !over && !match.done && !spinning && !judging) { clock.end = performance.now() + TEMPO * 1000; clock.prev = performance.now(); clock.t = setInterval(tickClock, 100); }
@@ -272,26 +372,32 @@
         const a0 = rot + i * a - Math.PI / 2 - a / 2;
         ctx.beginPath(); ctx.moveTo(0, 0); ctx.arc(0, 0, R, a0, a0 + a); ctx.closePath(); ctx.fillStyle = segCor(v, i); ctx.fill();
         ctx.strokeStyle = "rgba(255,255,255,.85)"; ctx.lineWidth = 3; ctx.stroke();
-        ctx.save(); ctx.rotate(a0 + a / 2); ctx.textAlign = "right"; ctx.fillStyle = v === "PASSA" ? "#1d3557" : "#fff";
+        ctx.save(); ctx.rotate(a0 + a / 2); ctx.textAlign = "right"; ctx.fillStyle = v === "PASSA" ? "#1a1150" : "#fff";
         if (typeof v === "number") { ctx.font = "900 40px Nunito, sans-serif"; ctx.fillText(v, R - 18, 14); }
         else { ctx.font = "900 23px Nunito, sans-serif"; const [l1, l2] = segTxt(v); ctx.fillText(l1, R - 16, -4); ctx.fillText(l2, R - 16, 22); }
         ctx.restore();
       });
-      ctx.beginPath(); ctx.arc(0, 0, R, 0, 2 * Math.PI); ctx.lineWidth = 10; ctx.strokeStyle = "#0b3d2c"; ctx.stroke();
-      for (let i = 0; i < n; i++) { const ang = rot + i * a - Math.PI / 2 - a / 2; ctx.beginPath(); ctx.arc(Math.cos(ang) * (R - 2), Math.sin(ang) * (R - 2), 6, 0, 2 * Math.PI); ctx.fillStyle = "#f4d35e"; ctx.fill(); }
+      const aro = ctx.createLinearGradient(-R, -R, R, R); aro.addColorStop(0, "#fff3c4"); aro.addColorStop(.5, "#d9a520"); aro.addColorStop(1, "#8a5a00");
+      ctx.beginPath(); ctx.arc(0, 0, R, 0, 2 * Math.PI); ctx.lineWidth = 14; ctx.strokeStyle = aro; ctx.stroke();
+      const pisca = Math.floor(performance.now() / 320) % 2;
+      for (let i = 0; i < n * 2; i++) { const ang = i * a / 2 - Math.PI / 2; const on = (i + pisca) % 2 === 0; ctx.beginPath(); ctx.arc(Math.cos(ang) * (R - 1), Math.sin(ang) * (R - 1), 5.5, 0, 2 * Math.PI); ctx.fillStyle = on ? "#fffbe0" : "#a37415"; ctx.shadowColor = on ? "#ffe48a" : "transparent"; ctx.shadowBlur = on ? 12 : 0; ctx.fill(); }
+      ctx.shadowBlur = 0;
       ctx.restore();
     }
     const segAt = r => { const n = SEG.length, a = 2 * Math.PI / n; let x = (-r) % (2 * Math.PI); if (x < 0) x += 2 * Math.PI; return Math.round(x / a) % n; };
-    function spin() {
-      if (phase !== "acao" || over || spinning || match.done) return;
+    function spin(forca) {
+      if (phase !== "acao" || over || spinning || match.done || judging) return;
       if (!faltam(x => !VOG.has(x))) return say("Não há mais consoantes: compre uma vogal ou resolva.");
+      cancelAuto(); fresh = false;
+      const f = forca == null ? .45 + Math.random() * .4 : Math.max(.05, Math.min(1, +forca || .5));
       spinning = true; spins++; stopClock(); Sound.whoosh(); paint();
-      const from = rot, dist = 2 * Math.PI * (2.5 + Math.random() * 1.5) + Math.random() * 2 * Math.PI, dur = 2500, t0 = performance.now();
+      const pw = $(".gl-power i"); pw.style.width = Math.round(f * 100) + "%";
+      const from = rot, dist = 2 * Math.PI * (1 + f * 4.5) + Math.random() * 2 * Math.PI, dur = 1300 + f * 2600, t0 = performance.now();
       let last = segAt(from);
       (function step(now) {
         const k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3); rot = from + dist * e; draw();
         const sg = segAt(rot); if (sg !== last) { last = sg; Sound.tick(1 + (1 - k) * .4); }
-        if (k < 1) requestAnimationFrame(step); else { spinning = false; land(SEG[segAt(rot)]); }
+        if (k < 1) requestAnimationFrame(step); else { spinning = false; setTimeout(() => { pw.style.width = "0"; }, 1200); land(SEG[segAt(rot)]); }
       })(t0);
     }
     function land(v) {
@@ -303,8 +409,8 @@
       say(`Vale <span class="v">${v}</span> por letra. ${Teams.name(t)}: diga uma <b>consoante</b>!`); paint(); startClock();
     }
     function turnOver(msg) {
-      Teams.nextTurn(); lastTurn = T(); phase = "acao"; val = 0;
-      say(`${msg} Agora é a vez de <b>${Teams.name(T())}</b>.`, "bad"); paint(); startClock();
+      Teams.nextTurn(); lastTurn = T(); phase = "acao"; val = 0; fresh = true;
+      say(`${msg} Agora é a vez de <b>${Teams.name(T())}</b>.`, "bad"); paint(); startClock(); setTimeout(scheduleAuto, 900);
     }
     function guess(L) {
       if (over || spinning || match.done || judging) return;
@@ -326,12 +432,12 @@
     }
     function openSolve() {
       if (over || spinning || match.done || judging || (phase !== "acao")) return;
-      stopClock(); const sv = $(".gl-solve"); sv.className = "gl-solve on";
+      cancelAuto(); stopClock(); const sv = $(".gl-solve"); sv.className = "gl-solve on";
       sv.innerHTML = `<b>🗣️ ${Teams.name(T())} resolve:</b><input type="text" placeholder="Diga em voz alta ou digite…" autocomplete="off"><button class="btn green" data-r="1">✔ Acertou</button><button class="btn red" data-r="0">✖ Errou</button><button class="btn ghost" data-r="x">Cancelar</button>`;
       const inp = sv.querySelector("input"); inp.focus();
       const check = () => { const a = norm(inp.value).replace(/[^A-Z]/g, ""), b = norm(cur.w).replace(/[^A-Z]/g, ""); if (a) judgeSolve(a === b); };
       inp.addEventListener("keydown", e => { e.stopPropagation(); if (e.key === "Enter") check(); if (e.key === "Escape") closeSolve(); });
-      sv.querySelectorAll("button").forEach(b => b.onclick = () => b.dataset.r === "x" ? (closeSolve(), startClock()) : judgeSolve(b.dataset.r === "1"));
+      sv.querySelectorAll("button").forEach(b => b.onclick = () => b.dataset.r === "x" ? (closeSolve(), startClock(), scheduleAuto()) : judgeSolve(b.dataset.r === "1"));
     }
     function closeSolve() { const sv = $(".gl-solve"); sv.className = "gl-solve"; sv.innerHTML = ""; }
     function shake() { box.classList.remove("shake"); void box.offsetWidth; box.classList.add("shake"); }
@@ -413,7 +519,7 @@
       if (!troca || match.played > 0) { const quem = (match.start + match.played) % 2; if (T() !== quem) Teams.nextTurn(); }
       called = new Set(); wrong = []; pot = [0, 0]; phase = "acao"; val = 0; hint = false; over = false; spins = 0;
       closeSolve(); $(".fb").className = "fb"; $(".fb").textContent = ""; $(".gl-hubval").textContent = "🎡";
-      lastTurn = T(); say(`${Teams.name(T())} começa: gire a roda!`); paint(); startClock();
+      lastTurn = T(); fresh = true; say(`${Teams.name(T())} começa: gire a roda!`); paint(); startClock(); setTimeout(scheduleAuto, 700);
     }
     /* teclado: letras; espaço = girar; Enter = próxima rodada */
     document.addEventListener("keydown", e => {
@@ -425,20 +531,31 @@
       else if (e.key === "Enter" && !over && phase === "acao") { e.preventDefault(); openSolve(); }
     });
     let lastTurn = null;
-    Teams.onChange(() => { if (!cur) return; if (T() !== lastTurn && lastTurn !== null && !over) { lastTurn = T(); if (!spinning && !judging) { phase = "acao"; val = 0; } startClock(); } paint(); });
+    Teams.onChange(() => { if (!cur) return; if (T() !== lastTurn && lastTurn !== null && !over) { lastTurn = T(); if (!spinning && !judging) { phase = "acao"; val = 0; fresh = true; } startClock(); scheduleAuto(); } paint(); });
     /* celular: o aluno da vez escolhe a letra */
     s._phone = () => {
       if (!cur) return null; const p = phoneTurn(); if (!p) return null;
-      const id = `gira-${match.played}-${spins}-${called.size}-${phase}`;
+      const id = `gira-${match.played}-${spins}-${called.size}-${phase}-${spinning ? 1 : 0}-${judging ? 1 : 0}-${T()}`;
+      const left = clock.t ? Math.max(1, Math.ceil((clock.end - performance.now()) / 1000)) : 0;
+      if (!over && !match.done && !judging && !spinning && phase === "acao" && celular() === p)
+        return { kind: "spin", id, only: p, title: "🎡 Sua vez de girar!", cat: `${cur.i} ${cur.c}`, mask: [...cur.w].map(c => !isL(c) ? c : called.has(norm(c)) ? c : "_"),
+          vowel: pot[T()] >= 200 && faltam(x => VOG.has(x)), solve: true, secs: left };
       if (over || match.done || (phase !== "consoante" && phase !== "vogal"))
-        return { kind: "wait", id, title: s.title, turn: p, note: over ? "A palavra era: " + cur.w : phase === "acao" ? "Gire a roda na tela!" : "" };
+        return { kind: "wait", id, title: s.title, turn: p, note: over ? "A palavra era: " + cur.w : spinning ? "🎡 A roda está girando…" : judging ? "🥁 Será que acertou?" : phase === "acao" ? "Olhe para a tela!" : "" };
       return { kind: "letters", id, only: p, title: phase === "vogal" ? "Escolha uma vogal" : `Vale ${val} por letra: escolha uma consoante`, cat: `${cur.i} ${cur.c}`,
         mask: [...cur.w].map(c => !isL(c) ? c : called.has(norm(c)) ? c : "_"), used: [...called], wrong, lives: 0,
         off: ABC.filter(L => phase === "vogal" ? !VOG.has(L) : VOG.has(L)) };
     };
-    s._pick = L => { if (/^[A-Z]$/.test(String(L))) guess(String(L)); };
+    s._pick = L => {
+      L = String(L);
+      if (/^GIRAR:/.test(L)) { const f = parseFloat(L.slice(6)); flash(`💪 ${Math.round(f * 100)}%`); spin(f); }
+      else if (L === "VOGAL") bVow.onclick();
+      else if (L === "RESOLVER") openSolve();
+      else if (/^[A-Z]$/.test(L)) guess(L);
+    };
+    setInterval(() => { if (!spinning && visivel()) draw(); }, 320);
     draw(); match.start = T(); next(true);
-    el.appendChild(h("p", "tip", "Toque nas letras ou use o teclado (espaço = girar a roda · Enter = resolver / próxima rodada). ⏱ O relógio corre a cada jogada; acabou o tempo, passa a vez. Os acentos e o Ç aparecem sozinhos (A revela Á, Ã, Â; C revela Ç). O botão ✔ Respostas mostra a palavra só para o professor."));
+    el.appendChild(h("p", "tip", "Toque nas letras ou use o teclado (espaço = girar a roda · Enter = resolver / próxima rodada). 🎡 No começo de cada vez a roda gira sozinha; se o aluno da vez estiver na 📱 Sala, ele gira pelo celular escolhendo a força. ⏱ Acabou o tempo, passa a vez. Os acentos e o Ç aparecem sozinhos (A revela Á, Ã, Â; C revela Ç). O botão ✔ Respostas mostra a palavra só para o professor."));
   }
 
   /* ---------- dicionário consultável ---------- */
