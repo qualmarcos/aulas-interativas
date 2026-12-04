@@ -15,7 +15,7 @@ JOGOS = [
          desc="Verdadeiro ou falso sobre o Brasil e a língua portuguesa, por categorias."),
     dict(dir="jogos-letras", pfx="jogos-letras-", short="Jogos · Gira-Letras",
          desc="Gira-Letras: roda de pontos e painel de letras com um dicionário de português do Brasil.",
-         extra=["dicionario.js", "letras.js?v=3"]),  # scripts do próprio jogo, carregados antes de content.js
+         extra=["dicionario.js", "letras.js?v=4"]),  # scripts do próprio jogo, carregados antes de content.js
 ]
 
 for j in JOGOS:

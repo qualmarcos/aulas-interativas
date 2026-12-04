@@ -13,8 +13,10 @@
    • Resolver: a equipe diz a palavra inteira. Acertou: leva o que juntou na rodada + bônus da dificuldade
      (fácil 300 · médio 600 · difícil 1000). A outra equipe perde o que juntou nesta rodada. Errou: passa a vez.
    • A dificuldade vem da palavra: nível do vocabulário + tamanho + letras raras (J, Q, X, Z, K, W, Y, H).
+   • ▶ INICIAR: a partida só começa (relógio e roda) quando o professor toca no botão sobre o painel.
    • A RODA GIRA SOZINHA no começo de cada vez (dá para desligar: "🎡 Roda automática"). Se o aluno da vez
      estiver na 📱 Sala, quem gira é ele: segura o botão no celular, escolhe a força e solta.
+     Para resolver, o aluno escreve a palavra no celular; o telão confere sozinho (com o tambor).
      Depois de acertar uma letra, a equipe decide (girar, vogal ou resolver) dentro do tempo.
    • RITMO DE PROGRAMA DE AUDITÓRIO: relógio por jogada (15, 30 ou 45 s; ou sem tempo; padrão 30 s). Acabou o tempo: buzina e passa a vez.
      Ao resolver, o tambor rufa antes do veredito; a plateia (sons em sons/, créditos no slide "Créditos dos sons")
@@ -175,6 +177,13 @@ body:has(.slide.on .gl-stage) #count{color:#ffd75e;font-weight:800}
 .gl-stage .turnbar .tb-tally,.gl-stage .turnbar .tb-rule,.gl-stage .turnbar small{color:#c9cffc}
 .gl-stage .turnbar .tb-tally b{color:#ffd75e}
 .gl-stage select.chip option{background:#0b1050;color:#fff}
+.gl-start{position:absolute;inset:0;z-index:6;display:none;align-items:center;justify-content:center;flex-direction:column;gap:12px;background:radial-gradient(ellipse at 50% 40%,rgba(40,30,140,.82),rgba(5,4,30,.92));border-radius:inherit}
+.gl-start.on{display:flex}
+.gl-start button{font:inherit;font-size:clamp(28px,3.4vw,48px);font-weight:900;letter-spacing:.06em;padding:18px 64px;border:3px solid transparent;cursor:pointer;color:#1a1150;clip-path:polygon(28px 0,calc(100% - 28px) 0,100% 50%,calc(100% - 28px) 100%,28px 100%,0 50%);background:linear-gradient(180deg,#fff3c4,#ffd75e 45%,#d9a520) padding-box,linear-gradient(180deg,#fff,#9a6200) border-box;animation:glGlow 1.2s ease-in-out infinite alternate}
+.gl-start button:hover{filter:brightness(1.1)}
+.gl-start p{margin:0;color:#c9cffc;font-weight:800;font-size:17px;text-align:center}
+@keyframes glGlow{from{filter:drop-shadow(0 0 6px rgba(255,215,94,.4))}to{filter:drop-shadow(0 0 22px rgba(255,215,94,.95))}}
+.gl-said{font-size:clamp(20px,2vw,28px);font-weight:900;color:#ffd75e;letter-spacing:.04em}
 /* ritmo de auditório */
 .gl-clock{position:relative;height:16px;border-radius:999px;background:rgba(0,0,0,.08);overflow:hidden;margin:2px 0 8px;max-width:640px}
 .gl-clock i{position:absolute;inset:0 auto 0 0;width:100%;background:linear-gradient(90deg,#2e8b57,#4cc38a);border-radius:999px;transition:width .1s linear}
@@ -300,10 +309,11 @@ body:has(.slide.on .gl-stage) #count{color:#ffd75e;font-weight:800}
       <div class="gl-play"><div class="gl-wheelbox"><div class="gl-wheel"><div class="gl-pointer"></div><canvas width="660" height="660"></canvas><div class="gl-hubval"></div></div><div class="gl-power"><i></i></div><div class="gl-auto"></div><button class="btn green gl-spin">🎡 Girar a roda</button></div>
       <div class="gl-ctrl"><div class="gl-turn"></div><div class="gl-clock off"><i></i><b></b></div><div class="gl-pots"></div><div class="gl-status"></div><div class="gl-note"></div><div class="gl-keys"></div>
       <div class="row gl-actions"></div><div class="gl-solve"></div><div class="fb"></div><div class="gl-def"></div><div class="tans"></div></div></div>
-      <div class="match-end"></div><div class="gl-flash"></div>`;
+      <div class="match-end"></div><div class="gl-flash"></div><div class="gl-start"><button type="button">▶ INICIAR</button><p>O relógio e a roda começam quando você tocar.</p></div>`;
     const $ = q => box.querySelector(q), cv = $("canvas"), ctx = cv.getContext("2d"), keys = $(".gl-keys");
     ABC.forEach(L => { const b = h("button", VOG.has(L) ? "v" : null, L); b.dataset.l = L; b.onclick = () => guess(L); keys.appendChild(b); });
     const bSpin = $(".gl-spin"); bSpin.onclick = () => spin();
+    $(".gl-start button").onclick = iniciar;
     const bVow = h("button", "btn ghost", "🔤 Comprar vogal (−200)"), bSolve = h("button", "btn", "🗣️ Resolver"),
       bHint = h("button", "btn ghost", "💡 Definição (−200)"), bPass = h("button", "btn ghost", "⇄ Passar a vez"),
       bSwap = h("button", "btn ghost", "⤼ Trocar palavra"), bNext = h("button", "btn green", "Próxima rodada ›");
@@ -315,13 +325,18 @@ body:has(.slide.on .gl-stage) #count{color:#ffd75e;font-weight:800}
     bSwap.onclick = () => { if (started()) return; Sound.whoosh(); next(true); };
     bNext.onclick = () => { Sound.whoosh(); next(); };
     const T = () => Teams.turn;
-    let judging = false, fresh = true, autoT = null, autoN = 0;
+    let judging = false, fresh = true, autoT = null, autoN = 0, live = false;
+    function iniciar() {
+      if (live) return; live = true; $(".gl-start").className = "gl-start"; Sound.unlock(); Sound.boom(); Plateia.play("aplausos", .6);
+      flash("▶ VALENDO!"); paint(); startClock(); setTimeout(scheduleAuto, 500);
+    }
+    function aguardar() { live = false; cancelAuto(); stopClock(); $(".gl-start").className = "gl-start on"; }
     /* o aluno da vez está conectado pela Sala? então ele gira pelo celular */
     const celular = () => { const p = phoneTurn(); return p && (Sala.students || []).some(x => x.online && x.name === p) ? p : null; };
     function cancelAuto() { clearTimeout(autoT); autoT = null; const a = $(".gl-auto"); if (a) a.textContent = ""; }
     function scheduleAuto() {
       cancelAuto();
-      if (!cur || over || match.done || spinning || judging || phase !== "acao" || !fresh) return;
+      if (!live || !cur || over || match.done || spinning || judging || phase !== "acao" || !fresh) return;
       const quem = celular();
       if (quem) { $(".gl-auto").textContent = `📱 ${quem} gira pelo celular`; return; }
       if (!AUTO || !faltam(x => !VOG.has(x))) return;
@@ -343,7 +358,7 @@ body:has(.slide.on .gl-stage) #count{color:#ffd75e;font-weight:800}
     window.addEventListener("sala-mudou", () => { if (cur && fresh && phase === "acao" && !spinning) scheduleAuto(); });
     function startClock() {
       clearInterval(clock.t); clock.t = null; clock.last = -1;
-      if (TEMPO && cur && !over && !match.done && !spinning && !judging) { clock.end = performance.now() + TEMPO * 1000; clock.prev = performance.now(); clock.t = setInterval(tickClock, 100); }
+      if (live && TEMPO && cur && !over && !match.done && !spinning && !judging) { clock.end = performance.now() + TEMPO * 1000; clock.prev = performance.now(); clock.epoch = Date.now() + TEMPO * 1000; clock.t = setInterval(tickClock, 100); }
       paintClock();
     }
     function paintClock(left) {
@@ -353,7 +368,7 @@ body:has(.slide.on .gl-stage) #count{color:#ffd75e;font-weight:800}
       c.className = "gl-clock" + (l <= 5 ? " low" : k <= .5 ? " mid" : ""); c.querySelector("i").style.width = (k * 100) + "%"; c.querySelector("b").textContent = Math.ceil(l) + " s";
     }
     function tickClock() {
-      const now = performance.now(); if (!visivel() || document.hidden) clock.end += now - clock.prev; clock.prev = now;
+      const now = performance.now(); if (!visivel() || document.hidden) { clock.end += now - clock.prev; clock.epoch += now - clock.prev; } clock.prev = now;
       const left = Math.max(0, (clock.end - now) / 1000), sec = Math.ceil(left); paintClock(left);
       if (sec !== clock.last) { clock.last = sec; if (sec <= 5 && sec > 0) { Sound.tick(1.4); Fx.heart(); } }
       if (left <= 0) { clearInterval(clock.t); clock.t = null; closeSolve(); Plateia.play("buzina", .6); flash("⏰ TEMPO!", "bad"); turnOver("⏰ <b>Tempo esgotado!</b>"); }
@@ -386,6 +401,7 @@ body:has(.slide.on .gl-stage) #count{color:#ffd75e;font-weight:800}
     }
     const segAt = r => { const n = SEG.length, a = 2 * Math.PI / n; let x = (-r) % (2 * Math.PI); if (x < 0) x += 2 * Math.PI; return Math.round(x / a) % n; };
     function spin(forca) {
+      if (!live) return iniciar();
       if (phase !== "acao" || over || spinning || match.done || judging) return;
       if (!faltam(x => !VOG.has(x))) return say("Não há mais consoantes: compre uma vogal ou resolva.");
       cancelAuto(); fresh = false;
@@ -442,9 +458,9 @@ body:has(.slide.on .gl-stage) #count{color:#ffd75e;font-weight:800}
     function closeSolve() { const sv = $(".gl-solve"); sv.className = "gl-solve"; sv.innerHTML = ""; }
     function shake() { box.classList.remove("shake"); void box.offsetWidth; box.classList.add("shake"); }
     /* veredito com tambor, como nos programas de auditório */
-    function judgeSolve(ok) {
-      if (judging) return; closeSolve(); stopClock(); judging = true; paint();
-      say("🥁 Será que é isso mesmo?…"); box.classList.add("tense"); Sound.drumroll(1.3);
+    function judgeSolve(ok, dito) {
+      if (judging) return; closeSolve(); stopClock(); cancelAuto(); judging = true; paint();
+      say(dito ? `🥁 ${Teams.name(T())} respondeu: <span class="gl-said">${dito}</span> … Será?` : "🥁 Será que é isso mesmo?…"); box.classList.add("tense"); Sound.drumroll(1.3);
       setTimeout(() => {
         box.classList.remove("tense"); judging = false;
         if (ok) solved(T());
@@ -490,7 +506,7 @@ body:has(.slide.on .gl-stage) #count{color:#ffd75e;font-weight:800}
         b.disabled = c || over || (phase === "consoante" && VOG.has(L)) || (phase === "vogal" && !VOG.has(L));
       });
       const acao = phase === "acao" && !over && !spinning && !match.done && !judging;
-      bSpin.disabled = !acao || !faltam(x => !VOG.has(x));
+      bSpin.disabled = live && (!acao || !faltam(x => !VOG.has(x))); bSpin.textContent = live ? "🎡 Girar a roda" : "▶ Iniciar";
       bVow.disabled = !acao || !faltam(x => VOG.has(x)) || pot[t] < 200;
       bSolve.disabled = !acao; bPass.disabled = over || spinning || judging; bHint.style.display = hint || over ? "none" : ""; bHint.disabled = pot[t] < 200 || spinning;
       bSwap.style.display = started() || over ? "none" : ""; bNext.style.display = over && !match.done && match.played < ROUNDS ? "" : "none";
@@ -508,7 +524,7 @@ body:has(.slide.on .gl-stage) #count{color:#ffd75e;font-weight:800}
     }
     function newMatch() {
       match.played = 0; match.pts = [0, 0]; match.done = false; match.start = T();
-      const end = $(".match-end"); end.className = "match-end"; end.innerHTML = ""; over = false; cur = null; Teams.refresh(); next(true);
+      const end = $(".match-end"); end.className = "match-end"; end.innerHTML = ""; over = false; cur = null; Teams.refresh(); aguardar(); next(true);
     }
     function next(troca) {
       if (match.done) return;
@@ -527,6 +543,7 @@ body:has(.slide.on .gl-stage) #count{color:#ffd75e;font-weight:800}
       const L = norm(e.key);
       if (/^[A-Z]$/.test(L)) { e.preventDefault(); guess(L); }
       else if (e.key === " ") { e.preventDefault(); spin(); }
+      else if (e.key === "Enter" && !live) { e.preventDefault(); iniciar(); }
       else if (e.key === "Enter" && over && !match.done && match.played < ROUNDS) { Sound.whoosh(); next(); }
       else if (e.key === "Enter" && !over && phase === "acao") { e.preventDefault(); openSolve(); }
     });
@@ -536,10 +553,10 @@ body:has(.slide.on .gl-stage) #count{color:#ffd75e;font-weight:800}
     s._phone = () => {
       if (!cur) return null; const p = phoneTurn(); if (!p) return null;
       const id = `gira-${match.played}-${spins}-${called.size}-${phase}-${spinning ? 1 : 0}-${judging ? 1 : 0}-${T()}`;
-      const left = clock.t ? Math.max(1, Math.ceil((clock.end - performance.now()) / 1000)) : 0;
+      if (!live) return { kind: "wait", id: "gira-espera-" + match.played, title: s.title, turn: p, note: "⏳ Aguarde: o professor vai iniciar a partida." };
       if (!over && !match.done && !judging && !spinning && phase === "acao" && celular() === p)
         return { kind: "spin", id, only: p, title: "🎡 Sua vez de girar!", cat: `${cur.i} ${cur.c}`, mask: [...cur.w].map(c => !isL(c) ? c : called.has(norm(c)) ? c : "_"),
-          vowel: pot[T()] >= 200 && faltam(x => VOG.has(x)), solve: true, secs: left };
+          vowel: pot[T()] >= 200 && faltam(x => VOG.has(x)), solve: true, ends: clock.t ? Math.round(clock.epoch) : 0 };
       if (over || match.done || (phase !== "consoante" && phase !== "vogal"))
         return { kind: "wait", id, title: s.title, turn: p, note: over ? "A palavra era: " + cur.w : spinning ? "🎡 A roda está girando…" : judging ? "🥁 Será que acertou?" : phase === "acao" ? "Olhe para a tela!" : "" };
       return { kind: "letters", id, only: p, title: phase === "vogal" ? "Escolha uma vogal" : `Vale ${val} por letra: escolha uma consoante`, cat: `${cur.i} ${cur.c}`,
@@ -551,10 +568,15 @@ body:has(.slide.on .gl-stage) #count{color:#ffd75e;font-weight:800}
       if (/^GIRAR:/.test(L)) { const f = parseFloat(L.slice(6)); flash(`💪 ${Math.round(f * 100)}%`); spin(f); }
       else if (L === "VOGAL") bVow.onclick();
       else if (L === "RESOLVER") openSolve();
+      else if (/^RESP:/.test(L)) {
+        if (over || spinning || judging || match.done || phase !== "acao") return;
+        const dito = L.slice(5).trim().slice(0, 60), a = norm(dito).replace(/[^A-Z]/g, ""), b = norm(cur.w).replace(/[^A-Z]/g, "");
+        if (a) judgeSolve(a === b, dito.toUpperCase().replace(/[&<>"]/g, ""));
+      }
       else if (/^[A-Z]$/.test(L)) guess(L);
     };
     setInterval(() => { if (!spinning && visivel()) draw(); }, 320);
-    draw(); match.start = T(); next(true);
+    draw(); match.start = T(); aguardar(); next(true);
     el.appendChild(h("p", "tip", "Toque nas letras ou use o teclado (espaço = girar a roda · Enter = resolver / próxima rodada). 🎡 No começo de cada vez a roda gira sozinha; se o aluno da vez estiver na 📱 Sala, ele gira pelo celular escolhendo a força. ⏱ Acabou o tempo, passa a vez. Os acentos e o Ç aparecem sozinhos (A revela Á, Ã, Â; C revela Ç). O botão ✔ Respostas mostra a palavra só para o professor."));
   }
 

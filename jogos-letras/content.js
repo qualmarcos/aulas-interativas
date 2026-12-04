@@ -37,7 +37,8 @@ S.push({ type: "html", menu: "Como jogar", html: `
     <p style="margin-top:10px"><b>🏁 Partida</b>: 3, 5, 7 ou 10 rodadas, uma palavra por rodada. As equipes se alternam para começar. Vence quem somar mais pontos.</p>
     <p style="margin-top:10px"><b>🎡 A roda gira sozinha</b> no começo de cada vez. Se o aluno da vez estiver na 📱 Sala, ele gira pelo celular: segura o botão, escolhe a força e solta.</p>
     <p style="margin-top:10px"><b>⏱ Ritmo de auditório</b>: cada jogada tem relógio (30 s; dá para mudar). Acabou o tempo, <b>buzina</b> e passa a vez. Ao resolver, o <b>tambor</b> rufa antes do veredito e a plateia aplaude!</p>
-    <p style="margin-top:10px">📱 Com a <b>Sala</b>, o aluno da vez gira a roda, escolhe a letra, compra vogal ou avisa que vai resolver pelo celular.</p>
+    <p style="margin-top:10px">📱 Com a <b>Sala</b>, o aluno da vez gira a roda, escolhe a letra, compra vogal ou escreve a resposta pelo celular (o telão confere sozinho).</p>
+    <p style="margin-top:10px">▶ A partida só começa quando o professor toca em <b>INICIAR</b>.</p>
   </div>
 </div>` });
 

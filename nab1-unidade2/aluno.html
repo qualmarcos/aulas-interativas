@@ -155,14 +155,15 @@ input[type=text]:focus{border-color:var(--blue)}
     bindFooter();
   }
   /* roda com força: segure o botão, a barra sobe e desce; solte para girar */
+  const spinDraft = {};
   function renderSpin() {
     const a = act;
     app.innerHTML = `<h1>${esc(a.title)}</h1><div class="card center">${yourTurn}<div class="qn">${esc(a.cat || "")}</div>
       ${a.mask ? `<div class="mask">${a.mask.map(c => c === " " ? `<i class="gap"></i>` : `<span class="${c === "_" ? "blank" : ""}">${c === "_" ? "&nbsp;" : esc(c)}</span>`).join("")}</div>` : ""}
-      ${a.secs ? `<div class="qn">⏱ <b id="left">${a.secs}</b> s</div>` : ""}
+      ${a.ends ? `<div class="qn">⏱ <b id="left">${Math.max(0, Math.ceil((a.ends - Date.now()) / 1000))}</b> s</div>` : ""}
       <div class="power"><i id="pw"></i><b id="pwt">Força</b></div>
       <button class="spin-pad" id="pad">🎡 SEGURE<small>e solte para girar</small></button>
-      ${a.vowel ? `<button class="btn ghost" id="vog">🔤 Comprar vogal (−200)</button>` : ""}${a.solve ? `<button class="btn ghost" id="res">🗣️ Vou resolver!</button>` : ""}
+      ${a.vowel ? `<button class="btn ghost" id="vog">🔤 Comprar vogal (−200)</button>` : ""}${a.solve ? `<button class="btn ghost" id="res">🗣️ Resolver (escrever a palavra)</button><div id="resbox" style="display:none;margin-top:10px"><input type="text" id="resp" maxlength="60" autocomplete="off" autocapitalize="characters" placeholder="Escreva a palavra"><button class="btn green" id="resgo">✔ Enviar resposta</button></div>` : ""}
       <div id="fb"></div></div>${footer()}`;
     const pad = document.getElementById("pad"), pw = document.getElementById("pw"), pwt = document.getElementById("pwt"), fb = document.getElementById("fb");
     let t0 = 0, raf = 0, f = 0, done = false;
@@ -172,8 +173,16 @@ input[type=text]:focus{border-color:var(--blue)}
     const up = e => { e.preventDefault(); if (done || !t0) return; cancelAnimationFrame(raf); pad.classList.remove("hold"); if (navigator.vibrate) navigator.vibrate([40, 30, 80]); send("GIRAR:" + Math.max(.05, f).toFixed(2)); };
     pad.addEventListener("pointerdown", down); pad.addEventListener("pointerup", up); pad.addEventListener("pointercancel", up); pad.addEventListener("pointerleave", e => { if (t0 && !done) up(e); });
     const v = document.getElementById("vog"), r = document.getElementById("res");
-    if (v) v.onclick = () => send("VOGAL"); if (r) r.onclick = () => send("RESOLVER");
-    if (a.secs) { let n = a.secs; tick = setInterval(() => { n--; const l = document.getElementById("left"); if (l) l.textContent = Math.max(0, n); if (n <= 0) clearInterval(tick); }, 1000); }
+    if (v) v.onclick = () => send("VOGAL");
+    if (r) {
+      const box = document.getElementById("resbox"), inp = document.getElementById("resp"), go = document.getElementById("resgo");
+      const abre = () => { box.style.display = "block"; r.style.display = "none"; inp.focus(); };
+      if (spinDraft[a.id] != null) { inp.value = spinDraft[a.id]; abre(); }
+      r.onclick = abre; inp.oninput = () => { spinDraft[a.id] = inp.value; };
+      const manda = () => { const t = inp.value.trim(); if (!t) return inp.focus(); delete spinDraft[a.id]; send("RESP:" + t); };
+      go.onclick = manda; inp.onkeydown = e => { if (e.key === "Enter") manda(); };
+    }
+    if (a.ends) tick = setInterval(() => { const l = document.getElementById("left"); if (l) l.textContent = Math.max(0, Math.ceil((a.ends - Date.now()) / 1000)); }, 500);
     bindFooter();
   }
   function renderLetters() {
