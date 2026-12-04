@@ -45,7 +45,7 @@ S.push({ type: "html", menu: "Como jogar", html: `
 S.push({ type: "wheel", menu: "Roleta da turma", title: "🎡 Roleta da turma",
   lead: "Escreva os nomes dos alunos (um por linha) e sorteie as equipes ou quem começa. Quem entra pela 📱 Sala já aparece aqui." });
 
-S.push({ type: "letras", menu: "Gira-Letras", title: "🎡 Gira-Letras",
+S.push({ type: "letras", noFit: true, menu: "Gira-Letras", title: "🎡 Gira-Letras",
   lead: `Escolha a categoria e a dificuldade. ${G.DIC.length} palavras e expressões em ${NCAT} categorias.` });
 
 S.push({ type: "cover", num: "Consulta", subj: "Dicionário do Gira-Letras", gram: `${G.DIC.length} verbetes · ${NCAT} categorias · fácil, médio e difícil`,

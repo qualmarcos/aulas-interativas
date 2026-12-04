@@ -184,6 +184,48 @@ body:has(.slide.on .gl-stage) #count{color:#ffd75e;font-weight:800}
 .gl-start p{margin:0;color:#c9cffc;font-weight:800;font-size:17px;text-align:center}
 @keyframes glGlow{from{filter:drop-shadow(0 0 6px rgba(255,215,94,.4))}to{filter:drop-shadow(0 0 22px rgba(255,215,94,.95))}}
 .gl-said{font-size:clamp(20px,2vw,28px);font-weight:900;color:#ffd75e;letter-spacing:.04em}
+/* tela de apresentação: o jogo ocupa a altura toda, sem redução de escala */
+.gl-stage{display:flex;flex-direction:column;height:calc(var(--sh,100vh) - 36px);min-height:520px}
+.gl-stage>.kicker,.gl-stage>.lead,.gl-stage>.tip{display:none}
+.gl-stage.cfg>.tip{display:block;margin:4px 0}
+.gl-stage>.gl-titlebar{margin:0 0 6px;align-items:center}
+.gl-stage>.gl-titlebar h1{font-size:clamp(24px,2.4vw,40px);margin:0}
+.gl-stage .gl-power{max-width:none}
+.gl-stage .gl-cfg{display:none}
+.gl-stage.cfg .gl-cfg{display:flex;margin:4px 0}
+.gl-stage .hang-arena{flex:1;min-height:0;grid-template-columns:clamp(130px,11vw,200px) minmax(0,1fr) clamp(130px,11vw,200px);gap:12px;align-items:stretch}
+.gl-stage .team-panel{min-height:0;overflow:auto}
+.gl-stage .tp-name{font-size:clamp(18px,1.6vw,26px)}
+.gl-stage .tp-score{font-size:clamp(22px,2.2vw,36px);padding:2px 12px}
+.gl-stage .tp-member{font-size:clamp(15px,1.2vw,20px)}
+.gl-stage .card.gl-card{height:100%;display:flex;flex-direction:column;overflow:hidden;padding:12px 16px}
+.gl-stage .gl-head{margin-bottom:8px}
+.gl-stage .gl-head .tag,.gl-stage .round-badge{font-size:clamp(14px,1.25vw,20px)}
+.gl-stage .gl-board{flex:none;gap:calc(var(--ts,60px)*.18) calc(var(--ts,60px)*.45);padding:calc(var(--ts,60px)*.22) 14px;min-height:0}
+.gl-stage .gl-word{gap:calc(var(--ts,60px)*.1)}
+.gl-stage .gl-tile{width:var(--ts,60px);height:calc(var(--ts,60px)*1.25);font-size:calc(var(--ts,60px)*.72);border-radius:calc(var(--ts,60px)*.14)}
+.gl-stage .gl-tile.sym{width:auto;min-width:calc(var(--ts,60px)*.3)}
+.gl-stage .gl-hint{font-size:clamp(17px,1.6vw,26px);margin:6px 0 0}
+.gl-stage .gl-play{flex:1;min-height:0;grid-template-columns:auto minmax(0,1fr);gap:22px;margin-top:10px}
+.gl-stage .gl-wheelbox{gap:6px}
+.gl-stage .gl-wheel{width:var(--wh,330px);max-width:none}
+.gl-stage .gl-hubval{width:calc(var(--wh,330px)*.24);height:calc(var(--wh,330px)*.24);font-size:calc(var(--wh,330px)*.05)}
+.gl-stage .gl-pointer{border-left-width:calc(var(--wh,330px)*.05);border-right-width:calc(var(--wh,330px)*.05);border-top-width:calc(var(--wh,330px)*.09)}
+.gl-stage .gl-wheelbox .btn{font-size:clamp(17px,1.5vw,24px)}
+.gl-stage .gl-ctrl{min-height:0;overflow:auto;padding-right:4px}
+.gl-stage .turn-badge{font-size:clamp(17px,1.5vw,26px);padding:6px 18px}
+.gl-stage .gl-clock{height:clamp(20px,2vw,30px);max-width:none}
+.gl-stage .gl-clock b{font-size:clamp(13px,1.2vw,19px)}
+.gl-stage .gl-pots{font-size:clamp(16px,1.4vw,24px)}
+.gl-stage .gl-pots b{font-size:clamp(22px,2.2vw,38px)}
+.gl-stage .gl-status{font-size:clamp(20px,2vw,34px)}
+.gl-stage .gl-note{font-size:clamp(15px,1.3vw,22px)}
+.gl-stage .gl-keys{max-width:none;gap:6px}
+.gl-stage .gl-keys button{width:clamp(44px,3.7vw,72px);height:clamp(46px,3.9vw,74px);font-size:clamp(19px,1.8vw,32px)}
+.gl-stage .gl-actions .btn{font-size:clamp(15px,1.3vw,22px)}
+.gl-stage .gl-def,.gl-stage .fb{font-size:clamp(16px,1.5vw,24px)}
+.gl-stage .gl-solve input{font-size:clamp(20px,2vw,32px)}
+@media (max-width:900px),(max-height:560px){.gl-stage{height:auto}.gl-stage .hang-arena{grid-template-columns:1fr 1fr}.gl-stage .card.gl-card{height:auto}}
 /* ritmo de auditório */
 .gl-clock{position:relative;height:16px;border-radius:999px;background:rgba(0,0,0,.08);overflow:hidden;margin:2px 0 8px;max-width:640px}
 .gl-clock i{position:absolute;inset:0 auto 0 0;width:100%;background:linear-gradient(90deg,#2e8b57,#4cc38a);border-radius:999px;transition:width .1s linear}
@@ -285,7 +327,8 @@ body:has(.slide.on .gl-stage) #count{color:#ffd75e;font-weight:800}
     }
     const pool = () => DIC.filter(e => (cat === "Todas" || e.c === cat) && (!dif || e.dif === dif));
     const paintCount = () => { cnt.textContent = `${pool().length} palavras`; };
-    top.append(sel, difBox, cnt); el.appendChild(top);
+    top.append(sel, difBox, cnt); top.classList.add("gl-cfg"); el.appendChild(top);
+    { const bCfg = h("button", "btn ghost", "⚙️ Ajustes"), r0 = el.querySelector(".row"); bCfg.onclick = () => { el.classList.toggle("cfg"); bCfg.textContent = el.classList.contains("cfg") ? "✖ Fechar ajustes" : "⚙️ Ajustes"; Sound.tock(); setTimeout(layout, 30); }; if (r0) { r0.classList.add("gl-titlebar"); r0.appendChild(bCfg); } }
     const tools = Teams.tools(), rsel = h("span", "rounds-sel");
     function paintRounds() {
       rsel.innerHTML = `<b>Rodadas:</b> ` + [3, 5, 7, 10].map(n => `<button class="chip${n === ROUNDS ? " sel" : ""}" data-n="${n}">${n}</button>`).join("");
@@ -299,7 +342,7 @@ body:has(.slide.on .gl-stage) #count{color:#ffd75e;font-weight:800}
     const bAuto = h("button", "chip"); const paintAuto = () => { bAuto.className = "chip" + (AUTO ? " sel" : ""); bAuto.textContent = AUTO ? "🎡 Roda automática: sim" : "🎡 Roda automática: não"; };
     bAuto.onclick = () => { AUTO = !AUTO; try { localStorage.setItem(keyA, AUTO ? "1" : "0"); } catch (e) {} Sound.tock(); paintAuto(); if (AUTO) scheduleAuto(); else cancelAuto(); };
     const bNew = h("button", "btn ghost", "🔄 Nova partida"); bNew.onclick = () => { Sound.whoosh(); newMatch(); };
-    paintRounds(); paintDif(); paintCount(); paintTempo(); paintAuto(); tools.append(rsel, tsel, bAuto, bNew); el.appendChild(tools);
+    paintRounds(); paintDif(); paintCount(); paintTempo(); paintAuto(); tools.append(rsel, tsel, bAuto, bNew); tools.classList.add("gl-cfg"); el.appendChild(tools);
 
     const arena = h("div", "hang-arena"), box = h("div", "card gl-card");
     const opt = { turn: true, score: t => match.pts[t], label: "pontos na partida" };
@@ -350,6 +393,30 @@ body:has(.slide.on .gl-stage) #count{color:#ffd75e;font-weight:800}
       };
       autoT = setTimeout(passo, 600);
     }
+    /* tamanho das placas e da roda calculado para a tela */
+    function layout() {
+      if (!cur || !visivel()) return;
+      const card = box, board = $(".gl-board"), W = board.clientWidth - 28, Hc = card.clientHeight;
+      if (!W || !Hc) return;
+      const palavras = cur.w.split(" ").map(w => [...w].length), maxH = Math.max(90, Hc * .34);
+      let ts = 130;
+      for (; ts > 26; ts -= 2) {
+        const larg = n => n * ts + (n - 1) * ts * .1, gapW = ts * .45;
+        if (Math.max(...palavras.map(larg)) > W) continue;
+        let linhas = 1, x = 0; palavras.forEach(n => { const w = larg(n); if (x && x + gapW + w > W) { linhas++; x = w; } else x += (x ? gapW : 0) + w; });
+        if (linhas * ts * 1.25 + (linhas - 1) * ts * .18 + ts * .44 <= maxH) break;
+      }
+      card.style.setProperty("--ts", ts + "px");
+      requestAnimationFrame(() => {
+        const play = $(".gl-play"), wb = $(".gl-wheelbox"); if (!play) return;
+        const extra = [...wb.children].filter(c => !c.classList.contains("gl-wheel")).reduce((n, c) => n + c.offsetHeight + 6, 0);
+        const wh = Math.max(200, Math.min(play.clientHeight - extra - 8, card.clientWidth * .42, 640));
+        card.style.setProperty("--wh", Math.floor(wh) + "px");
+      });
+    }
+    window.addEventListener("resize", () => setTimeout(layout, 80));
+    document.addEventListener("fullscreenchange", () => setTimeout(layout, 120));
+    let layKey = "";
     function flash(txt, cls = "") { const f = $(".gl-flash"); f.className = "gl-flash"; f.innerHTML = txt; void f.offsetWidth; f.className = "gl-flash go " + cls; }
     /* relógio por jogada (pausa quando o slide não está à vista) */
     const clock = { end: 0, t: null, last: -1, prev: 0 };
@@ -484,7 +551,7 @@ body:has(.slide.on .gl-stage) #count{color:#ffd75e;font-weight:800}
         : `<span class="round-badge">Rodada <b>${r}</b> de ${ROUNDS}</span><span class="round-dots gl-dots">${Array.from({ length: ROUNDS }, (_, k) => `<i class="${k < match.played ? "d" : k === match.played ? "c" : ""}"></i>`).join("")}</span>`;
     }
     function paint(nova) {
-      setTimeout(phoneSync, 0);
+      setTimeout(phoneSync, 0); setTimeout(layout, 0);
       paintRound();
       const t = T(), p = Teams.player(t);
       $(".gl-turn").innerHTML = over ? "" : `<span class="turn-badge t${t}">🎯 Vez: <b>${Teams.name(t)}</b>${p ? ` · joga <b>${p}</b>` : ""}</span>`;
@@ -575,7 +642,10 @@ body:has(.slide.on .gl-stage) #count{color:#ffd75e;font-weight:800}
       }
       else if (/^[A-Z]$/.test(L)) guess(L);
     };
-    setInterval(() => { if (!spinning && visivel()) draw(); }, 320);
+    setInterval(() => {
+      if (!visivel()) return; if (!spinning) draw();
+      const k = box.clientWidth + "x" + box.clientHeight + (cur && cur.w) + el.className; if (k !== layKey) { layKey = k; layout(); }
+    }, 320);
     draw(); match.start = T(); aguardar(); next(true);
     el.appendChild(h("p", "tip", "Toque nas letras ou use o teclado (espaço = girar a roda · Enter = resolver / próxima rodada). 🎡 No começo de cada vez a roda gira sozinha; se o aluno da vez estiver na 📱 Sala, ele gira pelo celular escolhendo a força. ⏱ Acabou o tempo, passa a vez. Os acentos e o Ç aparecem sozinhos (A revela Á, Ã, Â; C revela Ç). O botão ✔ Respostas mostra a palavra só para o professor."));
   }
