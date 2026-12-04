@@ -1,4 +1,4 @@
-# 🎓 Aulas interativas · Intercultura
+# 🎓 Apresentações Intercultura
 
 Página inicial com todas as aulas: **https://qualmarcos.github.io/aulas-interativas/**
 

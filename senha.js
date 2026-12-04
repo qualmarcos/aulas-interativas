@@ -70,7 +70,7 @@
     d.innerHTML = `<form autocomplete="on">
       <img src="${new URL("marca/emblema.png", base)}" alt="Classes de Português">
       <h1>Área dos professores</h1>
-      <p>Digite a senha para abrir as aulas interativas.</p>
+      <p>Digite a senha para abrir as Apresentações Intercultura.</p>
       <input type="text" name="username" value="professores" autocomplete="username" hidden>
       <div class="campo"><input id="senhaIn" type="password" autocomplete="current-password" placeholder="Senha" aria-label="Senha" required>
       <button type="button" class="olho" aria-label="Mostrar senha">👁️</button></div>
