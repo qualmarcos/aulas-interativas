@@ -18,6 +18,7 @@
      estiver na 📱 Sala, quem gira é ele: segura o botão no celular, escolhe a força e solta.
      Para resolver, o aluno escreve a palavra no celular; o telão confere sozinho (com o tambor).
      Depois de acertar uma letra, a equipe decide (girar, vogal ou resolver) dentro do tempo.
+   • O relógio só começa depois que a roda gira na vez da equipe.
    • RITMO DE PROGRAMA DE AUDITÓRIO: relógio por jogada (15, 30 ou 45 s; ou sem tempo; padrão 30 s). Acabou o tempo: buzina e passa a vez.
      Ao resolver, o tambor rufa antes do veredito; a plateia (sons em sons/, créditos no slide "Créditos dos sons")
      aplaude, vibra, faz "ohhh" e a buzina toca nos erros. O botão 🔊/🔇 do topo desliga tudo.
@@ -206,7 +207,7 @@ body:has(.slide.on .gl-stage) #count{color:#ffd75e;font-weight:800}
 .gl-stage .gl-tile{width:var(--ts,60px);height:calc(var(--ts,60px)*1.25);font-size:calc(var(--ts,60px)*.72);border-radius:calc(var(--ts,60px)*.14)}
 .gl-stage .gl-tile.sym{width:auto;min-width:calc(var(--ts,60px)*.3)}
 .gl-stage .gl-hint{font-size:clamp(17px,1.6vw,26px);margin:6px 0 0}
-.gl-stage .gl-play{flex:1;min-height:0;grid-template-columns:auto minmax(0,1fr);gap:22px;margin-top:10px}
+.gl-stage .gl-play{flex:1;min-height:0;grid-template-columns:auto minmax(0,1fr);grid-template-rows:minmax(0,1fr);align-items:stretch;gap:22px;margin-top:10px}
 .gl-stage .gl-wheelbox{gap:6px}
 .gl-stage .gl-wheel{width:var(--wh,330px);max-width:none}
 .gl-stage .gl-hubval{width:calc(var(--wh,330px)*.24);height:calc(var(--wh,330px)*.24);font-size:calc(var(--wh,330px)*.05)}
@@ -225,6 +226,29 @@ body:has(.slide.on .gl-stage) #count{color:#ffd75e;font-weight:800}
 .gl-stage .gl-actions .btn{font-size:clamp(15px,1.3vw,22px)}
 .gl-stage .gl-def,.gl-stage .fb{font-size:clamp(16px,1.5vw,24px)}
 .gl-stage .gl-solve input{font-size:clamp(20px,2vw,32px)}
+/* coluna de controles compacta: vez + placar na mesma linha, teclado em 2 linhas */
+.gl-stage .gl-ctrl{display:flex;flex-wrap:wrap;align-content:flex-start;column-gap:12px;overflow:hidden}
+.gl-stage .gl-ctrl>*{flex:1 1 100%;min-width:0}
+.gl-stage .gl-ctrl>.gl-turn{flex:0 0 auto;order:1;margin:0 0 6px}.gl-stage .gl-ctrl>.gl-pots{flex:1 1 auto;order:2;margin:0 0 6px;align-items:center}
+.gl-stage .gl-ctrl>.gl-clock{order:3}.gl-stage .gl-ctrl>.gl-status{order:4}.gl-stage .gl-ctrl>.gl-note{order:5}.gl-stage .gl-ctrl>.gl-keys{order:6}
+.gl-stage .gl-ctrl>.gl-actions{order:7}.gl-stage .gl-ctrl>.gl-solve{order:8}.gl-stage .gl-ctrl>.fb{order:9}.gl-stage .gl-ctrl>.gl-def{order:10}.gl-stage .gl-ctrl>.tans{order:11}
+.gl-stage .gl-turn .turn-badge{margin:0}
+.gl-stage .gl-clock b{color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.8)}
+.gl-stage .gl-keys{display:grid;grid-template-columns:repeat(13,var(--kw,56px));gap:calc(var(--kw,56px)*.1);margin-top:2px}
+.gl-stage .gl-keys button{width:var(--kw,56px);height:calc(var(--kw,56px)*1.02);font-size:calc(var(--kw,56px)*.46)}
+.gl-stage .gl-actions{margin-top:10px;gap:6px}
+.gl-stage .gl-actions .btn{font-size:calc(var(--kw,56px)*.27);padding:calc(var(--kw,56px)*.14) calc(var(--kw,56px)*.36)}
+.gl-stage .gl-status{font-size:calc(var(--kw,56px)*.5);margin:4px 0 6px;min-height:0}
+/* resolvendo: o teclado sai para a caixa de resposta caber grande */
+.gl-stage .gl-card.solving .gl-keys{display:none}
+/* fim da rodada: some o teclado, fica o botão de próxima rodada bem grande */
+.gl-stage .gl-card.fim .gl-keys,.gl-stage .gl-card.fim .gl-actions .btn:not(.green){display:none}
+.gl-stage .gl-card.fim .gl-actions .btn.green{font-size:clamp(20px,2vw,32px);padding:12px 40px}
+.gl-stage .gl-card.fim .gl-def{font-size:clamp(20px,2vw,32px)}
+/* placar das equipes: o número desce para a linha de baixo se não couber */
+.gl-stage .tp-head{flex-wrap:wrap;row-gap:4px}
+.gl-stage .tp-name{overflow-wrap:normal;word-break:keep-all}
+.gl-stage .tp-score{font-size:clamp(20px,1.9vw,32px);max-width:100%}
 @media (max-width:900px),(max-height:560px){.gl-stage{height:auto}.gl-stage .hang-arena{grid-template-columns:1fr 1fr}.gl-stage .card.gl-card{height:auto}}
 /* ritmo de auditório */
 .gl-clock{position:relative;height:16px;border-radius:999px;background:rgba(0,0,0,.08);overflow:hidden;margin:2px 0 8px;max-width:640px}
@@ -398,8 +422,8 @@ body:has(.slide.on .gl-stage) #count{color:#ffd75e;font-weight:800}
       if (!cur || !visivel()) return;
       const card = box, board = $(".gl-board"), W = board.clientWidth - 28, Hc = card.clientHeight;
       if (!W || !Hc) return;
-      const palavras = cur.w.split(" ").map(w => [...w].length), maxH = Math.max(90, Hc * .34);
-      let ts = 130;
+      const palavras = cur.w.split(" ").map(w => [...w].length), maxH = Math.max(90, Hc * .29);
+      let ts = 120;
       for (; ts > 26; ts -= 2) {
         const larg = n => n * ts + (n - 1) * ts * .1, gapW = ts * .45;
         if (Math.max(...palavras.map(larg)) > W) continue;
@@ -408,10 +432,18 @@ body:has(.slide.on .gl-stage) #count{color:#ffd75e;font-weight:800}
       }
       card.style.setProperty("--ts", ts + "px");
       requestAnimationFrame(() => {
-        const play = $(".gl-play"), wb = $(".gl-wheelbox"); if (!play) return;
+        const play = $(".gl-play"), wb = $(".gl-wheelbox"), ctrl = $(".gl-ctrl"); if (!play) return;
         const extra = [...wb.children].filter(c => !c.classList.contains("gl-wheel")).reduce((n, c) => n + c.offsetHeight + 6, 0);
-        const wh = Math.max(200, Math.min(play.clientHeight - extra - 8, card.clientWidth * .42, 640));
+        let wh = Math.max(200, Math.min(play.clientHeight - extra - 8, card.clientWidth * .4, 640));
         card.style.setProperty("--wh", Math.floor(wh) + "px");
+        /* teclas: 13 por linha ocupando a largura da coluna; se ainda sobrar conteúdo, encolhe até caber */
+        let kw = Math.max(34, Math.min(74, (ctrl.clientWidth - 12 * 6) / 13.2));
+        card.style.setProperty("--kw", Math.floor(kw) + "px");
+        for (let i = 0; i < 12 && ctrl.scrollHeight > ctrl.clientHeight + 2; i++) {
+          if (kw > 36) { kw *= .93; card.style.setProperty("--kw", Math.floor(kw) + "px"); }
+          else { ts = Math.max(26, ts * .9); card.style.setProperty("--ts", Math.floor(ts) + "px"); }
+        }
+        if (play.scrollHeight > play.clientHeight + 2) { wh = Math.max(180, wh - (play.scrollHeight - play.clientHeight) - 4); card.style.setProperty("--wh", Math.floor(wh) + "px"); }
       });
     }
     window.addEventListener("resize", () => setTimeout(layout, 80));
@@ -425,7 +457,7 @@ body:has(.slide.on .gl-stage) #count{color:#ffd75e;font-weight:800}
     window.addEventListener("sala-mudou", () => { if (cur && fresh && phase === "acao" && !spinning) scheduleAuto(); });
     function startClock() {
       clearInterval(clock.t); clock.t = null; clock.last = -1;
-      if (live && TEMPO && cur && !over && !match.done && !spinning && !judging) { clock.end = performance.now() + TEMPO * 1000; clock.prev = performance.now(); clock.epoch = Date.now() + TEMPO * 1000; clock.t = setInterval(tickClock, 100); }
+      if (live && !fresh && TEMPO && cur && !over && !match.done && !spinning && !judging) { clock.end = performance.now() + TEMPO * 1000; clock.prev = performance.now(); clock.epoch = Date.now() + TEMPO * 1000; clock.t = setInterval(tickClock, 100); }
       paintClock();
     }
     function paintClock(left) {
@@ -515,14 +547,14 @@ body:has(.slide.on .gl-stage) #count{color:#ffd75e;font-weight:800}
     }
     function openSolve() {
       if (over || spinning || match.done || judging || (phase !== "acao")) return;
-      cancelAuto(); stopClock(); const sv = $(".gl-solve"); sv.className = "gl-solve on";
+      cancelAuto(); stopClock(); const sv = $(".gl-solve"); sv.className = "gl-solve on"; box.classList.add("solving"); setTimeout(layout, 0);
       sv.innerHTML = `<b>🗣️ ${Teams.name(T())} resolve:</b><input type="text" placeholder="Diga em voz alta ou digite…" autocomplete="off"><button class="btn green" data-r="1">✔ Acertou</button><button class="btn red" data-r="0">✖ Errou</button><button class="btn ghost" data-r="x">Cancelar</button>`;
       const inp = sv.querySelector("input"); inp.focus();
       const check = () => { const a = norm(inp.value).replace(/[^A-Z]/g, ""), b = norm(cur.w).replace(/[^A-Z]/g, ""); if (a) judgeSolve(a === b); };
       inp.addEventListener("keydown", e => { e.stopPropagation(); if (e.key === "Enter") check(); if (e.key === "Escape") closeSolve(); });
       sv.querySelectorAll("button").forEach(b => b.onclick = () => b.dataset.r === "x" ? (closeSolve(), startClock(), scheduleAuto()) : judgeSolve(b.dataset.r === "1"));
     }
-    function closeSolve() { const sv = $(".gl-solve"); sv.className = "gl-solve"; sv.innerHTML = ""; }
+    function closeSolve() { const sv = $(".gl-solve"); sv.className = "gl-solve"; sv.innerHTML = ""; box.classList.remove("solving"); setTimeout(layout, 0); }
     function shake() { box.classList.remove("shake"); void box.offsetWidth; box.classList.add("shake"); }
     /* veredito com tambor, como nos programas de auditório */
     function judgeSolve(ok, dito) {
@@ -551,7 +583,7 @@ body:has(.slide.on .gl-stage) #count{color:#ffd75e;font-weight:800}
         : `<span class="round-badge">Rodada <b>${r}</b> de ${ROUNDS}</span><span class="round-dots gl-dots">${Array.from({ length: ROUNDS }, (_, k) => `<i class="${k < match.played ? "d" : k === match.played ? "c" : ""}"></i>`).join("")}</span>`;
     }
     function paint(nova) {
-      setTimeout(phoneSync, 0); setTimeout(layout, 0);
+      box.classList.toggle("fim", !!over); setTimeout(phoneSync, 0); setTimeout(layout, 0);
       paintRound();
       const t = T(), p = Teams.player(t);
       $(".gl-turn").innerHTML = over ? "" : `<span class="turn-badge t${t}">🎯 Vez: <b>${Teams.name(t)}</b>${p ? ` · joga <b>${p}</b>` : ""}</span>`;
